@@ -25,5 +25,6 @@ Comentarios que afectan a varios capítulos. Los de un solo capítulo van en su 
 
 - [ ] **RG-01** · `fondo` · "se levanta a las cuatro de la mañana" / "veinticinco mil pesos"
   → Las cuentas de Carmen aparecen tres veces casi iguales: [[Capítulo 3 - Vivir, no solo existir]] («Las manos que me enseñaron»), [[Capítulo 4 - Capas y capas de trabajo]] («Las cuentas que no cierran») y otra vez en «Los que se llevan los sombreros». Dejar el desarrollo completo en un solo lugar y en los otros solo referirlo.
-- [ ] **RG-02** · `fondo` · "En su trabajo conviven dos sombreros"
+- [x] **RG-02** · `fondo` · "En su trabajo conviven dos sombreros"
   → Los dos sombreros se explican dos veces: [[Capítulo 1 - Antes de la trenza]] («El oficio») y [[Capítulo 4 - Capas y capas de trabajo]] («Dos sombreros»). Elegir dónde va la explicación completa.
+  ✓ La explicación completa queda en el capítulo 4. En el capítulo 1 solo se presentan en dos líneas, con remisión al 4. «Festival» se unificó como «feria».
