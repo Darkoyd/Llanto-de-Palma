@@ -9,7 +9,7 @@ tags: [escritura, capitulo]
 
 # Capítulo 1. Antes de la trenza
 
-Antes de tejer, la palma se prepara hasta convertirse en pajas. Una trenza se hace con cinco de ellas, que se cruzan, se aprietan y se apoyan unas sobre otras hasta volverse una sola cosa; ninguna sostiene sola el tejido. Este capítulo es ese momento antes de la trenza: el de preparar las ideas que se van a cruzar. Son tres, y separadas no alcanzan a explicar lo que viví en casa de Arcelia, pero juntas le dan forma: el oficio, el cuidado y la cocreación. A ellas se suma una cuarta que no es una idea, sino una herramienta: lo sensible. Es la forma en que yo percibo el entorno, y por eso me parece la manera adecuada de comunicar lo que encontré y de generar un efecto en quien se acerque.
+Antes de tejer, la palma se prepara hasta convertirse en pajas. Una trenza se hace con cinco de ellas, que se cruzan, se aprietan y se apoyan unas sobre otras hasta volverse una sola cosa; ninguna sostiene sola el tejido. Este capítulo es ese momento antes de la trenza: el de preparar las ideas que se van a cruzar. Son tres, y separadas no alcanzan a explicar lo que viví en casa de Arcelia, pero juntas le dan forma: el oficio, el cuidado y la cocreación. Para cruzarlas uso una herramienta: lo sensible. Es la forma en que yo percibo el entorno, y por eso me parece la manera adecuada de comunicar lo que encontré y de generar un efecto en quien se acerque.
 
 La pregunta con la que termina mi carta nace de los dos primeros. La respuesta que encontré, o más bien la forma de habitarla, nace del tercero.
 
@@ -63,7 +63,7 @@ Por eso pienso este proyecto como un cono de luz. La luz sale de un mismo punto,
 
 Ninguna pieza puede iluminarlo todo: cada una es un corte de ese cono. Como en la geometría, donde cortar un mismo cono en ángulos distintos produce figuras distintas, cada corte toma su propia forma sin dejar de venir de la misma luz. Y como en el oficio, donde los cortes se cosen uno tras otro para formar el sombrero, cada pieza se une a otras sin ser el todo.
 
-*Braza* es uno de esos cortes: un registro de la memoria de la tejeduría de palma real que se queda en el Guamo, acompañado de una biblioteca gráfica de imágenes, sonidos y conversaciones. El sombrero que hicimos Arcelia y yo es otro. Y vendrán más, porque el cono sigue creciendo.
+*Braza*, este mismo documento impreso como libro, es uno de esos cortes: un registro de la memoria de la tejeduría de palma real que se queda en el Guamo, acompañado de una biblioteca gráfica de imágenes, sonidos y conversaciones. El sombrero que hicimos Arcelia y yo es otro. Y vendrán más, porque el cono sigue creciendo.
 
 Decir que este proyecto no tiene final es también, para mí, un pequeño acto de resistencia. Un proyecto de grado suele entenderse como algo que empieza y termina: un requisito para acabar la carrera, hecho en un tiempo muy corto y del que se esperan resultados trascendentales. Yo creo que los proyectos valen en la medida en que pueden seguir creciendo, y este no termina con la entrega: aquí apenas encuentra uno de sus cortes.
 

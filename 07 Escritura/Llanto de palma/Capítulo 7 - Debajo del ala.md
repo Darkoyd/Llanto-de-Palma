@@ -47,4 +47,26 @@ El sombrero se concibió y se creó en el Guamo, en casa de Arcelia, y por eso e
 
 En las fotos en moto, el sombrero lo lleva Arcelia. La moto es una parte muy específica de la vida en el Guamo: es el vehículo que Arcelia usa todo el tiempo, el que le permite llevar a Tanio al comedor, hacer vueltas y habitar el pueblo. Arcelia nos acompañó durante toda la sesión, mientras nuestra creación robaba miradas por las calles. Las dos estábamos en un estado de gratificación enorme: lo que la gente miraba era el resultado de muchas manos que se aprecian juntas.
 
+## El paisaje sonoro
+
+El paisaje sonoro habla del espacio casi sin filtro. Son los pequeños detalles que hacen la esencia del Guamo y de la casa de Arcelia: el hervor de la olla, los pasos en el palmar, la lluvia de la noche. Son sonidos que ignoramos en el día a día, pero que, al sacarlos de su espacio de origen, se vuelven muy fuertes e importantes para crear el imaginario del Guamo, de sus prácticas y de su gente. También están las voces de quienes me confiaron sus anhelos y sus quejas. Es una curaduría que respeta sus intimidades y que, al mismo tiempo, las expone como un manifiesto.
+
+El orden gira, de nuevo, en torno al trenzado: muchas cosas que ocurren en paralelo, en distintos lugares, pero que juntas se vuelven sólidas y resistentes. Las voces hablan desde sitios distintos y con propósitos distintos, pero con un fin común: el oficio, su cuidado y la manera en que lo sostienen a través de la creación. Todo está armado como una conversación, una serie de ecos que se responden. Dura aproximadamente diez minutos.
+
+Lo que debe sentir quien lo escucha no está escrito. Es una serie de provocaciones y reflexiones que surgen al condensar el oficio y sus voces. No puedo llevar a nadie al Guamo, pero escucharlo me devuelve allá, igual que a Arcelia. Y eso voltea la pregunta: ¿quién lo escucha? Tal vez alguien que lo oye desde la casa de la cultura y se siente en casa, porque su familia cocina palma o porque su primo la apea. O tal vez alguien que vive en Bogotá y nunca ha sentido cómo eriza la piel la tormenta húmeda del Guamo.
+
+*\[Pendiente: dónde y cómo suena el paisaje sonoro. Depende del montaje.\]*
+
+## El montaje
+
+El 8 de diciembre de 2026 presento el proyecto con un montaje que cierra esta primera parte del proceso. No es el final, sino un corte más del cono: el momento en que lo que tejimos en el Guamo se muestra fuera de él. Ahí estarán el sombrero, el paisaje sonoro, *Braza* y, posiblemente, algunas de las fotografías.
+
+*\[Pendiente: cómo se dispone el montaje: el perchero y la figura de palma, si el sombrero se puede tocar y cómo se invita a levantar el ala, dónde suena el paisaje sonoro y si las fotografías hacen parte.\]*
+
+## *Braza*
+
+*Braza* es este documento. Lo que se lee aquí, impreso como libro y acompañado de imágenes, es la pieza editorial del proyecto. Su nombre viene de la medida con la que se cuenta la trenza en el Guamo: diez brazas hacen un corte, y con los cortes se cose el sombrero. Como una braza, este libro es apenas un tramo de algo más largo.
+
+Imprimo cuatro ejemplares. Uno es para Arcelia, con quien construí lo que aquí se cuenta. Otro se queda en la casa de la cultura del Guamo y otro en la biblioteca del pueblo, los mismos lugares donde fui a buscar un registro físico del oficio y no lo encontré. El cuarto es para mí. Así, tres de los cuatro se quedan en el Guamo, y lo que no estaba en el lugar donde se oficia empieza a estar ahí.
+
 [[Capítulo 6 - Lo que queda en la mano|← anterior]] · [[Documento de grado|índice]] · [[Raíces|siguiente →]]
