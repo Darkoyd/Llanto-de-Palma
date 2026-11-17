@@ -4,8 +4,9 @@ capitulo: "[[Capítulo 1 - Antes de la trenza]]"
 ---
 # Revisión: Capítulo 1
 
-- [ ] **R1-01** · `fondo` · "Son tres, y separadas no alcanzan"
+- [x] **R1-01** · `fondo` · "Son tres, y separadas no alcanzan"
   → El capítulo anuncia tres ideas (oficio, cuidado, cocreación), pero desarrolla cuatro: también está «Lo sensible». El cierre se titula «Lo que se teje entre los tres».
+  ✓ Se mantienen tres ideas (oficio, cuidado, cocreación) y lo sensible se presenta en la introducción como una herramienta, no como una idea. El cierre se llama «Lo que se teje entre todas».
 - [x] **R1-02** · `redacción` · "porque ahí puede inventar pero no hay muchos que lo busquen ni paguen"
   → Falta una coma antes de "pero", y "ni paguen" debería ser "ni lo paguen".
 - [x] **R1-03** · `redacción` · "que no necesita de su creatividad, pero sí de su habilidad"

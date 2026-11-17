@@ -9,7 +9,7 @@ tags: [escritura, capitulo]
 
 # Capítulo 1. Antes de la trenza
 
-Antes de tejer, la palma se prepara hasta convertirse en pajas. Una trenza se hace con cinco de ellas, que se cruzan, se aprietan y se apoyan unas sobre otras hasta volverse una sola cosa; ninguna sostiene sola el tejido. Este capítulo es ese momento antes de la trenza: el de preparar las ideas que se van a cruzar. Son tres, y separadas no alcanzan a explicar lo que viví en casa de Arcelia, pero juntas le dan forma: el oficio, el cuidado y la cocreación.
+Antes de tejer, la palma se prepara hasta convertirse en pajas. Una trenza se hace con cinco de ellas, que se cruzan, se aprietan y se apoyan unas sobre otras hasta volverse una sola cosa; ninguna sostiene sola el tejido. Este capítulo es ese momento antes de la trenza: el de preparar las ideas que se van a cruzar. Son tres, y separadas no alcanzan a explicar lo que viví en casa de Arcelia, pero juntas le dan forma: el oficio, el cuidado y la cocreación. A ellas se suma una cuarta que no es una idea, sino una herramienta: lo sensible. Es la forma en que yo percibo el entorno, y por eso me parece la manera adecuada de comunicar lo que encontré y de generar un efecto en quien se acerque.
 
 La pregunta con la que termina mi carta nace de los dos primeros. La respuesta que encontré, o más bien la forma de habitarla, nace del tercero.
 
@@ -25,7 +25,7 @@ Sin embargo, cuando fui a buscar ese saber en la casa de la cultura y en la bibl
 
 A este registro lo llamo *Braza*. En el Guamo, la braza es la medida con la que se cuenta la trenza: va de la punta de la mano al centro del pecho, y diez brazas hacen un corte, una tira de trenza de unos 17 metros con la que se cosen los sombreros (Roa Monroy y Durán, 2022). Es una medida que nace del cuerpo de quien teje. *Braza* toma ese nombre porque quiere ser eso: un tramo de memoria medido con el cuerpo, a la escala de las personas que lo contaron, que se suma a otros tramos sin pretender ser el oficio entero. Cuando en estas páginas aparezca *Braza*, en cursiva y con mayúscula, hablo de este registro; cuando aparezca braza, hablo de la medida de la trenza.
 
-Arcelia es cosedora, el último eslabón de esa cadena. En su trabajo conviven dos sombreros. El primero es el sombrero tradicional tolimense, el que usan los campesinos todos los días y reemplazan cada pocos meses. Ella lo vende por docenas a intermediarios que pagan poco, cuando quieren y sin decir a dónde lo llevan ni en cuánto lo venden. Es el que sostiene la casa, porque siempre hay demanda. El segundo es el sombrero de festival, el de las danzas y las fiestas folclóricas, lleno de color, flores y tejidos distintos. Ese lo vende directamente, se lo pagan mejor y es el que más disfruta hacer, porque ahí puede inventar, pero no hay muchos que lo busquen ni lo paguen.
+Arcelia es cosedora, el último eslabón de esa cadena. Cose dos tipos de sombrero: el tradicional tolimense, de uso diario, que vende por docenas a intermediarios y que sostiene la casa, y el de feria, lleno de color, en el que puede inventar, pero que pocos buscan y pagan. En el capítulo 4 cuento cómo se hace y se vende cada uno.
 
 Ticio Escobar (1986), crítico paraguayo, plantea que la frontera entre arte y artesanía no es natural, sino una jerarquía que decide a quién se le reconoce como creadora y a quién no. Néstor García Canclini (1982), por su parte, muestra cómo el mercado absorbe los objetos artesanales y los separa de quienes los hacen, de modo que el valor circula lejos de sus manos. En la casa de Arcelia esas dos ideas se vuelven concretas: ella es creadora, pero el sistema le paga sobre todo por la parte de su trabajo que no necesita de su creatividad, sino de su habilidad.
 
@@ -55,9 +55,9 @@ Sé que ver o tocar lo invisibilizado no hace que deje de serlo para quien no qu
 
 Esos estímulos no son inventados: son las sensaciones que yo misma viví en el Guamo, y fueron ellas las que me llevaron a entender el oficio de alguna forma. El calor de la tarde, el olor de la palma cocinándose, el peso de un moño en la mano, el sonido de la máquina de coser a oscuras. Por eso las sensaciones son el recurso que quiero usar: una manera de llevar a quien se acerque a ese espacio sin que tenga que estar en él.
 
-## Lo que se teje entre los tres
+## Lo que se teje entre todas
 
-Al cruzar estas tres ideas, mi rol como diseñadora cambia. Ya no se trata de explicar el oficio, ni de rescatarlo, ni de justificar ante nadie que el trabajo de Arcelia es valioso. Se trata de construir con ella, honrando lo que me permitió conocer y aprender.
+Al cruzar estas ideas y contarlas desde lo sensible, mi rol como diseñadora cambia. Ya no se trata de explicar el oficio, ni de rescatarlo, ni de justificar ante nadie que el trabajo de Arcelia es valioso. Se trata de construir con ella, honrando lo que me permitió conocer y aprender.
 
 Por eso pienso este proyecto como un cono de luz. La luz sale de un mismo punto, el encuentro con Arcelia y su familia, y desde ahí se abre y crece sin límite. El proyecto tiene una fuente, un inicio que puedo nombrar, pero su final es abierto.
 
