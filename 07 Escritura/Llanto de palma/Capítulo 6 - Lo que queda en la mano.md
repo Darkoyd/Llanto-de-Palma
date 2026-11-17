@@ -21,7 +21,7 @@ Por eso no ofrezco respuestas, sino preguntas. Las pongo sobre la mesa, y cada p
 
 ## Para quién
 
-*Braza*, el sombrero y la biblioteca gráfica y sonora son para quien quiera acercarse. Son para Arcelia y para mí, que los construimos juntas. Y, con mucha esperanza, son para quienes ya habitan el oficio y para las generaciones que vengan, por si algún día quieren saber cómo se vivía la palma en el Guamo y quiénes la sostenían.
+*Braza*, el sombrero y el paisaje sonoro son para quien quiera acercarse. Son para Arcelia y para mí, que los construimos juntas. Y, con mucha esperanza, son para quienes ya habitan el oficio y para las generaciones que vengan, por si algún día quieren saber cómo se vivía la palma en el Guamo y quiénes la sostenían.
 
 ## Lo que queda
 

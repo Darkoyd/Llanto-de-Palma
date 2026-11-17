@@ -2,7 +2,7 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 07
-actualizado: 2026-11-15
+actualizado: 2026-11-17
 tags: [escritura, capitulo]
 ---
 [[Capítulo 4 - Capas y capas de trabajo|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 6 - Lo que queda en la mano|siguiente →]]
@@ -13,7 +13,7 @@ Todo lo anterior, la carta, los hilos que se cruzan, las manos que me enseñaron
 
 ## Pregunta de investigación
 
-¿Cómo documentar y traducir lo que está invisibilizado en el oficio de la palma real del Guamo, junto a quienes lo sostienen, a lo sensible, para que permanezca en el pueblo como registro de memoria?
+¿Cómo documentar lo que está invisibilizado en el oficio de la palma real del Guamo, junto a quienes lo sostienen, y traducirlo a lo sensible para que permanezca en el pueblo como registro de memoria y reconocimiento de su valor?
 
 ## Objetivo general
 
@@ -22,11 +22,11 @@ Construir, en cocreación con Arcelia y su familia, piezas que guarden y hagan v
 ## Objetivos específicos
 
 1. Comprender la cadena del oficio y las condiciones de vida y de trabajo de quienes la sostienen, a partir de la convivencia, el diálogo y la deriva.
-2. Registrar, con el consentimiento de cada persona, las voces, los sonidos y las imágenes del oficio, y organizarlos en una biblioteca gráfica y sonora.
+2. Registrar, con el consentimiento de cada persona, las voces, los sonidos y las imágenes del oficio, y convertirlos en un paisaje sonoro.
 3. Cocrear con Arcelia una pieza que traduzca a la materia la tensión entre lo que el oficio muestra y lo que queda invisibilizado.
 4. Producir una pieza editorial que se quede en el Guamo como registro de la memoria del oficio.
 5. Reflexionar sobre el papel de la diseñadora como sujeto situado en procesos con comunidades artesanales.
 
-Los objetivos 2, 3 y 4 corresponden a los cortes del cono de luz que presento en el capítulo 7: la biblioteca gráfica y sonora, el sombrero y *Braza*.
+Los objetivos 2, 3 y 4 corresponden a los cortes del cono de luz que presento en el capítulo 7: el paisaje sonoro, el sombrero y *Braza*. Juntos componen el proyecto completo.
 
 [[Capítulo 4 - Capas y capas de trabajo|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 6 - Lo que queda en la mano|siguiente →]]

@@ -9,7 +9,7 @@ tags: [escritura, capitulo]
 
 # Capítulo 7. Debajo del ala
 
-Este capítulo presenta los cortes del cono de luz que alcanzamos a tejer: el sombrero que hicimos con Arcelia, las fotografías y el paisaje sonoro que lo acompañan, la forma de mostrarlo y *Braza*, con su biblioteca gráfica y sonora. Ninguno es el final del proyecto; cada uno es una manera distinta de acercarse a la misma luz.
+Este capítulo presenta los cortes del cono de luz que alcanzamos a tejer: el sombrero que hicimos con Arcelia, el paisaje sonoro y *Braza*, junto con las fotografías y la forma de mostrarlos. Juntos componen el proyecto completo, aunque ninguno es su final; cada uno es una manera distinta de acercarse a la misma luz.
 
 ## El sombrero
 
@@ -55,17 +55,17 @@ El orden gira, de nuevo, en torno al trenzado: muchas cosas que ocurren en paral
 
 Lo que debe sentir quien lo escucha no está escrito. Es una serie de provocaciones y reflexiones que surgen al condensar el oficio y sus voces. No puedo llevar a nadie al Guamo, pero escucharlo me devuelve allá, igual que a Arcelia. Y eso voltea la pregunta: ¿quién lo escucha? Tal vez alguien que lo oye desde la casa de la cultura y se siente en casa, porque su familia cocina palma o porque su primo la apea. O tal vez alguien que vive en Bogotá y nunca ha sentido cómo eriza la piel la tormenta húmeda del Guamo.
 
-*\[Pendiente: dónde y cómo suena el paisaje sonoro. Depende del montaje.\]*
+El paisaje sonoro se escucha a través de un código QR.
 
 ## El montaje
 
 El 8 de diciembre de 2026 presento el proyecto con un montaje que cierra esta primera parte del proceso. No es el final, sino un corte más del cono: el momento en que lo que tejimos en el Guamo se muestra fuera de él. Ahí estarán el sombrero, el paisaje sonoro, *Braza* y, posiblemente, algunas de las fotografías.
 
-*\[Pendiente: cómo se dispone el montaje: el perchero y la figura de palma, si el sombrero se puede tocar y cómo se invita a levantar el ala, dónde suena el paisaje sonoro y si las fotografías hacen parte.\]*
+*\[Pendiente: cómo se dispone el montaje: el perchero y la figura de palma, si el sombrero se puede tocar y cómo se invita a levantar el ala, dónde se ubica el código QR del paisaje sonoro y si las fotografías hacen parte.\]*
 
 ## *Braza*
 
-*Braza* es este documento. Lo que se lee aquí, impreso como libro y acompañado de imágenes, es la pieza editorial del proyecto. Su nombre viene de la medida con la que se cuenta la trenza en el Guamo: diez brazas hacen un corte, y con los cortes se cose el sombrero. Como una braza, este libro es apenas un tramo de algo más largo.
+*Braza* es este documento. Lo que se lee aquí, impreso como libro y acompañado de imágenes, es la pieza editorial del proyecto. Es un corte del cono de luz y, al mismo tiempo, se describe a sí mismo: cuenta el recorrido que lo hizo posible y los otros cortes que nacieron con él. Su nombre viene de la medida con la que se cuenta la trenza en el Guamo: diez brazas hacen un corte, y con los cortes se cose el sombrero. Como una braza, este libro es apenas un tramo de algo más largo.
 
 Imprimo cuatro ejemplares. Uno es para Arcelia, con quien construí lo que aquí se cuenta. Otro se queda en la casa de la cultura del Guamo y otro en la biblioteca del pueblo, los mismos lugares donde fui a buscar un registro físico del oficio y no lo encontré. El cuarto es para mí. Así, tres de los cuatro se quedan en el Guamo, y lo que no estaba en el lugar donde se oficia empieza a estar ahí.
 

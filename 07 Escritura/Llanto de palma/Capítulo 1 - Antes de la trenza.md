@@ -63,7 +63,7 @@ Por eso pienso este proyecto como un cono de luz. La luz sale de un mismo punto,
 
 Ninguna pieza puede iluminarlo todo: cada una es un corte de ese cono. Como en la geometría, donde cortar un mismo cono en ángulos distintos produce figuras distintas, cada corte toma su propia forma sin dejar de venir de la misma luz. Y como en el oficio, donde los cortes se cosen uno tras otro para formar el sombrero, cada pieza se une a otras sin ser el todo.
 
-*Braza*, este mismo documento impreso como libro, es uno de esos cortes: un registro de la memoria de la tejeduría de palma real que se queda en el Guamo, acompañado de una biblioteca gráfica de imágenes, sonidos y conversaciones. El sombrero que hicimos Arcelia y yo es otro. Y vendrán más, porque el cono sigue creciendo.
+*Braza*, este mismo documento impreso como libro, es uno de esos cortes: un registro de la memoria de la tejeduría de palma real que se queda en el Guamo. El sombrero que hicimos Arcelia y yo es otro, y el paisaje sonoro, un tercero. Y vendrán más, quizá una biblioteca gráfica y sonora con todo lo que registramos, porque el cono sigue creciendo.
 
 Decir que este proyecto no tiene final es también, para mí, un pequeño acto de resistencia. Un proyecto de grado suele entenderse como algo que empieza y termina: un requisito para acabar la carrera, hecho en un tiempo muy corto y del que se esperan resultados trascendentales. Yo creo que los proyectos valen en la medida en que pueden seguir creciendo, y este no termina con la entrega: aquí apenas encuentra uno de sus cortes.
 
