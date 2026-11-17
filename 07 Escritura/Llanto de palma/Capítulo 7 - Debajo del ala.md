@@ -2,7 +2,7 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 09
-actualizado: 2026-11-15
+actualizado: 2026-11-17
 tags: [escritura, capitulo]
 ---
 [[Capítulo 6 - Lo que queda en la mano|← anterior]] · [[Documento de grado|índice]] · [[Raíces|siguiente →]]
@@ -13,7 +13,7 @@ Este capítulo presenta los cortes del cono de luz que alcanzamos a tejer: el so
 
 ## El sombrero
 
-Dos mujeres a las que les gusta crear, Arcelia y Sara, hicieron un sombrero de 75 centímetros de radio. Lo planeamos durante una semana en casa de Arcelia y lo cosimos en dos días completos, con palma real, palma de coco, hilo de algodón, hilo de nylon, ribete plástico y tela negra; las palmas de color se tiñeron con anilina.
+Arcelia y yo, dos mujeres a las que nos gusta crear, hicimos un sombrero de 75 centímetros de radio. Lo planeamos durante una semana en casa de Arcelia y lo cosimos en dos días completos, con palma real, palma de coco, hilo de algodón, hilo de nylon, ribete plástico y tela negra; las palmas de color se tiñeron con anilina.
 
 Por fuera es el sombrero tradicional tolimense, el de combate, con una vuelta de tejido de coco a la mitad del ala, que es aún más tradicional. Es tan grande que, al ponérselo, el ala se dobla frente a la cara y cubre el rostro de quien lo lleva. Es una pequeña analogía de las artesanas: cargan el peso del sombrero tradicional, y ese peso las cubre y borra su identidad ante el mercado. Pero al acercarse y levantar el ala aparece un tesoro escondido, colorido y enorme, y también el rostro de quien porta ese conocimiento.
 
@@ -29,9 +29,9 @@ El interior se construyó con la idea de que el proceso de la palma real es como
 
 **La cocinada.** La palma llega para ser desvenada, enmoñada y puesta en la olla. Las capas de color y textura van de la madera, en tejido corroncho café y negro, al fuego, en amarillo, naranja y rojo; luego la olla, negra de hollín, y al final el amarillo de la palma ya cocinada.
 
-**La blanqueada.** Parece un proceso sencillo, pero tiene cuidados y condiciones muy específicas. La palma se tiende sobre el techo o la calle para que el sol intenso del Guamo la blanquee. Y así como el sol cumple su papel, también el sereno de la noche: el sol blanquea, y la noche y el agua desentorchan los moños. Las noches en el Guamo son despejadas, con luna y estrellas. No tiene una razón científica, pero creo que eso es lo que hace que todo funcione como magia: lo intenté en Bogotá y en Ibagué, y nunca funcionó igual. El sol y la luna guamunos simplemente no se pueden reemplazar.
+**La blanqueada.** Parece un proceso sencillo, pero tiene cuidados y condiciones muy específicas. La palma se tiende sobre el techo o la calle para que el sol intenso del Guamo la blanquee. Y así como el sol cumple su papel, también el sereno de la noche: el sol blanquea, y la noche y el agua desentorchan los moños. Las noches en el Guamo son despejadas, con luna y estrellas. No tengo una explicación científica, pero creo que eso es lo que hace que todo funcione como magia: lo intenté en Bogotá y en Ibagué, y nunca funcionó igual. El sol y la luna guamunos simplemente no se pueden reemplazar.
 
-**El rajado.** Al rajar la palma quedan como residuo las cabezas secas, las que van pegadas al ramo, de color café claro y una textura despeinada asombrosa. Tradicionalmente no se usan para nada, pero para mí fueron muy importantes para entender la anatomía de la planta: son el rastro de la fibra arrancada una a una. En el sombrero se alinean entre un tejido liso de palma sobre uno café de coco.
+**El rajado.** Al rajar la palma quedan como residuo las cabezas secas, las que van pegadas al ramo, de color café claro y una textura despeinada asombrosa. Tradicionalmente no se usan para nada, pero para mí fueron muy importantes para entender la anatomía de la planta: son el rastro de la fibra arrancada una a una. En el sombrero se alinean en una franja, entre un tejido liso de palma y uno café de coco.
 
 **El color.** Después de rajar llega el color, en cinco pequeños cuadros que, sin darnos cuenta, terminaron representando a cinco integrantes del proyecto. Cuando terminamos, le pregunté a Arcelia cuál de los parches sería ella, y me dijo que el rosado con verde. Luego me dijo que yo sería el multicolor de trenza crespa, "alborotada". Después, inevitablemente, vi a Carmen en el azul con morado, seria y organizada, y a Elena, expresiva, en el rosado con morado. Cuando solo quedaba el vinotinto con oro, dijimos las dos al mismo tiempo: "¡Alfonso!", con un pequeño guiño a la bandera del Tolima. El tinturado es un proceso desordenado, experimental y, sin duda, divertido: cada vez da resultados distintos, y eso hace que cada corte sea único.
 
@@ -41,7 +41,7 @@ El interior se construyó con la idea de que el proceso de la palma real es como
 
 ## Las fotografías
 
-En las fotos, el sombrero lo lleva una mujer tolimense que bien podría ser Arcelia o cualquier otra artesana del pueblo. Viste de blanco. El vestido es una capa que cubre, pero no intenta esconder nada: es una persona vulnerable y común, como cualquiera que carga el peso del oficio.
+En las fotos, el sombrero lo lleva una mujer tolimense que bien podría ser Arcelia o cualquier otra artesana del pueblo. Viste de blanco. El vestido es una capa que cubre, pero no intenta esconder nada: quien lo lleva es una persona vulnerable y común, como cualquiera que carga el peso del oficio.
 
 El sombrero se concibió y se creó en el Guamo, en casa de Arcelia, y por eso era importante no sacarlo de su origen. Las fotos se tomaron frente a su casa y en su barrio, y también en el Puente Colgante de Tablas Calicanto, sobre el río Luisa. El puente, hecho de piedra, ladrillo, cables de acero y tablas de madera, sigue usándose todos los días como paso peatonal, y la propia Alcaldía lo describe como el símbolo de identidad más querido del Guamo y un monumento a la memoria y la resiliencia del pueblo (Alcaldía del Guamo, 2025). Un sombrero que habla de memoria tiene ahí su lugar.
 

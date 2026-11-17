@@ -2,7 +2,7 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 06
-actualizado: 2026-11-16
+actualizado: 2026-11-17
 tags: [escritura, capitulo]
 ---
 [[Capítulo 3 - Vivir, no solo existir|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 5 - La pregunta|siguiente →]]
@@ -22,7 +22,7 @@ El sombrero no lo hace una sola persona. En la familia de Arcelia muchos ocupan 
 
 Elena lo explica sin rodeos mientras mira las cosas que Arcelia ha cosido: todo eso se hace con la trenza que ellos tejen. "Nosotros no sabemos coser, pero ella sí cose; nosotros solo tejemos". Ellos hacen el primer proceso y Arcelia lo convierte en algo más especial, en un producto final. Es un trabajo colectivo, aunque al final el sombrero llegue a otras manos sin ningún nombre.
 
-## Los que apean a la palma
+## Los que apean la palma
 
 Antes de todo esto están los palmeros. Floro Devía Díaz y Jesús Antonio Díaz me llevaron al palmar, y ahí entendí que la primera capa del oficio es también la más arriesgada. Hay que subir con una guadua, cuidarse de las culebras y de los alacranes, y nunca ir solo: "siempre tienen que ser dos, uno encaramado y otro abajo, mirando el peligro y cuidando que nadie le haga la picardía de quitarle la guadua y dejarlo allá arriba", explica Jesús. Floro reconoce que siempre le ha dado miedo.
 
@@ -64,7 +64,7 @@ Eso me deja preguntas que no pretendo resolver aquí, pero que creo necesario de
 
 ## Lo que compite
 
-El oficio también compite con productos que imitan su forma a menor precio o con otro acabado. Carmen me contó que mucha gente prefiere pagar entre ochenta y noventa mil pesos por un sombrero vueltiado, de esos que vienen "súper tejidos", y no compra el que hacen ellas, que también es artesanal: "esto no pierde la esencia". Con los orillos que se le quitan a la palma, Carmen hace escobas para barrer patios de tierra, que vende a doce mil pesos con palo y todo. Frente a una escoba china que cuesta la mitad, ¿quién va a querer comprarla?
+El oficio también compite con productos que imitan su forma a menor precio o con otro acabado. Carmen me contó que mucha gente prefiere pagar entre ochenta y noventa mil pesos por un sombrero *vueltiado*, de esos que vienen "súper tejidos", y no compra el que hacen ellas, que también es artesanal: "esto no pierde la esencia". Con los orillos que se le quitan a la palma, Carmen hace escobas para barrer patios de tierra, que vende a doce mil pesos con palo y todo. Frente a una escoba china que cuesta la mitad, ¿quién va a querer comprar la suya?
 
 ## El tiempo que no se cuenta
 
@@ -86,7 +86,7 @@ Arcelia aprendió como aprendieron casi todas: en la casa. "En la casa todas tej
 
 Esa cadena de aprendizaje, sin embargo, se está rompiendo. En casa de Arcelia todos saben tejer, pero nadie lo hace. No hay interés, y es difícil que lo haya cuando lo que se ve es a una madre que se mata trabajando y recibe a cambio una remuneración que no corresponde a ese esfuerzo.
 
-Que los hijos no tejan también tiene otra cara. En muchos casos, como el de las hijas de Arcelia, las madres y los padres han trabajado precisamente para que la realidad y las oportunidades de sus hijos sean distintas. Emily, una de sus gemelas, es policía, y Karen es psicóloga. Estudiar fuera del pueblo es una oportunidad a la que muchas mujeres como Arcelia no pudieron acceder, y que ella ayudó a hacer posible para sus hijas cosiendo sombreros.
+Que los hijos no tejan también tiene otra cara. En muchos casos, como el de las hijas de Arcelia, las madres y los padres han trabajado precisamente para que la realidad y las oportunidades de sus hijos sean distintas. Emily es policía y Karen es psicóloga. Estudiar fuera del pueblo es una oportunidad a la que muchas mujeres como Arcelia no pudieron acceder, y que ella ayudó a hacer posible para sus hijas cosiendo sombreros.
 
 Hoy esa transmisión también pasa por la escuela. Sandra Guzmán lleva cinco años enseñando el oficio en un colegio del Guamo: "yo estoy entregando conocimiento y motivando". Uno de sus estudiantes le contó que estaba estrenando uniforme, porque lo había comprado tejiendo en vacaciones. En esa frase cabe todo: el oficio como herencia, como orgullo y como sustento, desde niño.
 

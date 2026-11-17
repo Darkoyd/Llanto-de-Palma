@@ -2,7 +2,7 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 03
-actualizado: 2026-11-16
+actualizado: 2026-11-17
 tags: [escritura, capitulo]
 ---
 [[02 Índice|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 2 - Otras manos que tejen|siguiente →]]
@@ -25,9 +25,9 @@ Sin embargo, cuando fui a buscar ese saber en la casa de la cultura y en la bibl
 
 A este registro lo llamo *Braza*. En el Guamo, la braza es la medida con la que se cuenta la trenza: va de la punta de la mano al centro del pecho, y diez brazas hacen un corte, una tira de trenza de unos 17 metros con la que se cosen los sombreros (Roa Monroy y Durán, 2022). Es una medida que nace del cuerpo de quien teje. *Braza* toma ese nombre porque quiere ser eso: un tramo de memoria medido con el cuerpo, a la escala de las personas que lo contaron, que se suma a otros tramos sin pretender ser el oficio entero. Cuando en estas páginas aparezca *Braza*, en cursiva y con mayúscula, hablo de este registro; cuando aparezca braza, hablo de la medida de la trenza.
 
-Arcelia es cosedora, el último eslabón de esa cadena. En su trabajo conviven dos sombreros. El primero es el sombrero tradicional tolimense, el que usan los campesinos todos los días y reemplazan cada pocos meses. Ella lo vende por docenas a intermediarios que pagan poco, cuando quieren y sin decir a dónde lo llevan ni en cuánto lo venden. Es el que sostiene la casa, porque siempre hay demanda. El segundo es el sombrero de festival, el de las danzas y las fiestas folclóricas, lleno de color, flores y tejidos distintos. Ese lo vende directamente, se lo pagan mejor y es el que más disfruta hacer, porque ahí puede inventar pero no hay muchos que lo busquen ni paguen.
+Arcelia es cosedora, el último eslabón de esa cadena. En su trabajo conviven dos sombreros. El primero es el sombrero tradicional tolimense, el que usan los campesinos todos los días y reemplazan cada pocos meses. Ella lo vende por docenas a intermediarios que pagan poco, cuando quieren y sin decir a dónde lo llevan ni en cuánto lo venden. Es el que sostiene la casa, porque siempre hay demanda. El segundo es el sombrero de festival, el de las danzas y las fiestas folclóricas, lleno de color, flores y tejidos distintos. Ese lo vende directamente, se lo pagan mejor y es el que más disfruta hacer, porque ahí puede inventar, pero no hay muchos que lo busquen ni lo paguen.
 
-Ticio Escobar, crítico paraguayo, plantea que la frontera entre arte y artesanía no es natural, sino una jerarquía que decide a quién se le reconoce como creadora y a quién no. Néstor García Canclini, por su parte, muestra cómo el mercado absorbe los objetos artesanales y los separa de quienes los hacen, de modo que el valor circula lejos de sus manos. En la casa de Arcelia esas dos ideas se vuelven concretas: ella es creadora, pero el sistema le paga sobre todo por la parte de su trabajo que no necesita de su creatividad, pero sí de su habilidad.
+Ticio Escobar, crítico paraguayo, plantea que la frontera entre arte y artesanía no es natural, sino una jerarquía que decide a quién se le reconoce como creadora y a quién no. Néstor García Canclini, por su parte, muestra cómo el mercado absorbe los objetos artesanales y los separa de quienes los hacen, de modo que el valor circula lejos de sus manos. En la casa de Arcelia esas dos ideas se vuelven concretas: ella es creadora, pero el sistema le paga sobre todo por la parte de su trabajo que no necesita de su creatividad, sino de su habilidad.
 
 ## El cuidado
 
@@ -39,7 +39,7 @@ En el Guamo encontré el cuidado en tres lugares. Está en el trabajo de Arcelia
 
 ## La cocreación
 
-Durante el proceso tuve que preguntarme desde dónde miraba. No soy el objeto de esta investigación, pero tampoco puedo mirar desde afuera, como si no estuviera ahí. Donna Haraway propone que todo conocimiento es situado: viene de un cuerpo, de un lugar y de una relación. El mío viene de una diseñadora de ciudad, estudiante, que fue acogida en una casa y aprendió de una familia. Desde ahí miro, y desde ahí me transformo.
+Durante el proceso tuve que preguntarme desde dónde miraba. No soy el objeto de esta investigación, pero tampoco puedo mirar desde afuera, como si no estuviera ahí. Donna Haraway propone que todo conocimiento es situado: viene de un cuerpo, de un lugar y de una relación. El mío es el de una diseñadora de ciudad, estudiante, que fue acogida en una casa y aprendió de una familia. Desde ahí miro, y desde ahí me transformo.
 
 Orlando Fals Borda, con la investigación-acción participativa, defendió que el conocimiento se construye con las comunidades y no sobre ellas. De los pescadores y campesinos del Caribe colombiano tomó la palabra *sentipensar*: pensar con el cuerpo y con el corazón al mismo tiempo. Arturo Escobar la retoma para imaginar diseños hechos desde los territorios; Alfredo Gutiérrez Borrero recuerda que las comunidades siempre han diseñado, aunque la disciplina no lo nombre así; y Sasha Costanza-Chock, desde la justicia en el diseño, insiste en que quienes viven las consecuencias de un diseño deben estar en el centro de las decisiones.
 
@@ -59,11 +59,11 @@ Esos estímulos no son inventados: son las sensaciones que yo misma viví en el 
 
 Al cruzar estas tres ideas, mi rol como diseñadora cambia. Ya no se trata de explicar el oficio, ni de rescatarlo, ni de justificar ante nadie que el trabajo de Arcelia es valioso. Se trata de construir con ella, honrando lo que me permitió conocer y aprender.
 
-Por eso pienso este proyecto como un cono de luz. La luz sale de un mismo punto, el encuentro con Arcelia y su familia, y desde ahí se abre y crece sin límite. El proyecto tiene una fuente, un inicio que puedo nombrar, pero su final es impalpable.
+Por eso pienso este proyecto como un cono de luz. La luz sale de un mismo punto, el encuentro con Arcelia y su familia, y desde ahí se abre y crece sin límite. El proyecto tiene una fuente, un inicio que puedo nombrar, pero su final es abierto.
 
 Ninguna pieza puede iluminarlo todo: cada una es un corte de ese cono. Como en la geometría, donde cortar un mismo cono en ángulos distintos produce figuras distintas, cada corte toma su propia forma sin dejar de venir de la misma luz. Y como en el oficio, donde los cortes se cosen uno tras otro para formar el sombrero, cada pieza se une a otras sin ser el todo.
 
-*Braza* es uno de esos cortes: un registro de la memoria de la tejeduría de palma real que se queda en el Guamo, acompañado de una biblioteca gráfica de imágenes, sonidos y conversaciones. El sombrero que hicimos juntas con Arcelia es otro. Y vendrán más, porque el cono sigue creciendo.
+*Braza* es uno de esos cortes: un registro de la memoria de la tejeduría de palma real que se queda en el Guamo, acompañado de una biblioteca gráfica de imágenes, sonidos y conversaciones. El sombrero que hicimos Arcelia y yo es otro. Y vendrán más, porque el cono sigue creciendo.
 
 Decir que este proyecto no tiene final es también, para mí, un pequeño acto de resistencia. Un proyecto de grado suele entenderse como algo que empieza y termina: un requisito para acabar la carrera, hecho en un tiempo muy corto y del que se esperan resultados trascendentales. Yo creo que los proyectos valen en la medida en que pueden seguir creciendo, y este no termina con la entrega: aquí apenas encuentra uno de sus cortes.
 

@@ -2,7 +2,7 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 08
-actualizado: 2026-11-15
+actualizado: 2026-11-17
 tags: [escritura, capitulo]
 ---
 [[Capítulo 5 - La pregunta|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 7 - Debajo del ala|siguiente →]]
@@ -21,7 +21,7 @@ Por eso no ofrezco respuestas, sino preguntas. Las pongo sobre la mesa, y cada p
 
 ## Para quién
 
-*Braza*, el sombrero y la biblioteca gráfica y sonora son para quien quiera acercarse. Son para Arcelia y para mí, que lo construimos juntas. Y, con mucha esperanza, son para quienes ya habitan el oficio y para las generaciones que vengan, por si algún día quieren saber cómo se vivía la palma en el Guamo y quiénes la sostenían.
+*Braza*, el sombrero y la biblioteca gráfica y sonora son para quien quiera acercarse. Son para Arcelia y para mí, que los construimos juntas. Y, con mucha esperanza, son para quienes ya habitan el oficio y para las generaciones que vengan, por si algún día quieren saber cómo se vivía la palma en el Guamo y quiénes la sostenían.
 
 ## Lo que queda
 
