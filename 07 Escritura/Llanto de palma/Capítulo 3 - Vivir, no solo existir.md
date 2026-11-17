@@ -1,0 +1,70 @@
+---
+tipo: capitulo
+documento: Llanto de palma, un grito tejido
+orden: 05
+actualizado: 2026-11-16
+tags: [escritura, capitulo]
+---
+[[Capítulo 2 - Otras manos que tejen|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 4 - Capas y capas de trabajo|siguiente →]]
+
+# Capítulo 3. Vivir, no solo existir
+
+Soy una persona de métodos organizados. Me gusta planear, averiguar y saber con certeza a dónde voy. Este proyecto me pidió lo contrario. Muchas de las cosas que necesitaba saber antes de viajar no las sabía nadie, ni siquiera Arcelia: dónde iba a dormir, quiénes estarían dispuestos a mostrarme su trabajo, qué iba a encontrar. Lo único seguro era que Arcelia me iba a recibir en su casa. Este capítulo cuenta cómo, en lugar de dirigir la corriente, aprendí a seguirla.
+
+## Llegar sin saber
+
+Conocí la deriva en un viaje de estudio a Ambalema, cuando apenas empezaba a imaginar las rutas posibles de este proyecto. La deriva, tal como la propuso Guy Debord con los situacionistas, consiste en dejarse llevar por un lugar y por lo que sucede en él, renunciando a los motivos habituales de desplazamiento para dejarse atraer por lo que el terreno y los encuentros ofrecen (Debord, 1958). Para alguien acostumbrada a planear, fue una herramienta paradójica, pero resultó ser la más adecuada: planear no era posible. No saber nada fue la base para descubrirlo todo y para permitirme asombrarme con todo.
+
+Eso no significa que llegara sin propósito. Para Debord, la deriva tiene dos caras que conviven: dejarse llevar por lo que el terreno ofrece y, al mismo tiempo, la intención de conocerlo y comprenderlo (Debord, 1958). Lo que se abandona no es el propósito, sino el itinerario. Yo llegué con una intención, no con un plan: quería conocer el oficio y a las personas que lo sostienen, pero dejé que la casa y la familia de Arcelia marcaran el camino día a día. Debord pensó la deriva para recorrer ciudades; yo la llevé a la vida de una casa y de un pueblo.
+
+La deriva fue el método de mi primer viaje, no de todo el proyecto. En el segundo ya había planeación: días para pensar el sombrero con Arcelia y dos días para hacerlo. Ahí el método pasó de dejarme llevar a construir juntas, y de ese cambio hablan las siguientes páginas.
+
+## Las manos que me enseñaron
+
+Aprendí el oficio, entre comillas, todo en desorden, y cada persona me abrió una capa distinta. Elena Arciniegas Calderón, hija de Carmen, me enseñó a desvenar la palma, a enmoñarla y a cocinarla. Ese mismo día, Alfonso, esposo de Carmen, me mostró cómo se blanquea sobre el tejado de zinc. Carmen me enseñó a trenzar, y Alfonso, a hacer el inicio de la trenza. Arcelia me enseñó que para trenzar se usa la palma rajada, y también la tinción y la costura. Lo último que aprendí fue la cosecha, y fue el broche de oro de ese primer viaje: ya sabía mucho de la palma, pero nada de quienes se suben a las palmas para bajarla. Eso me lo enseñaron Floro Devía Díaz y Jesús Antonio Díaz, adentrándome en un laberinto de palmas, un lugar precioso, pero al cual se le debe respeto; en palabras de Jesús: "Las brujas lo pierden a uno".
+
+Hubo un momento que me abrió los ojos sobre la situación real del oficio. En casa de Carmen y Alfonso le pregunté a Carmen cuántos cortes podían hacer en un día. Me contó que se levanta a las cuatro de la mañana con su café y teje hasta las tres de la tarde: cinco cortes ella y entre tres y cuatro Alfonso. Es muchísimo trabajo para un día, y todo se volvió claro cuando me dijeron que cada corte se vende a cinco mil pesos. Su capacidad máxima en una jornada es de veinticinco mil pesos, sin descontar lo que les costó la palma. El oficio es lo que les da la vida y, al mismo tiempo, lo que se la quita.
+
+## Buscar lo que ya existía
+
+En las bibliotecas de la universidad y en internet encontré poca información aparte de los documentos de Artesanías de Colombia y algunas investigaciones. Por eso decidí ir a la casa de la cultura y a la biblioteca del Guamo. Llegué preguntando con mucha seguridad por la sección de libros de registro histórico de la tejeduría, y la respuesta me sorprendió: no había ninguno. Allí conocí a Daniel Sosa, coordinador de Cultura y Turismo, quien amablemente me compartió la revista educativa de la Alcaldía y me contó que no existía nada en físico, pero que era algo en lo que estaban trabajando: recoger la información de la mano de los ancianos y las ancianas del barrio El Carmen. De esa conversación nació mi intención de convertir este proyecto en algo tangible y accesible para las personas del Guamo y para quien quiera conocer una pequeña fracción de la memoria de la palma y a quienes alimenta.
+
+## Quedarse
+
+En el segundo viaje me quedé dos semanas en casa de Arcelia. La rutina era repetitiva, pero cada día traía sus pequeñas misiones. Me levantaba, me bañaba y saludaba a todos. Karen, una de las hijas de Arcelia, y Javier se iban a trabajar y Arcelia llevaba en moto a Tanio, como le dicen a Estanislao, el tío de Arcelia, quien tiene una discapacidad visual desde hace varios años, al comedor comunitario donde se reúne con otros adultos mayores a desayunar, almorzar y hacer actividades. Cuando volvía, Arcelia preparaba el desayuno, y ahí sentía que el día empezaba de verdad, hacia las diez de la mañana, cuando le daba el tetero a Santiago y él se quedaba dormido.
+
+El sueño del bebé era la ventana para trabajar. A veces Arcelia se sentaba en la máquina a hacer copas de sombrero, que siempre son el primer paso, pero el trabajo se interrumpía: había que cocinar el almuerzo, tarea que a veces compartía con Javier, su esposo; Santiago se despertaba; llegaban señoras a vender cortes o intermediarios a recoger sombreros. Mi papel era acompañarla en todo y ayudar en lo que pudiera: cuidar a Santiago, lavar la loza, hacer vueltas con ella. Pasaban las horas y la luz se iba; Karen volvía a casa, se encargaba de estar con Santiago, y esos eran mis pequeños instantes de tener la atención de Arcelia entre hacer la cena, ver la novela y coser. Los días en el Guamo son tan calientes como tranquilos.
+
+Fui a aprender de Arcelia y terminé aprendiendo de su vida y de su cotidianidad. Me vi inmersa en conversaciones y experiencias íntimas de ella y de su familia que no es necesario contar aquí, pero que me permitieron conocerlos de verdad y construir con ellos una relación de amistad que aprecio y respeto. Me abrieron las puertas de su casa y un poco de sus almas, y por eso este proyecto trasciende a un plano humano y relacional.
+
+Pasaron varios días antes de que siquiera empezáramos a hablar de cómo íbamos a construir el sombrero. No todo tenía que girar en torno a tejer y coser: también quise estar presente en los demás espacios de su vida, desde acompañar a Arcelia a la Alcaldía hasta llevar a Santiago a pedir dulces en Halloween. Eso también quedó en las imágenes del proyecto.
+
+## Un lenguaje que no era el de mis bocetos
+
+En medio de la rutina encontrábamos espacios para conversar sobre su vida, sobre la mía y sobre el proyecto. Yo le contaba lo que imaginaba, pero muchas veces ella no me entendía. Ese fue un punto de quiebre. Como diseñadores nos gusta decir que sabemos trabajar con comunidades, pero a la hora de la verdad no siempre tenemos herramientas de comunicación alineadas con las personas y sus entornos. Eso fue lo que me pasó: Arcelia me escuchaba, pero mis bocetos y palabras como "cartografía" no le decían nada.
+
+Yo estaba frustrada, sentía que solo hablaba yo y que ella no me contaba lo que pensaba o imaginaba. Hasta que me dijo: "¡Ash, no! Pues arranquemos de una vez a hacerlo". Ella claramente imaginaba cosas, y empezó a plasmarlas e hilarlas directamente en el sombrero. Llegó entonces un momento catártico: las dos solas en la oscuridad, acompañadas por las chicharras, cosiendo e intercambiando puntos de vista, mientras todo dejaba de ser pajas sueltas y se convertía en una gran trenza apretada por las manos de las dos.
+
+## Coser juntas
+
+Coser juntas, conversando mientras las manos trabajaban, resultó ser nuestra mejor forma de comunicarnos. Es lo que Orlando Fals Borda llamó *sentipensar*: pensar con el cuerpo y con el corazón al mismo tiempo (Fals Borda, 2009). Las decisiones se tomaron así, y la autoría circuló entre las dos.
+
+Arcelia tiene una habilidad asombrosa para la composición. Sabe cuánto color es justo y cuántas vueltas blancas le dan el balance perfecto. Yo pensaba en combinaciones de colores, pero ella tiene una precisión impresionante para equilibrarlas sin que todo se vuelva una explosión.
+
+La franja azul y blanca del sombrero fue una idea mía que ella nunca había hecho: intercalar los colores en una misma vuelta. Yo cortaba trozos azules de distintos tamaños y ella me seguía, cosiéndolos, aunque en su cara se veía la confusión; cuando se lo expliqué con palabras no me entendía, pero cosiéndolo sí. Entre risas le dije: "Confía en el proceso, se va a ver como el cielo". Ella solo me miraba, y después reconoció la idea y le gustó. Luego fue ella quien tuvo una idea: pegar flecos en las secciones de colores del final. Yo no entendía muy bien lo que imaginaba, y me decía, riéndose: "Mamita, confíe en el proceso".
+
+## Registrar la vida
+
+Usé grabadoras Zoom y mi cámara digital para registrar en audio y video. Con el tiempo entendí que todo era valioso, porque las conversaciones más profundas no se planean, así que empecé a grabar también mientras hacíamos tareas cotidianas, sobre todo en la máquina de coser, sentadas una frente a la otra. Algunos familiares empezaron a llamarme "la fotógrafa", porque siempre salía de la casa con la cámara y una grabadora. Cada salida traía sorpresas, aunque no fuera a hacer nada relacionado con la palma, y así la documentación salió del plano formal de la tejeduría y entró en la vida diaria: un perrito, un señor vendiendo bizcochos, una mujer tejiendo, niños en el parque, motos, tanques de agua y hasta árboles de colores. Muchas conversaciones valiosas no quedaron grabadas; permanecerán en mi memoria.
+
+Todas las personas que aparecen en las grabaciones firmaron un consentimiento informado, en el que cada quien decidió si autorizaba fotografías y videos, grabaciones de su voz y el uso de su nombre. A quienes no saben leer o escribir se les leyó el documento y se les preguntó si estaban de acuerdo, y esa respuesta quedó grabada. Ese material forma la biblioteca gráfica del proyecto: imágenes, grabaciones de audio, videos y un paisaje sonoro. Ninguno de estos materiales se vende ni se usa con fines comerciales.
+
+Con Arcelia acordamos un pago por su tiempo, su trabajo y su hospitalidad, y compartimos la autoría de lo que hicimos juntas: el sombrero es propiedad de las dos.
+
+## Estar presente
+
+Permanentemente me cuestioné mi rol como diseñadora. Pero puedo decir con confianza que dejé de lado muchos de mis propios intereses, que disfruté de verdad el tiempo que pasé allí y que los momentos que no estaban dedicados al proyecto los invertí con cariño.
+
+Si tuviera que nombrar esta metodología con mis propias palabras, la llamaría vivir, no solo existir. Podemos existir en un lugar sin ser parte de lo que sucede en él. Abrirse a vivirlo, estar presente, es donde todo empieza a tener sentido.
+
+[[Capítulo 2 - Otras manos que tejen|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 4 - Capas y capas de trabajo|siguiente →]]
