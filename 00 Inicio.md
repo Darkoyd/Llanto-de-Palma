@@ -62,6 +62,11 @@ Del palmar a la costura:
 - [[Sonidos pasos y palma]]
 - [[Plamnteamiento del sombrero]] *(transcripción automática)*
 - [[Almuerzo un día normal]] *(transcripción automática)*
+- [[Lluvia noche 4]] *(paisaje sonoro)*
+- [[Lluvia noche 3]] *(paisaje sonoro)*
+- [[Lluvia noche 2]] *(paisaje sonoro)*
+- [[Lluvia noche]] *(paisaje sonoro)*
+- [[Biscochos]] *(paisaje sonoro)*
 
 ## Referentes
 - [[Artesanías de Colombia — Referencial de tejeduría en palma real]]

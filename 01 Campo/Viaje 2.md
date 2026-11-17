@@ -18,3 +18,12 @@ Están en la carpeta "Audios viaje 1", pero son de este viaje.
 
 - [[Plamnteamiento del sombrero]]
 - [[Almuerzo un día normal]]
+
+### Paisaje sonoro (sin transcripción)
+Grabados la noche del ~30 de octubre (fecha calculada, la grabadora la tenía mal).
+
+- [[Lluvia noche 4]] — 3:02
+- [[Lluvia noche 3]] — 0:25
+- [[Lluvia noche 2]] — 1:00
+- [[Lluvia noche]] — 0:19
+- [[Biscochos]] — 0:28
