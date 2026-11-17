@@ -2,7 +2,7 @@
 tipo: referente
 tags: [referente]
 ---
-# Otros referentes (sin PDF)
+ # Otros referentes (sin PDF)
 
 ## Teóricos
 - Guy Debord — la deriva (metodología del viaje 1)
