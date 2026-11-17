@@ -11,7 +11,7 @@ tags: [escritura, capitulo]
 
 Volver del Guamo fue algo que no esperaba que fuera tan triste. ¿Cómo es posible volver completamente a la normalidad después de pasar una semana en casa de una familia que nunca había visto antes, pero que de alguna forma se convirtió en la mía por seis días?
 
-Conocí a Arcelia y a su familia en el Tolima. Arcelia dedica todo su día a cuidar de su casa, de su nieto Santiago y de su tío Estanislao, y a coser sombreros de palma real, al igual que otras seiscientas personas del pueblo.
+Conocí a Arcelia y a su familia en el Tolima. Arcelia dedica todo su día a cuidar de su casa, de su nieto Santiago y de su tío Estanislao, y a coser sombreros de palma real. No está sola: en el pueblo hay por lo menos seiscientos tejedores de palma censados, y seguramente son más (S. Guzmán, comunicación personal, 31 de agosto de 2026).
 
 Cuando me interesé en las artesanías del Guamo y en la palma real, no llegué a imaginar lo triste y frustrante que iba a ser descubrir las capas y capas y capas de trabajo que tiene cada sombrero.
 

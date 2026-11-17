@@ -2,7 +2,7 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 10
-actualizado: 2026-11-15
+actualizado: 2026-11-17
 tags: [escritura, capitulo]
 ---
 [[Capítulo 7 - Debajo del ala|← anterior]] · [[Documento de grado|índice]]
@@ -31,11 +31,13 @@ Costanza-Chock, S. (2020). *Design justice: Community-led practices to build the
 
 Debord, G. (1958). Teoría de la deriva. *Internationale Situationniste, 2*.
 
-Escobar, A. (2016). *Autonomía y diseño: La realización de lo comunal*. Universidad del Cauca.
+Escobar, A. (2017). *Autonomía y diseño: La realización de lo comunal* (C. Gnecco, Trad.). Tinta Limón. (Primera edición en castellano: Universidad del Cauca, 2016).
 
 Escobar, T. (1986). *El mito del arte y el mito del pueblo: Cuestiones sobre arte popular* [verificar editorial y edición].
 
-Fals Borda, O. (2009). *Una sociología sentipensante para América Latina*. CLACSO; Siglo del Hombre.
+Fals Borda, O. (2009a). Cómo investigar la realidad para transformarla. En V. M. Moncayo (Comp.), *Una sociología sentipensante para América Latina* (pp. 253–301). CLACSO; Siglo del Hombre. (Trabajo original publicado en 1979).
+
+Fals Borda, O. (2009b). *Una sociología sentipensante para América Latina* (V. M. Moncayo, Comp.). CLACSO; Siglo del Hombre.
 
 Federici, S. (2013). *Revolución en punto cero: Trabajo doméstico, reproducción y luchas feministas*. Traficantes de Sueños.
 
@@ -63,7 +65,7 @@ Vásquez, L. (2020). *Canto de las Abuelas* [21 grabaciones de piedras de ríos 
 
 Vera, B. (2026). Tania Candiani y las formas invisibles de la escucha. *Neo2*. https://www.neo2.com/tania-candiani-y-las-formas-invisibles-de-la-escucha/ [verificar fecha]
 
-El conversatorio «Reflexiones en torno a los procesos creativos y comunitarios» (3 de octubre de 2026) se cita solo en el texto como comunicación personal, como pide APA.
+El conversatorio «Reflexiones en torno a los procesos creativos y comunitarios» (3 de octubre de 2026) y la entrevista con Sandra Liliana Guzmán (31 de agosto de 2026) se citan solo en el texto como comunicación personal, como pide APA.
 
 ## Prensa
 

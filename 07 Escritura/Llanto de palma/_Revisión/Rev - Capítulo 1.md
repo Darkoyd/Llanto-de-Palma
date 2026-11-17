@@ -16,5 +16,6 @@ capitulo: "[[Capítulo 1 - Antes de la trenza]]"
   → "Impalpable" significa que no se puede tocar. ¿Quizá "indefinido" o "abierto"?
 - [x] **R1-06** · `redacción` · "El sombrero que hicimos juntas con Arcelia"
   → Es redundante: "que hice con Arcelia" o "que hicimos Arcelia y yo".
-- [ ] **R1-07** · `cita` · Ticio Escobar, García Canclini, Haraway, Fals Borda, Arturo Escobar, Gutiérrez Borrero, Costanza-Chock
+- [x] **R1-07** · `cita` · Ticio Escobar, García Canclini, Haraway, Fals Borda, Arturo Escobar, Gutiérrez Borrero, Costanza-Chock
   → Las citas no llevan año entre paréntesis. APA lo exige.
+  ✓ Años agregados. Fals Borda se cita como 1979/2009a (IAP, texto de 1979 en la antología) y 2009b (sentipensar); Arturo Escobar pasó a 2017 (edición Tinta Limón del PDF). Raíces actualizado.
