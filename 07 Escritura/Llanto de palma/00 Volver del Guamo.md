@@ -7,7 +7,7 @@ tags: [escritura, capitulo]
 ---
 [[Documento de grado|índice]] · [[01 Abstract|siguiente →]]
 
-# Volver del Guamo
+# Prefacio: Volver del Guamo
 
 Volver del Guamo fue algo que no esperaba que fuera tan triste. ¿Cómo es posible volver completamente a la normalidad después de pasar una semana en casa de una familia que nunca había visto antes, pero que de alguna forma se convirtió en la mía por seis días?
 
