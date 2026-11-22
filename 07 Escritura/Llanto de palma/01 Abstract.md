@@ -14,12 +14,11 @@ Borrador para revisión · 17 de noviembre de 2026
 
 # Abstract
 
-El trabajo en palma real hecho en el Guamo forma parte de la tradición artesanal folclorica de la región desde tiempos precoloniales. Es un saber que vive en las personas y no en los documentos. Estas piezas se elaboran por muchas manos de palmeros, tejedoras y cosedoras. En cada capa el trabajo se paga tan barato que las cuentas no cuentan. A esta labor se le suma el tiempo del cuidado, el cual no aparece en ninguna factura. *Llanto de palma, un grito tejido* es un proyecto de grado en diseño que nace de la convivencia con Arcelia, cosedora de sombreros de palma real en el Guamo y su familia.
+El trabajo en palma real hecho en el Guamo forma parte de la tradición artesanal folclorica de la región desde tiempos precoloniales. Es un saber que vive en las personas y no en los documentos. Estas piezas se elaboran por muchas manos de palmeros, tejedoras y cosedoras. En cada capa el trabajo se paga tan barato que las cuentas no cuentan. A esta labor se le suma el tiempo del cuidado, el cual no aparece en ninguna factura. *Llanto de palma, un grito tejido* es un proyecto de grado en diseño que nace de la convivencia con Arcelia y su familia, cosedora de sombreros de palma real en el Guamo.
 
 
 
 ___
-*Llanto de palma, un grito tejido* es un proyecto de grado en diseño que nace de la convivencia con Arcelia, cosedora de sombreros de palma real en el Guamo, Tolima, y con su familia. El sombrero tradicional tolimense pasa por muchas manos, palmeros, tejedoras y cosedoras, y en cada capa el trabajo se paga tan barato que las cuentas no cierran. A eso se suma el tiempo de cuidado, que no aparece en ningún precio, y un saber que vive en las personas y no en los documentos: en el pueblo no existe un registro físico del oficio.
 
 A partir de tres ideas, el oficio, el cuidado y la cocreación, trenzada_.s desde lo sensible, el proyecto se pregunta cómo documentar lo invisibilizado junto a quienes lo sostienen y traducirlo a algo que se pueda ver, tocar y escuchar. La metodología combinó la deriva, la convivencia y el aprender haciendo, con registro de audio, foto y video bajo consentimiento informado.
 
