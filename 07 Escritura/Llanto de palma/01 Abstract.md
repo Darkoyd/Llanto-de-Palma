@@ -14,7 +14,7 @@ Borrador para revisión · 17 de noviembre de 2026
 
 # Abstract
 
-El sombrero de palma real tolimense hecho en el Guamo forma parte de la tradicion artesanal folclorica de la región
+El sombrero de palma real tolimense hecho en el Guamo forma parte de la tradicion artesanal folclorica de la región desde tiempos coloniales. Este se elabora por muchas manos de palmeros, tejedoras y cosedoras. En cada capa el trabajo se paga tan barato que las cuentas no cuentan. A esta labor se le suma el tiempo de cuidado, el cual no aparece en ningún precio
 
 
 
