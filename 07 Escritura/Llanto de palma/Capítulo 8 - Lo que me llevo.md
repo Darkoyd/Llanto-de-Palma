@@ -1,0 +1,44 @@
+---
+tipo: capitulo
+documento: Llanto de palma, un grito tejido
+orden: 10
+actualizado: 2026-11-22
+tags: [escritura, capitulo]
+---
+[[Capítulo 7 - Levantar el ala|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 9 - Gracias|siguiente →]]
+
+# Capítulo 8. Lo que me llevo
+
+Hay una Sara antes y una Sara después del Guamo. No tengo suficientes palabras para describir lo mucho que aprendí como persona, y lo que sigue es apenas un intento.
+
+## Del proceso: deslumbrarme a mí misma
+
+Lo más difícil no fue dejarme llevar por el Guamo, sino soltar lo que yo creía que debía ser un proyecto de grado: un producto tangible, vendible y perfecto. También tuve que dejar de lado lo que probablemente se esperaba de mí. Mi entorno está lleno de personas admirables, y entendí que no tenía que deslumbrar a nadie más que a mí misma. Me sentí satisfecha con mi trabajo cuando empecé a hacer las cosas por mí.
+
+Salir de mi espacio conocido también fue parte del aprendizaje. Habitar un hogar ajeno ya se sale de nuestra normalidad y trae nuevas dinámicas, nuevos espacios y nuevos retos. Eso fue posible gracias a las personas que se abrieron a dejarme entrar en sus vidas y en sus casas.
+
+Siempre hay cosas que uno quisiera cambiar, pero el proyecto es lo que es, con sus accidentes y contratiempos. Me habría gustado pasar más tiempo en el Guamo y conocer muchos de los espacios de los que solo oí que existían, aunque eso habría llevado a resultados distintos. De los contratiempos aprendí a escuchar: cuando algo no resultaba, era la oportunidad de replantear las cosas, sin dejar de trabajar para que todo terminara siendo positivo para el proyecto.
+
+## Del proyecto: reconocer a la otra persona
+
+Antes creía que los diseñadores estamos entrenados para resolver cualquier problema, de cualquier magnitud, y que todo gira en torno a hacer algo útil para alguien. Es una causa noble, pero también puede volverse utilitaria. En la academia trabajamos con comunidades, pero muchas veces la relación se queda ahí, mediada por interacciones que la vuelven impersonal y despreocupada.
+
+Después de esta experiencia, esa idea de "las comunidades" vista desde la academia me resulta ajena. La responsabilidad es distinta y mucho más tangible. Antes también existía, pero era más fácil ignorarla. Quizá eso sea lo más valioso que aprendí: es imposible trabajar con alguien, o sobre alguien, sin reconocer realmente a esa persona y la vida que transcurre en paralelo a la mía.
+
+## Del resultado: una verdad sentida
+
+Siempre he tenido sensibilidad por el trabajo artesanal, y por eso planteé el proyecto en torno a él. La artista Mariana Correa me dijo un día algo que repite siempre y que se me quedó: "Al artesano no se le regatea". Antes tenía sentido, porque sabía que es un trabajo que requiere tiempo. Ahora lo entiendo desde el conocimiento en carne propia de lo que significa tejer algo a mano. Pasó de ser una verdad aceptada a una verdad sentida.
+
+Lo que realmente me hizo feliz al terminar *Debajo del ala* fue ver a Arcelia. Ver su trabajo recorriendo el pueblo, robando miradas y comentarios, y la sonrisa de satisfacción en su cara no tiene precio. Y creo poder decir que ella también sonreía de verme feliz a mí.
+
+Más allá de todos los saberes materiales, Arcelia me enseñó cosas que quizá no puedo nombrar, porque tuvo un impacto en mi ser. Es un ejemplo de mujer: resiliente, valiente, divertida y, sin duda, aguerrida.
+
+## Resistir desde el hacer
+
+Me voy siendo una mujer cada vez más permeada por la realidad de mi país, por su injusticia y por la resiliencia de su gente. Frente al creciente rechazo estatal por la cultura y el arte, resistimos desde el hacer.
+
+> **Donde quieren silencio, la palma grita.**
+>
+> **Donde quieren olvido, tejemos memoria.**
+
+[[Capítulo 7 - Levantar el ala|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 9 - Gracias|siguiente →]]

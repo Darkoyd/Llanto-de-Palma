@@ -2,7 +2,7 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 07
-actualizado: 2026-11-17
+actualizado: 2026-11-22
 tags: [escritura, capitulo]
 ---
 [[Capítulo 4 - Capas y capas de trabajo|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 6 - Lo que queda en la mano|siguiente →]]
@@ -21,12 +21,12 @@ Construir, en cocreación con Arcelia y su familia, piezas que guarden y hagan v
 
 ## Objetivos específicos
 
-1. Comprender la cadena del oficio y las condiciones de vida y de trabajo de quienes la sostienen, a partir de la convivencia, el diálogo y la deriva.
-2. Registrar, con el consentimiento de cada persona, las voces, los sonidos y las imágenes del oficio, y convertirlos en un paisaje sonoro.
-3. Cocrear con Arcelia una pieza que traduzca a la materia la tensión entre lo que el oficio muestra y lo que queda invisibilizado.
-4. Producir una pieza editorial que se quede en el Guamo como registro de la memoria del oficio.
-5. Reflexionar sobre el papel de la diseñadora como sujeto situado en procesos con comunidades artesanales.
+1.  Comprender la cadena del oficio y las condiciones de vida y de trabajo de quienes la sostienen, a partir de la convivencia, el diálogo y la deriva.
+2.  Registrar, con el consentimiento de cada persona, las voces, los sonidos y las imágenes del oficio, y convertirlos en un paisaje sonoro.
+3.  Cocrear con Arcelia una pieza que traduzca a la materia la tensión entre lo que el oficio muestra y lo que queda invisibilizado.
+4.  Producir una pieza editorial que se quede en el Guamo como registro de la memoria del oficio.
+5.  Reflexionar sobre el papel de la diseñadora como sujeto situado en procesos con comunidades artesanales.
 
-Los objetivos 2, 3 y 4 corresponden a los cortes del cono de luz que presento en el capítulo 7: el paisaje sonoro, el sombrero y *Braza*. Juntos componen el proyecto completo.
+Los objetivos 2, 3 y 4 corresponden a los cortes del cono de luz que presento en el capítulo 7: el paisaje sonoro, *Debajo del ala* y *Braza*. Juntos componen el proyecto completo.
 
 [[Capítulo 4 - Capas y capas de trabajo|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 6 - Lo que queda en la mano|siguiente →]]

@@ -8,24 +8,27 @@ tags: [escritura]
 
 Se presenta como la pieza editorial [[Braza]].
 
-## Capítulos (versión al 15 de noviembre de 2026)
+## Capítulos (versión al 22 de noviembre de 2026)
+- [[01 Abstract]] (español e inglés)
 - [[00 Volver del Guamo]] (la carta)
-- [[01 Abstract]] · se escribe al final
 - [[02 Índice]]
 - **I. Investigación**
-    - [[Capítulo 1 - Antes de la trenza]]: el oficio, el cuidado, la cocreación y lo sensible
+    - [[Capítulo 1 - Antes de la trenza]]: el oficio, el cuidado, la cocreación y lo sensible; síntesis *Levantar el ala*
     - [[Capítulo 2 - Otras manos que tejen]]: Vanessa Gómez C., Leonel Vásquez, PAI y Tania Candiani
-    - [[Capítulo 3 - Vivir, no solo existir]]: metodología
+    - [[Capítulo 3 - Vivir, no solo existir]]: metodología y cronología
     - [[Capítulo 4 - Capas y capas de trabajo]]: hallazgos
 - **II. Proyecto**
     - [[Capítulo 5 - La pregunta]]
     - [[Capítulo 6 - Lo que queda en la mano]]
 - **III. Propuesta**
-    - [[Capítulo 7 - Debajo del ala]] · faltan paisaje sonoro, montaje y Braza con la biblioteca
-- **IV. Conclusiones** · 8. Lo que me llevo y 9. Gracias, por escribir
+    - [[Capítulo 7 - Levantar el ala]]: *Debajo del ala*, fotografías, paisaje sonoro y *Braza*
+- **IV. Conclusiones**
+    - [[Capítulo 8 - Lo que me llevo]]
+    - [[Capítulo 9 - Gracias]]
 - [[Raíces]] (bibliografía, APA 7)
+- [[_Cambios]]: registro de cambios y pendientes
 
-La versión de trabajo está en el documento de Claude, dividido en pestañas por capítulo; estas notas son una copia.
+Esta bóveda (`C:\Users\USUARIO\Desktop\tesis\obsidian`) es la versión oficial. Todo el trabajo sobre la tesis se consigna aquí.
 
 ## Pendientes que ya tienes anotados
 - Tres conclusiones propias para el cierre del capítulo 4 (*Lo obvio, dicho en voz alta*)
