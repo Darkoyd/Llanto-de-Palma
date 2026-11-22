@@ -14,7 +14,7 @@ Borrador para revisión · 17 de noviembre de 2026
 
 # Abstract
 
-El sobrero de palma real tolimense, 
+El sombrero de palma real tolimense hecho en el Guamo forma parte de la tradicion artesanal folclorica de la región
 
 
 
