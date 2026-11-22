@@ -14,7 +14,7 @@ Borrador para revisión · 17 de noviembre de 2026
 
 # Abstract
 
-El sombrero de palma real tolimense hecho en el Guamo forma parte de la tradicion artesanal folclorica de la región desde tiempos coloniales. Este se elabora por muchas manos de palmeros, tejedoras y cosedoras. En cada capa el trabajo se paga tan barato que las cuentas no cuentan. A esta labor se le suma el tiempo de cuidado, el cual no aparece en ningún precio
+El trabajo en palma real hecho en el Guamo forma parte de la tradición artesanal folclorica de la región desde tiempos precoloniales. Es un saber que vive en las personas y no en los documentos. Estas piezas se elaboran por muchas manos de palmeros, tejedoras y cosedoras. En cada capa el trabajo se paga tan barato que las cuentas no cuentan. A esta labor se le suma el tiempo del cuidado, el cual no aparece en ninguna factura. *Llanto de palma, un grito tejido* es un proyecto de grado en diseño que nace de la convivencia con Arcelia, cosedora de sombreros de palma real en el Guamo y su familia.
 
 
 
