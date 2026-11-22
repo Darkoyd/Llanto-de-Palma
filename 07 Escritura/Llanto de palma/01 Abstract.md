@@ -14,6 +14,11 @@ Borrador para revisión · 17 de noviembre de 2026
 
 # Abstract
 
+El sobrero de palma real tolimense, 
+
+
+
+___
 *Llanto de palma, un grito tejido* es un proyecto de grado en diseño que nace de la convivencia con Arcelia, cosedora de sombreros de palma real en el Guamo, Tolima, y con su familia. El sombrero tradicional tolimense pasa por muchas manos, palmeros, tejedoras y cosedoras, y en cada capa el trabajo se paga tan barato que las cuentas no cierran. A eso se suma el tiempo de cuidado, que no aparece en ningún precio, y un saber que vive en las personas y no en los documentos: en el pueblo no existe un registro físico del oficio.
 
 A partir de tres ideas, el oficio, el cuidado y la cocreación, trenzadas desde lo sensible, el proyecto se pregunta cómo documentar lo invisibilizado junto a quienes lo sostienen y traducirlo a algo que se pueda ver, tocar y escuchar. La metodología combinó la deriva, la convivencia y el aprender haciendo, con registro de audio, foto y video bajo consentimiento informado.
