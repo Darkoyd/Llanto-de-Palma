@@ -2,14 +2,14 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 09
-actualizado: 2026-11-22
+actualizado: 2026-11-23
 tags: [escritura, capitulo]
 ---
 [[Capítulo 6 - Lo que queda en la mano|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 8 - Lo que me llevo|siguiente →]]
 
 # Capítulo 7. Levantar el ala
 
-Este capítulo es el gesto que propuse al final del capítulo 1: levantar el ala. Aquí están los cortes del cono de luz que alcanzamos a tejer, *Debajo del ala*, el sombrero que hicimos con Arcelia, y las fotografías que lo devuelven al Guamo; el paisaje sonoro, y *Braza*. Juntos componen el proyecto completo, aunque ninguno es su final; cada uno es una manera distinta de acercarse a la misma luz y de ver lo que el oficio guarda debajo.
+Este capítulo es el gesto que propuse al final del capítulo 1: levantar el ala. Aquí están los cortes del cono de luz que alcanzamos a tejer, *Debajo del ala*, el sombrero que hicimos con Arcelia, y las fotografías que lo devuelven al Guamo; *Al sereno*, el paisaje sonoro, y *Braza*. Juntos componen el proyecto completo, aunque ninguno es su final; cada uno es una manera distinta de acercarse a la misma luz y de ver lo que el oficio guarda debajo.
 
 ## *Debajo del ala*
 
@@ -20,6 +20,8 @@ Por fuera es el sombrero tradicional tolimense, el de combate, con una vuelta de
 ## Por dentro: una trenza que narra
 
 El interior se construyó con la idea de que el proceso de la palma real es como una trenza, cada etapa se narra a través del color, la forma, la composición y la textura. Se recorre del centro hacia afuera.
+
+La idea de contar el proceso fue de Arcelia. Yo le proponía que el interior fuera una cartografía del oficio, y ella sugirió ir contando cada parte, de forma más literal: así como la trenza da vueltas y crece, el proceso avanza paso a paso. Me pareció coherente. Lo decidimos conversando mientras ella cosía y yo dibujaba en mi libreta. Repasábamos cada etapa en orden. Ella me contaba cómo se hace y cómo era antes, cuando traía la leña y los cogollos de una finca cercana, y yo le proponía cómo podía verse. Pensamos incluso en que el tejido de cada franja recordara el gesto de cada paso: de lado a lado al arrancar los ramos, de arriba abajo al desvenar. Su explicación de que primero se arranca la palma amarillita y luego la verde está en el degradado de la apeada; los colores de la olla salieron de lo que yo había dibujado: la madera, el fuego, la olla. Algunas etapas no tienen franja propia: el desvenado y el enmoñado quedaron dentro de la cocinada, y el teñido dentro del color. Cuando no estábamos de acuerdo, casi siempre era por cómo resolver algo técnicamente, como meter y coser los orillos en la franja del rajado. Probamos la forma de cada una y al final quedó una mezcla de las dos.
 
 **La palma.** El proceso nace en el corazón de la copa, porque la palma es el centro de todo. Un tejido corroncho verde oscuro representa los cogollos, rodeado de un anillo de palma blanca: así es la planta, con los cogollos en el centro y alrededor las hojas secas que van perdiendo su color.
 
@@ -45,20 +47,24 @@ En las fotos, *Debajo del ala* lo lleva una mujer tolimense que bien podría ser
 
 En las fotos en moto, el sombrero lo lleva Arcelia. La moto es una parte muy específica de la vida en el Guamo, es el vehículo que Arcelia usa todo el tiempo, el que le permite llevar a Tanio al comedor, hacer vueltas y habitar el pueblo. Arcelia nos acompañó durante toda la sesión, mientras nuestra creación robaba miradas por las calles. Las dos estábamos en un estado de gratificación enorme: lo que la gente miraba era el resultado de muchas manos que se aprecian juntas.
 
-## El paisaje sonoro
+## *Al sereno*
 
-El paisaje sonoro habla del espacio casi sin filtro. Son los pequeños detalles que hacen la esencia del Guamo y de la casa de Arcelia: el hervor de la olla, los pasos en el palmar, la lluvia de la noche. Son sonidos que ignoramos en el día a día, pero que, al sacarlos de su espacio de origen, se vuelven muy fuertes e importantes para crear el imaginario del Guamo, de sus prácticas y de su gente. También están las voces de quienes me confiaron sus anhelos y sus quejas. Es una curaduría que respeta sus intimidades y que, al mismo tiempo, las expone como un manifiesto.
+Su nombre viene de algo que Arcelia me explicó mientras cosíamos: después de blanqueada, la palma se deja de noche para que se abra, porque la brisa y el fresco le ayudan, “a la luna, al sereno”.
+
+*Al sereno*, el paisaje sonoro, habla del espacio casi sin filtro. Son los pequeños detalles que hacen la esencia del Guamo y de la casa de Arcelia: el hervor de la olla, los pasos en el palmar, la lluvia de la noche. Son sonidos que ignoramos en el día a día, pero que, al sacarlos de su espacio de origen, se vuelven muy fuertes e importantes para crear el imaginario del Guamo, de sus prácticas y de su gente. También están las voces de quienes me confiaron sus anhelos y sus quejas. Es una curaduría que respeta sus intimidades y que, al mismo tiempo, las expone como un manifiesto.
 
 El orden gira, de nuevo, en torno al trenzado: muchas cosas que ocurren en paralelo, en distintos lugares, pero que juntas se vuelven sólidas y resistentes. Las voces hablan desde sitios distintos y con propósitos distintos, pero con un fin común: el oficio, su cuidado y la manera en que lo sostienen a través de la creación. Todo está armado como una conversación, una serie de ecos que se responden. Dura aproximadamente diez minutos. Todo el material lo grabé en el Guamo, la curaduría, la selección de voces, y el concepto los definí yo y la producción la ejecutó el productor musical Santiago Andrés López Hernández a partir de esas indicaciones y el concepto.
 
 Lo que debe sentir quien lo escucha no está escrito. Es una serie de provocaciones y reflexiones que surgen al condensar el oficio y sus voces. No puedo llevar a nadie al Guamo, pero escucharlo me devuelve allá, igual que a Arcelia. Y eso voltea la pregunta: ¿quién lo escucha? Tal vez alguien que lo oye desde la casa de la cultura y se siente en casa, porque su familia cocina palma o porque su primo la apea. O tal vez alguien que vive en Bogotá y nunca ha sentido cómo eriza la piel la tormenta húmeda del Guamo.
 
-El paisaje sonoro se escucha a través de un código QR.
+*Al sereno* se escucha a través de un código QR.
 
 ## *Braza*
 
 *Braza* es este documento. Lo que se lee aquí, impreso como libro y acompañado de imágenes, es la pieza editorial del proyecto. Es un corte del cono de luz y, al mismo tiempo, se describe a sí mismo, cuenta el recorrido que lo hizo posible y los otros cortes que nacieron con él. Su nombre viene de la medida con la que se cuenta la trenza en el Guamo, diez brazas hacen un corte, y con los cortes se cose el sombrero. Como una braza, este libro es apenas un tramo de algo más largo.
 
-Imprimo cuatro ejemplares. Uno es para Arcelia, con quien construí lo que aquí se cuenta. Otro se queda en la casa de la cultura del Guamo y otro en la biblioteca del pueblo, los mismos lugares donde fui a buscar un registro físico del oficio y no lo encontré. El cuarto es para mí. Así, tres de los cuatro se quedan en el Guamo, y lo que no estaba en el lugar donde se oficia empieza a estar ahí.
+Tres ejemplares impresos se quedan en el Guamo: uno para el alcalde, uno para Arcelia y uno para la casa de la cultura. Además, *Braza* estará en formato digital, de manera gratuita, en el repositorio de la Universidad de los Andes y en la biblioteca del Guamo, para quien lo desee. Así, lo que no estaba en el lugar donde se oficia empieza a estar ahí.
+
+Que en la casa de la cultura no hubiera nada sobre el oficio que define al pueblo es, en sí mismo, un llamado de atención. Dejar *Braza* allá es una decisión: la memoria pertenece al territorio donde se genera, y devolverla es también una forma de oponerse al extractivismo y a la explotación de las comunidades. Toda manifestación artística es un acto político. Este proyecto no nació como protesta, pero deja constancia de que el registro de la cultura está naciendo del interés propio de personas independientes, mientras los esfuerzos más visibles vienen de Artesanías de Colombia, con fines comerciales, y de personas de la comunidad como Sandra. Es un llamado a que las entidades del Estado pongan la lupa sobre la cultura y sobre quienes sostienen el oficio. El Día del Sombrero, que se celebra durante las fiestas folclóricas de mitad de año, no es suficiente.
 
 [[Capítulo 6 - Lo que queda en la mano|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 8 - Lo que me llevo|siguiente →]]

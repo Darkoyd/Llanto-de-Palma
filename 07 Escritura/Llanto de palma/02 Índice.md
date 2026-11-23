@@ -2,14 +2,16 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 02
-actualizado: 2026-11-22
+actualizado: 2026-11-23
 tags: [escritura, capitulo]
 ---
-[[01 Abstract|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 1 - Antes de la trenza|siguiente →]]
+[[01 Abstract|← anterior]] · [[Documento de grado|índice]] · [[02a La pregunta|siguiente →]]
 
 # Índice
 
 Volver del Guamo
+
+La pregunta
 
 **I. Investigación**
 
@@ -20,7 +22,7 @@ Volver del Guamo
 
 **II. Proyecto**
 
-5.  La pregunta
+5.  De la trenza a la pieza
 6.  Lo que queda en la mano
 
 **III. Propuesta**
@@ -34,4 +36,4 @@ Volver del Guamo
 
 **V. Raíces**
 
-[[01 Abstract|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 1 - Antes de la trenza|siguiente →]]
+[[01 Abstract|← anterior]] · [[Documento de grado|índice]] · [[02a La pregunta|siguiente →]]

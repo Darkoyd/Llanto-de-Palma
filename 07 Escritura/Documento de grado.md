@@ -8,20 +8,21 @@ tags: [escritura]
 
 Se presenta como la pieza editorial [[Braza]].
 
-## Capítulos (versión al 22 de noviembre de 2026)
+## Capítulos (versión al 23 de noviembre de 2026)
 - [[01 Abstract]] (español e inglés)
 - [[00 Volver del Guamo]] (la carta)
 - [[02 Índice]]
+- [[02a La pregunta]]: pregunta, objetivos, el cono de luz y el proyecto sin final
 - **I. Investigación**
     - [[Capítulo 1 - Antes de la trenza]]: el oficio, el cuidado, la cocreación y lo sensible; síntesis *Levantar el ala*
     - [[Capítulo 2 - Otras manos que tejen]]: Vanessa Gómez C., Leonel Vásquez, PAI y Tania Candiani
     - [[Capítulo 3 - Vivir, no solo existir]]: metodología y cronología
     - [[Capítulo 4 - Capas y capas de trabajo]]: hallazgos
 - **II. Proyecto**
-    - [[Capítulo 5 - La pregunta]]
+    - [[Capítulo 5 - De la trenza a la pieza]]: cada hallazgo y la decisión de diseño que provocó
     - [[Capítulo 6 - Lo que queda en la mano]]
 - **III. Propuesta**
-    - [[Capítulo 7 - Levantar el ala]]: *Debajo del ala*, fotografías, paisaje sonoro y *Braza*
+    - [[Capítulo 7 - Levantar el ala]]: *Debajo del ala*, fotografías, *Al sereno* (paisaje sonoro) y *Braza*
 - **IV. Conclusiones**
     - [[Capítulo 8 - Lo que me llevo]]
     - [[Capítulo 9 - Gracias]]

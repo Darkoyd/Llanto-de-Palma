@@ -2,7 +2,7 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 12
-actualizado: 2026-11-22
+actualizado: 2026-11-23
 tags: [escritura, capitulo]
 ---
 [[Capítulo 9 - Gracias|← anterior]] · [[Documento de grado|índice]]
@@ -35,7 +35,7 @@ Escobar, A. (2017). *Autonomía y diseño: La realización de lo comunal* (C. Gn
 
 Escobar, T. (1986). *El mito del arte y el mito del pueblo: Cuestiones sobre arte popular*. RP Ediciones; Museo del Barro.
 
-Fals Borda, O. (2009a). Cómo investigar la realidad para transformarla. En V. M. Moncayo (Comp.), *Una sociología sentipensante para América Latina* (pp. 253–301). CLACSO; Siglo del Hombre. (Trabajo original publicado en 1979).
+Fals Borda, O. (2009a). Cómo investigar la realidad para transformarla. En V. M. Moncayo (Comp.), *Una sociología sentipensante para América Latina* (pp. 253–301). CLACSO; Siglo del Hombre. (Trabajo original publicado en 1979).
 
 Fals Borda, O. (2009b). *Una sociología sentipensante para América Latina* (V. M. Moncayo, Comp.). CLACSO; Siglo del Hombre.
 
@@ -46,6 +46,8 @@ García Canclini, N. (1982). *Las culturas populares en el capitalismo*. Nueva I
 Gutiérrez Borrero, A. (2015). Resurgimientos: Sures como diseños y diseños otros. *Nómadas*, (43), 113–129.
 
 Haraway, D. (1995). *Ciencia, cyborgs y mujeres: La reinvención de la naturaleza*. Cátedra.
+
+Jacques, P. B. (2012). *Elogio aos errantes*. EDUFBA.
 
 ## Referentes
 

@@ -2,12 +2,14 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 08
-actualizado: 2026-11-22
+actualizado: 2026-11-23
 tags: [escritura, capitulo]
 ---
-[[Capítulo 5 - La pregunta|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 7 - Levantar el ala|siguiente →]]
+[[Capítulo 5 - De la trenza a la pieza|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 7 - Levantar el ala|siguiente →]]
 
 # Capítulo 6. Lo que queda en la mano
+
+En el capítulo 4 dejé algunas preguntas abiertas: si pagar el mayor valor del mercado es lo mismo que pagar lo justo, si se pagan el tiempo, el cuidado y el cuerpo que hay detrás de cada sombrero, si ese precio llega a toda la cadena. Este proyecto no las responde. Lo que hace frente a ellas es otra cosa.
 
 Un proyecto de grado suele terminar en un producto, algo que se entrega, se evalúa y, a veces, se vende. Lo que hicimos con Arcelia no fue pensado para eso. Es una propuesta contemplativa y de construcción de memoria, no busca resolver el oficio ni venderlo mejor, sino abrir un espacio para mirarlo despacio, escucharlo y valorarlo.
 
@@ -19,9 +21,13 @@ Lo que hago es invitar a valorar. No defiendo el valor del trabajo de Arcelia ni
 
 Por eso no ofrezco respuestas, sino preguntas. Las pongo sobre la mesa, y cada persona que se acerque tiene la libertad de hacer con ellas lo que quiera.
 
+A pequeña escala, intenté que mi manera de trabajar respondiera a la pregunta de qué es justo. Con Arcelia acordamos un pago por su tiempo, su trabajo y su hospitalidad, la autoría de *Debajo del ala* es de las dos y nada del material registrado se vende. Un día Arcelia me contó que quería conocer el Amazonas y las artesanías de Leticia, y le dije entre risas que de pronto vendíamos el sombrero y con eso nos íbamos de viaje. Lo dije en broma, pero me hizo pensar que, si algún día se vende, el sombrero nos pertenece a las dos, aunque le haya pagado su trabajo y el material.
+
 ## Para quién
 
-*Braza*, *Debajo del ala* y el paisaje sonoro son para quien quiera acercarse. Son para Arcelia y para mí, que los construimos juntas. Y, con mucha esperanza, son para quienes ya habitan el oficio y para las generaciones que vengan, por si algún día quieren saber cómo se vivía la palma en el Guamo y quiénes la sostenían hoy.
+*Braza*, *Debajo del ala* y *Al sereno* son para quien quiera acercarse. Son para Arcelia y para mí, que los construimos juntas. Y, con mucha esperanza, son para quienes ya habitan el oficio y para las generaciones que vengan, por si algún día quieren saber cómo se vivía la palma en el Guamo y quiénes la sostenían hoy.
+
+Si una persona del Guamo abre *Braza* o escucha *Al sereno*, me gustaría que lo viviera como un acto de enaltecer lo que ve a diario, los sonidos de su casa, las imágenes de su barrio. Verlo plasmado puede darle otro foco, quizá más apreciativo, y mostrarle cómo una serie de imágenes sueltas construye, juntas, algo más grande. Pienso también en los estudiantes de Sandra. Ella busca que los niños continúen la tradición y la enaltezcan, y *Braza*, con imágenes de las manos, las casas y los procesos de su propio pueblo, puede llegar a ser una herramienta más en su salón.
 
 ## Lo que queda
 
@@ -31,4 +37,4 @@ Yo me llevo la oportunidad de haber habitado y aprendido ese espacio, y la memor
 
 La oportunidad que veo es la misma que creo que se abrió para Arcelia, entender el oficio como un vehículo de manifestación y de resistencia frente a los cambios inevitables de la industria. Lo que hacen las artesanas del Guamo puede ocupar nuevos espacios, una exposición, un archivo, una conversación, sin abandonar la esencia del oficio. Y, mientras en el pueblo no exista un registro de esa memoria, *Braza* quiere ser un tramo más.
 
-[[Capítulo 5 - La pregunta|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 7 - Levantar el ala|siguiente →]]
+[[Capítulo 5 - De la trenza a la pieza|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 7 - Levantar el ala|siguiente →]]

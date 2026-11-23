@@ -2,7 +2,7 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 11
-actualizado: 2026-11-22
+actualizado: 2026-11-23
 tags: [escritura, capitulo]
 ---
 [[Capítulo 8 - Lo que me llevo|← anterior]] · [[Documento de grado|índice]] · [[Raíces|siguiente →]]
@@ -29,7 +29,7 @@ A mi asesor, Santiago Reyes Villaveces, por confiar en mis capacidades y darme l
 
 A Eliana Sánchez-Aldana y al grupo de trabajo de PAI, por recordarme que detrás de cada oficio hay personas, y que el diálogo no tiene fórmula.
 
-A Santiago Andrés López Hernández, por darle forma y cuerpo al paisaje sonoro.
+A Santiago Andrés López Hernández, por darle forma y cuerpo a *Al sereno*.
 
 A Valentina Cuellar Rodríguez, por modelar el sombrero y darle un rostro a la mujer tolimense.
 

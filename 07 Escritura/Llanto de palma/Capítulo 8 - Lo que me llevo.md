@@ -2,7 +2,7 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 10
-actualizado: 2026-11-22
+actualizado: 2026-11-23
 tags: [escritura, capitulo]
 ---
 [[Capítulo 7 - Levantar el ala|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 9 - Gracias|siguiente →]]
@@ -23,6 +23,8 @@ Siempre hay cosas que uno quisiera cambiar, pero el proyecto es lo que es, con s
 
 Antes creía que los diseñadores estamos entrenados para resolver cualquier problema, de cualquier magnitud, y que todo gira en torno a hacer algo útil para alguien. Es una causa noble, pero también puede volverse utilitaria. En la academia trabajamos con comunidades, pero muchas veces la relación se queda ahí, mediada por interacciones que la vuelven impersonal y despreocupada.
 
+Una vez trabajamos en el barrio San Cristóbal, en la llamada calle del diablo. Todas las visitas estaban mediadas por una fundación y por los docentes, y los vínculos y las promesas no los hacíamos nosotros, así que la responsabilidad quedaba en gran medida desligada de nosotros. No solo fue un proyecto impersonal, le faltaba un interés real. En el Guamo, en cambio, los vínculos se construyeron cuidando. Lavar la loza, cuidar a Santiago o llevar a Tanio al comedor no eran pausas del proyecto. Los actos de cuidado son una forma de entender los vínculos sociales, y mi relación con la familia estuvo mediada por ellos: la confianza se construyó así, con actos de servicio, pero también con la escucha, la comprensión y el diálogo.
+
 Después de esta experiencia, esa idea de "las comunidades" vista desde la academia me resulta ajena. La responsabilidad es distinta y mucho más tangible. Antes también existía, pero era más fácil ignorarla. Quizá eso sea lo más valioso que aprendí: es imposible trabajar con alguien, o sobre alguien, sin reconocer realmente a esa persona y la vida que transcurre en paralelo a la mía.
 
 ## Del resultado: una verdad sentida
@@ -36,6 +38,8 @@ Más allá de todos los saberes materiales, Arcelia me enseñó cosas que quizá
 ## Resistir desde el hacer
 
 Me voy siendo una mujer cada vez más permeada por la realidad de mi país, por su injusticia y por la resiliencia de su gente. Frente al creciente rechazo estatal por la cultura y el arte, resistimos desde el hacer.
+
+Después del Guamo, para mí diseñar es vivir: abrirse a las posibilidades y no cerrarse a ninguna experiencia, por más ajena que parezca. Diseñar es conocer, aprender y cuidar. A quien lea esto le pido algo sencillo, el consejo de Mariana: al artesano no se le regatea. Ese gesto, tan pequeño, ya cambia la manera en que vemos las artesanías y su valor.
 
 > **Donde quieren silencio, la palma grita.**
 >

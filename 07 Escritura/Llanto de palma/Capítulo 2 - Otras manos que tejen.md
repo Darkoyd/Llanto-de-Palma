@@ -2,14 +2,14 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 04
-actualizado: 2026-11-22
+actualizado: 2026-11-23
 tags: [escritura, capitulo]
 ---
 [[Capítulo 1 - Antes de la trenza|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 3 - Vivir, no solo existir|siguiente →]]
 
 # Capítulo 2. Otras manos que tejen
 
-No llegué sola a este proyecto. Antes de sentarme a coser con Arcelia, otras personas ya habían recorrido caminos parecidos, artistas y colectivos que se acercaron a las comunidades, al tejido, al sonido y al territorio. Cada uno me ayudó a entender una parte distinta de lo que quería hacer. Vanessa Gómez C. me habló de los sentidos; Leonel Vásquez, de la escucha; el colectivo PAI, del diálogo; y Tania Candiani, del tejido como espacio de escucha.
+Antes de sentarme a coser con Arcelia, otras personas ya habían recorrido caminos y experiencias parecidas: artistas y colectivos que se acercaron a las comunidades, al tejido, al sonido y al territorio. Cada uno me ayudó a entender una parte distinta de lo que quería hacer. Vanessa Gómez C. me habló de los sentidos; Leonel Vásquez, de la escucha; el colectivo PAI, del diálogo; y Tania Candiani, del tejido como espacio de escucha.
 
 ## Vanessa Gómez C.: aprender estando
 
@@ -25,7 +25,7 @@ Leonel Vásquez es un artista sonoro colombiano que trabaja el sonido como mater
 
 *Canto de las Abuelas* (Vásquez, 2020) es una obra que acoge mi interés. Parte de una idea que comparten muchas comunidades: las rocas son las abuelas, porque guardan en su silencio la voz prudente del tiempo. Leonel recogió 21 piedras de ríos de Colombia, las hizo girar y amplificó su sonido, y en ellas escuchó la voz calmada de alguien que ha vivido la vida y mira el tiempo sin afán. En esa voz, dice, «el mensaje está en el sonido y no al revés» (Vásquez, 2020).
 
-Eso es lo que busco con el paisaje sonoro. La memoria de la palma real vive en las personas, sobre todo en las tejedoras mayores, y no en un archivo, hoy no existe en el Guamo un registro del oficio. Esa memoria tampoco llega siempre como un relato ordenado. Está en el ritmo de las manos, en el sonido de la palma al rajarse y en la manera calmada en que se habla del oficio después de toda una vida. Por eso el paisaje sonoro no es un acompañamiento ni un efecto, sino una forma de empezar a construir ese registro. Recoge los sonidos de cada etapa del proceso y las voces de los palmeros y las artesanas diciendo, con sus palabras, que su trabajo no es fácil ni valorado. Escucharlas sin afán es resistir a la prisa con la que se suele mirar el trabajo artesanal, y es también un acto de memoria.
+Eso es lo que busco con *Al sereno*, el paisaje sonoro. La memoria de la palma real vive en las personas, sobre todo en las tejedoras mayores, y no en un archivo, hoy no existe en el Guamo un registro del oficio. Esa memoria tampoco llega siempre como un relato ordenado. Está en el ritmo de las manos, en el sonido de la palma al rajarse y en la manera calmada en que se habla del oficio después de toda una vida. Por eso *Al sereno* no es un acompañamiento ni un efecto, sino una forma de empezar a construir ese registro. Recoge los sonidos de cada etapa del proceso y las voces de los palmeros y las artesanas diciendo, con sus palabras, que su trabajo no es fácil ni valorado. Escucharlas sin afán es resistir a la prisa con la que se suele mirar el trabajo artesanal, y es también un acto de memoria.
 
 ## PAI: el diálogo como método
 

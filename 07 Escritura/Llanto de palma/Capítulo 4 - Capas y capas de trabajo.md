@@ -2,14 +2,14 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 06
-actualizado: 2026-11-22
+actualizado: 2026-11-23
 tags: [escritura, capitulo]
 ---
-[[Capítulo 3 - Vivir, no solo existir|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 5 - La pregunta|siguiente →]]
+[[Capítulo 3 - Vivir, no solo existir|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 5 - De la trenza a la pieza|siguiente →]]
 
 # Capítulo 4. Capas y capas de trabajo
 
-En la carta con la que empieza *Braza* hablo de las capas, capas y capas de trabajo que tiene cada sombrero. Este capítulo intenta contarlas. Lo que encontré no es un secreto para nadie en el Guamo, es la vida diaria de quienes sostienen el oficio. Pero desde afuera casi nunca se ve, y por eso vale la pena decirlo en voz alta. Muchas de estas páginas son sus propias palabras, tomadas de las grabaciones.
+Para llegar a una pieza hecha de palma real, como en muchos procesos artesanales, hay capas, capas y capas de trabajo, y en el Guamo generalmente circulan dentro de una misma familia. Este capítulo intenta contarlas. Desde afuera casi nunca se ven, y por eso vale la pena decirlo en voz alta. Muchas de estas páginas son sus propias palabras, tomadas de las grabaciones.
 
 ## Una cadena hecha de familia
 
@@ -33,6 +33,8 @@ Del otro lado de la cadena, las cuentas son iguales. Carmen se levanta a las cua
 
 Arcelia lo sabe y lo nombra, los tejedores tienen mucho trabajo, “porque es muy barato”. Y lo cierra con la pregunta que atraviesa *Braza*: “¿Eso no sé por qué la artesanía es así, cierto? Porque la pagan tan barata… Eso no le ponen valor”.
 
+Le respondí que esa era la palabra: no le dan valor. Ella insistió: “No valoran el trabajo de lo artesano. De que eso tiene harto trabajo”. Hoy le diría algo parecido, y quizá le agregaría que muchas personas no conocen lo que implica un sombrero, que no es rápido ni fácil. En esa distancia entre quien hace y quien compra se pierde el valor.
+
 ## Dos sombreros
 
 En el trabajo de Arcelia conviven dos sombreros. El primero es el sombrero tradicional tolimense, el que ella llama “de combate”: el que usan los campesinos todos los días y reemplazan cada pocos meses. A ese lo deja “no tan pulidito”, lo cose con hilo del color de la palma y usa una trenza más ancha, “para que le rinda a uno”, porque con trenza fina se va más material y sale peor la cuenta. Lo vende por docenas a intermediarios que pagan cuando quieren, sin acuerdos claros, y que nunca dicen a dónde llevan el sombrero ni en cuánto lo venden. El sombrero de combate es lo que sostiene la casa porque “es lo único que tiene salida”.
@@ -53,13 +55,13 @@ Los datos del propio sector cuentan otra parte de la historia. Según el informe
 
 En el Guamo, las cuentas de Carmen y de Arcelia que conté antes lo muestran, las dos cosas pueden ser ciertas al mismo tiempo: que la entidad pague mejor que otros compradores y que, aun así, para quienes sostienen el oficio las cuentas no cierren.
 
-Eso me deja preguntas que no pretendo resolver aquí, pero que creo necesario dejar dichas. ¿Existe un porcentaje del precio final que debería llegar a quien hace la pieza? ¿Quién lo define, y desde dónde? ¿Basta con pagar más que el intermediario del pueblo para que un precio sea justo? ¿Pagar el mayor valor del mercado es lo mismo que pagar lo justo, cuando es ese mismo mercado el que fija precios tan bajos? ¿Se pagan las exigencias de calidad, el tiempo, el cuidado y el cuerpo que hay detrás de cada sombrero? ¿Llega ese precio a toda la cadena, a la tejedora y al palmero, o solo a quien cose? Y, al final, ¿qué es justo y qué es ético cuando lo legal no alcanza para responderlo?
+Eso me deja preguntas que no pretendo resolver aquí, pero que creo necesario dejar dichas, y a las que vuelvo en el capítulo 6. ¿Pagar el mayor valor del mercado es lo mismo que pagar lo justo, cuando es ese mismo mercado el que fija precios tan bajos? ¿Se pagan las exigencias de calidad, el tiempo, el cuidado y el cuerpo que hay detrás de cada sombrero? ¿Llega ese precio a toda la cadena, a la tejedora y al palmero, o solo a quien cose?
 
 ## El tiempo de cuidado no suma
 
 Ninguna de estas cuentas incluye el tiempo que no se ve. Arcelia cose en las ventanas que le deja el día, mientras Santiago duerme, entre el desayuno y el almuerzo, después de llevar a Tanio al comedor comunitario, cuando no llegan señoras a vender cortes o intermediarios a recoger sombreros.
 
-Silvia Federici plantea que el trabajo que reproduce la vida, el que han hecho históricamente las mujeres, es invisible y no se paga, aunque todo lo demás se sostenga sobre él (Federici, 2013). En la casa de Arcelia ese trabajo invisible y el trabajo artesanal mal pagado se superponen hasta confundirse. Ese tiempo de cuidado no aparece en el precio de ningún sombrero. Tampoco el cuerpo, las horas sentada frente a la máquina, que a Arcelia ya le pasan factura, y que a los tejedores, dice ella, les pasan igual.
+Como mencioné en el capítulo 1, Silvia Federici (2013) habla del trabajo que reproduce la vida: cocinar, criar, cuidar a los mayores, sostener una casa. Es el trabajo que históricamente han hecho las mujeres, invisible y sin pago, aunque todo lo demás se apoye en él. En la casa de Arcelia ese trabajo invisible y el trabajo artesanal mal pagado se superponen hasta confundirse. Ese tiempo de cuidado no aparece en el precio de ningún sombrero. Tampoco el cuerpo, las horas sentada frente a la máquina, que a Arcelia ya le pasan factura, y que a los tejedores, dice ella, les pasan igual.
 
 ## Saberes que no están en los manuales
 
@@ -91,4 +93,4 @@ En el Guamo la vida es el oficio y el oficio es la vida. No son dos planos que s
 
 Si tuviera que resumir lo que encontré, lo diría así. El oficio de la palma real es un trabajo colectivo, sostenido por familias enteras, en el que cada capa se paga tan barato que las cuentas no cierran para nadie en la cadena. Ese trabajo se hace en medio del cuidado, en un tiempo que nunca se cuenta y en cuerpos que se cansan. Y el saber que lo hace posible, con sus palabras, sus trucos y sus maneras de enseñar, vive en las personas, no en los documentos, por eso solo se puede conocer de verdad estando con ellas. Y, aun con todo, es un oficio que se ama, cuidarlo es también un acto de memoria y de resistencia sin dejar de lado la supervivencia.
 
-[[Capítulo 3 - Vivir, no solo existir|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 5 - La pregunta|siguiente →]]
+[[Capítulo 3 - Vivir, no solo existir|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 5 - De la trenza a la pieza|siguiente →]]
