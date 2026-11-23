@@ -20,7 +20,7 @@ El trabajo en palma real hecho en el Guamo forma parte de la tradición artesana
 
 ___
 
-A partir de tres ideas, el oficio, el cuidado y la cocreación, trenzada_.s desde lo sensible, el proyecto se pregunta cómo documentar lo invisibilizado junto a quienes lo sostienen y traducirlo a algo que se pueda ver, tocar y escuchar. La metodología combinó la deriva, la convivencia y el aprender haciendo, con registro de audio, foto y video bajo consentimiento informado.
+A partir de tres ideas, el oficio, el cuidado y la cocreación, trenzadas desde lo sensible, el proyecto se pregunta cómo documentar lo invisibilizado junto a quienes lo sostienen y traducirlo a algo que se pueda ver, tocar y escuchar. La metodología combinó la deriva, la convivencia y el aprender haciendo, con registro de audio, foto y video.
 
 El resultado son tres cortes de un mismo proceso: *Debajo del ala*, un sombrero de gran formato cosido junto con Arcelia, que por fuera es el sombrero de combate y por dentro narra la cadena del oficio; un paisaje sonoro con las voces y los sonidos del Guamo; y *Braza*, esta pieza editorial, que se queda en el pueblo como un tramo de memoria. El proyecto no busca corregir el precio del oficio, sino invitar a valorarlo.
 
