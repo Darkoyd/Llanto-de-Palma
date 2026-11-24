@@ -10,6 +10,14 @@ tags: [escritura]
 
 Fuente base: *Llanto de palma – borrador 1.docx* (17 de noviembre de 2026), entregado el 21 de noviembre de 2026. Los documentos de esta carpeta reflejan ese borrador más los cambios de abajo.
 
+## 23 de noviembre de 2026 (6) — decisiones de cierre
+- SRV22: el diagrama del cono de luz (versión de referencia, cono-de-luz.svg, en la bóveda de Obsidian) va después del párrafo del cono en "La pregunta"; Catalina hace la versión final en Illustrator.
+- SRV48: las fotos del sombrero entran en la diagramación de *Braza* (muchas fotos).
+- Decisión: no se cuestiona a Vanessa Gómez C. en el cap. 2, y no se agrega referente editorial.
+- Decisión: no hay límite de palabras.
+- Confirmado: *Debajo del ala* mide 75 cm de radio.
+- Se borraron del Project los archivos duplicados viejos (01-abstract.md, 00-volver-del-guamo.md, 09-capitulo-7-debajo-del-ala.md, 10-raices.md).
+
 ## 23 de noviembre de 2026 (5) — prioridad media
 - Cap. 1: inicio con la descripción de cómo se hace la trenza (cinco pajas, las "colas", agregar pajas) (SRV8); "lo sensible" explicado como herramienta: los sentidos como vehículo para crear conocimiento, con uso activo (SRV9), y en "Lo sensible" el esfuerzo por percibir cada sentido (el calor de la tarde, la madrugada, la noche); objeto frente a recorrido (SRV10); párrafo de *Braza* reducido a la medida y el nombre (SRV13); se quitó "En el capítulo 4 cuento cómo se hace y se vende cada uno" (SC14); Escobar y Canclini con contexto: los intermediarios y el dinero que circula lejos de sus manos (SRV15); "Con Arcelia, todo eso dejó de ser teoría" acortado y remite al cap. 3 (SC33).
 - Índice: nueva nota "Sobre los nombres" (las tres piezas, las cursivas, se concibió para seguir creciendo, en conjunto una instalación sensorial). Sale de cap. 1.
@@ -80,9 +88,7 @@ Respuestas a los comentarios de Santiago Reyes Villaveces (SRV) y SC sobre la ex
 - Raíces: referencias depuradas y completadas (Palma Cardoso et al., Gutiérrez Borrero, Vera, Díaz 2018, MinCIT, Alcaldía s. f.-a y s. f.-b, Ticio Escobar 1986).
 
 ## Pendientes
-- Grupos de comentarios por resolver. Todos los de prioridad alta y media están resueltos. Diagramación: SRV22 (diagrama del cono), SRV48 (imágenes).
-- Cap. 2: qué cuestiono de Vanessa y Leonel; referente editorial para *Braza*.
-- Cap. 6: recortar en "Lo que queda" la frase "Yo me llevo…" para no repetir el cap. 8.
-- Cap. 7: tipo de producto en una línea, fotos, fichas técnicas, QR; revisar "75 cm de radio".
-- Archivos antiguos duplicados en el Project (01-abstract.md, 00-volver-del-guamo.md, 09-capitulo-7-debajo-del-ala.md, 10-raices.md): decidir si se borran.
-- Diagramación: extensión (bajar a ~7.000–8.000 palabras), título de portada, rótulos de la estructura.
+- Cap. 6, "Lo que queda": la frase "Yo me llevo…" repite el cap. 8 (propuesta en curso).
+- Cap. 7: una línea por pieza que diga qué es; ficha técnica de *Debajo del ala*; crédito de *Al sereno* junto al QR.
+- Diagramación: título de portada y rótulos de las partes; diagrama del cono en Illustrator; fotos.
+- Obsidian: borrar las notas viejas "Capítulo 5 - La pregunta" y "Capítulo 7 - Debajo del ala".
