@@ -36,4 +36,6 @@ La pregunta
 
 **V. Raíces**
 
+**Sobre los nombres.** *Llanto de palma, un grito tejido* está compuesto, en principio, por tres piezas, y se concibió para seguir creciendo, como cuento en «La pregunta». Cuando aparece *Braza*, en cursiva y con mayúscula, hablo de este libro; cuando aparece braza, de la medida de la trenza. *Debajo del ala* es el sombrero que hicimos Arcelia y yo, y *Al sereno*, el paisaje sonoro. Cada pieza se puede ver por separado, pero en conjunto conforman una instalación sensorial.
+
 [[01 Abstract|← anterior]] · [[Documento de grado|índice]] · [[02a La pregunta|siguiente →]]

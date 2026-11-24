@@ -9,7 +9,7 @@ tags: [escritura, capitulo]
 
 # Capítulo 4. Capas y capas de trabajo
 
-Para llegar a una pieza hecha de palma real, como en muchos procesos artesanales, hay capas, capas y capas de trabajo, y en el Guamo generalmente circulan dentro de una misma familia. Este capítulo intenta contarlas. Desde afuera casi nunca se ven, y por eso vale la pena decirlo en voz alta. Muchas de estas páginas son sus propias palabras, tomadas de las grabaciones.
+Para llegar a una pieza hecha de palma real, como en muchos procesos artesanales, hay capas, capas y capas de trabajo, y en el Guamo generalmente circulan dentro de una misma familia. Este capítulo intenta contarlas, porque quien compra un sombrero casi nunca las ve, y por eso vale la pena decirlo en voz alta. Las cuento desde afuera: inevitablemente soy ajena a la realidad económica de estas personas. Pero escucharlas hacer las cuentas, convivir con ellas y vivir en el Guamo, hasta comprar arepas en la esquina, me permitió llegar a dimensionarlas. No dejo de ser alguien de ciudad que mira desde una realidad y privilegios distintos. Muchas de estas páginas son sus propias palabras, tomadas de las grabaciones.
 
 ## Una cadena hecha de familia
 

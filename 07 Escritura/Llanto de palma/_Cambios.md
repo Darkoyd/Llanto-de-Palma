@@ -10,6 +10,15 @@ tags: [escritura]
 
 Fuente base: *Llanto de palma – borrador 1.docx* (17 de noviembre de 2026), entregado el 21 de noviembre de 2026. Los documentos de esta carpeta reflejan ese borrador más los cambios de abajo.
 
+## 23 de noviembre de 2026 (5) — prioridad media
+- Cap. 1: inicio con la descripción de cómo se hace la trenza (cinco pajas, las "colas", agregar pajas) (SRV8); "lo sensible" explicado como herramienta: los sentidos como vehículo para crear conocimiento, con uso activo (SRV9), y en "Lo sensible" el esfuerzo por percibir cada sentido (el calor de la tarde, la madrugada, la noche); objeto frente a recorrido (SRV10); párrafo de *Braza* reducido a la medida y el nombre (SRV13); se quitó "En el capítulo 4 cuento cómo se hace y se vende cada uno" (SC14); Escobar y Canclini con contexto: los intermediarios y el dinero que circula lejos de sus manos (SRV15); "Con Arcelia, todo eso dejó de ser teoría" acortado y remite al cap. 3 (SC33).
+- Índice: nueva nota "Sobre los nombres" (las tres piezas, las cursivas, se concibió para seguir creciendo, en conjunto una instalación sensorial). Sale de cap. 1.
+- "La pregunta": *Llanto de palma* se concibió para crecer corte a corte.
+- Cap. 3: "Coser juntas" se funde con "Un lenguaje que no era el de mis bocetos"; sentipensar solo remite al cap. 1 (SC33). El consentimiento ya quedaba al final de "Registrar la vida", junto al pago (SC35).
+- Cap. 4: el inicio dice desde dónde narra Sara: ajena a la realidad económica, convivir, arepas en la esquina, alguien de ciudad con privilegios distintos (SRV38).
+- Cap. 6: lo que hizo Sara para valorar el oficio: escuchar, atender detalles, pedir permiso, nombrar, aprender bien una trenza (SRV46).
+- Cap. 7: por qué la modelo no es Arcelia en todas las fotos: Arcelia dirigía las fotos como coautora (SRV51).
+
 ## 23 de noviembre de 2026 (4) — prefacio y arreglos rápidos
 - Prefacio nuevo, escrito por Catalina ("Volver del Guamo fue algo que no esperaba que tuviera tantas repercusiones en mí…"), aplicado en Project, Docs y Obsidian. Se mantiene "cuidado" en negrilla y el último párrafo en cursiva; se agregó el punto final tras "cachetada de la realidad". Responde a SC3, SC4, SRV5, SRV6, SRV7 y al comentario en audio.
 - Cap. 1: se borró "La pregunta con la que termina mi carta nace de los dos primeros…" (el prefacio ya no termina en pregunta). "Lo que sí funcionó" → "La comunicación fluyó más al sentarnos a trabajar, pararnos frente a los retazos, escogerlos…" (SC19). "rescatarlo, ni de justificar ante nadie" → "ni de demostrar su valor ante la academia, la industria del arte y el diseño o el inevitable mercado de consumo" (SC21).
@@ -71,7 +80,7 @@ Respuestas a los comentarios de Santiago Reyes Villaveces (SRV) y SC sobre la ex
 - Raíces: referencias depuradas y completadas (Palma Cardoso et al., Gutiérrez Borrero, Vera, Díaz 2018, MinCIT, Alcaldía s. f.-a y s. f.-b, Ticio Escobar 1986).
 
 ## Pendientes
-- Grupos de comentarios por resolver. Media: SRV38 (intro cap. 4), SRV46 (apertura cap. 6), SRV8/SRV9 (trenza y herramienta), SRV13/SC14 (párrafo de *Braza* en cap. 1; confirmar qué frase sobra), SRV15 (contexto Escobar y Canclini), SC33 (repeticiones, sobre todo bocetos y "Coser juntas"), SC35 (mover el consentimiento), SRV51 (por qué la modelo no es Arcelia). Diagramación: SRV22 (diagrama del cono), SRV48 (imágenes).
+- Grupos de comentarios por resolver. Todos los de prioridad alta y media están resueltos. Diagramación: SRV22 (diagrama del cono), SRV48 (imágenes).
 - Cap. 2: qué cuestiono de Vanessa y Leonel; referente editorial para *Braza*.
 - Cap. 6: recortar en "Lo que queda" la frase "Yo me llevo…" para no repetir el cap. 8.
 - Cap. 7: tipo de producto en una línea, fotos, fichas técnicas, QR; revisar "75 cm de radio".

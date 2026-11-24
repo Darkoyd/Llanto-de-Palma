@@ -11,7 +11,7 @@ tags: [escritura, capitulo]
 
 En el capítulo 4 dejé algunas preguntas abiertas: si pagar el mayor valor del mercado es lo mismo que pagar lo justo, si se pagan el tiempo, el cuidado y el cuerpo que hay detrás de cada sombrero, si ese precio llega a toda la cadena. Este proyecto no las responde. Lo que hace frente a ellas es otra cosa.
 
-Un proyecto de grado suele terminar en un producto, algo que se entrega, se evalúa y, a veces, se vende. Lo que hicimos con Arcelia no fue pensado para eso. Es una propuesta contemplativa y de construcción de memoria, no busca resolver el oficio ni venderlo mejor, sino abrir un espacio para mirarlo despacio, escucharlo y valorarlo.
+Un proyecto de grado suele terminar en un producto, algo que se entrega, se evalúa y, a veces, se vende. Lo que hicimos con Arcelia no fue pensado para eso. Es una propuesta contemplativa y de construcción de memoria, y valorar el oficio, en mi caso, empezó por mi manera de estar ahí: escuché activamente, presté atención a los detalles, pedí permiso antes de grabar, nombré a cada persona y me aseguré de hacer bien una trenza antes de decir que sabía hacerla. No busca resolver el oficio ni venderlo mejor, sino abrir un espacio para mirarlo despacio, escucharlo y sentirlo, lo cual inevitablemente resulta en valorarlo.
 
 ## Valuar y valorar
 

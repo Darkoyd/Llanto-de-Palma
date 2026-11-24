@@ -51,9 +51,7 @@ Los bocetos no los llevé hechos, los dibujaba allá mientras hablábamos. Ella 
 
 Yo estaba frustrada, sentía que solo hablaba yo y que ella no me contaba lo que pensaba o imaginaba. Hasta que me dijo: “¡Ash, no! Pues arranquemos de una vez a hacerlo”. Ella claramente imaginaba cosas, y empezó a plasmarlas directamente en el sombrero, puntada a puntada. Llegó entonces un momento catártico donde estábamos las dos solas en la oscuridad, acompañadas por las chicharras, cosiendo e intercambiando puntos de vista, mientras todo dejaba de ser pajas sueltas y se convertía en una gran trenza apretada por las manos de las dos.
 
-## Coser juntas
-
-Coser juntas, conversando mientras las manos trabajaban, resultó ser nuestra mejor forma de comunicarnos. Es lo que Orlando Fals Borda llamó *sentipensar*: pensar con el cuerpo y con el corazón al mismo tiempo (Fals Borda, 2009b). Las decisiones se tomaron así, y la autoría circuló entre las dos.
+Coser juntas, conversando mientras las manos trabajaban, resultó ser nuestra mejor forma de comunicarnos; es lo que en el capítulo 1 llamé *sentipensar*. Las decisiones se tomaron así, y la autoría circuló entre las dos.
 
 Arcelia tiene una habilidad asombrosa para la composición. Sabe cuánto color es justo y cuántas vueltas blancas le dan el balance perfecto. Yo pensaba en combinaciones de colores, pero ella tiene una precisión impresionante para equilibrarlas sin que todo se vuelva una explosión.
 
