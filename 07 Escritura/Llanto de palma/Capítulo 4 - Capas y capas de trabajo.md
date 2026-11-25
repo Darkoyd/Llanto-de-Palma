@@ -2,14 +2,14 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 06
-actualizado: 2026-11-24
+actualizado: 2026-11-25
 tags: [escritura, capitulo]
 ---
 [[Capítulo 3 - Vivir, no solo existir|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 5 - De la trenza a la pieza|siguiente →]]
 
 # Capítulo 4. Capas y capas de trabajo
 
-Para llegar a una pieza hecha de palma real, como en muchos procesos artesanales, hay capas, capas y capas de trabajo, y en el Guamo generalmente circulan dentro de una misma familia. Este capítulo intenta contarlas, porque quien compra un sombrero casi nunca las ve, y por eso vale la pena decirlo en voz alta. Las cuento desde afuera: inevitablemente soy ajena a la realidad económica de estas personas. Pero escucharlas hacer las cuentas, convivir con ellas y vivir en el Guamo, hasta comprar arepas en la esquina, me permitió llegar a dimensionarlas. No dejo de ser alguien de ciudad que mira desde una realidad y privilegios distintos. Muchas de estas páginas son sus propias palabras, tomadas de las grabaciones. Las citas de Arcelia, Carmen, Elena, Alfonso, Floro y Jesús provienen de conversaciones que grabé en el Guamo entre el 28 de agosto y el 6 de noviembre de 2026; se citan con el nombre de quien habla.
+Para llegar a una pieza hecha de palma real, como en muchos procesos artesanales, hay capas, capas y capas de trabajo, y en el Guamo generalmente circulan dentro de una misma familia. Este capítulo intenta contarlas, porque quien compra un sombrero casi nunca las ve, y vale la pena decirlo en voz alta. Las cuento desde afuera: soy ajena a la realidad económica de estas personas. Pero escucharlas hacer las cuentas, convivir con ellas y vivir en el Guamo, hasta comprar arepas en la esquina, me permitió llegar a dimensionarlas. No dejo de ser alguien de ciudad que mira desde una realidad y privilegios distintos. Muchas de estas páginas son sus propias palabras, tomadas de las grabaciones. Las citas de Arcelia, Carmen, Elena, Alfonso, Floro y Jesús provienen de conversaciones que grabé en el Guamo entre el 28 de agosto y el 6 de noviembre de 2026; se citan con el nombre de quien habla.
 
 ## Una cadena hecha de familia
 
@@ -21,19 +21,19 @@ Elena lo explica sin rodeos mientras mira las cosas que Arcelia ha cosido: todo 
 
 Antes de todo esto están los palmeros. Floro Devía Díaz y Jesús Antonio Díaz me llevaron al palmar, y ahí entendí que la primera capa del oficio es también la más arriesgada. Hay que subir con una guadua, cuidarse de las culebras y de los alacranes, y nunca ir solo: “siempre tienen que ser dos, uno encaramado y otro abajo, mirando el peligro y cuidando que nadie le haga la picardía de quitarle la guadua y dejarlo allá arriba”, explica Jesús. Floro reconoce que siempre le ha dado miedo.
 
-En un día pueden ganarse unos sesenta mil pesos, menos la gasolina. Y cada vez es más difícil. Cuando empezaron, en una o dos horas sacaban lo del día; ahora, dicen, ya no hay tanta palma. Parte del problema son los palmeros que no saben manejarla: “se suben y le apean todo, todo, pero la están es dañando”, dice Jesús. Floro lo dice más corto, viene gente que no sabe, le apean la madre a la palma, y se acabó. Lo natural es dejarle sus ramos para que siga viviendo. Ese saber, cuentan, lo aprendieron de quienes ellos llaman los Astros, los fundadores de la palma.
+En un día pueden ganarse unos sesenta mil pesos, menos la gasolina. Y cada vez es más difícil. Cuando empezaron, en una o dos horas sacaban lo del día; ahora, dicen, ya no hay tanta palma. Parte del problema son los palmeros que no saben manejarla: “se suben y le apean todo, todo, pero la están es dañando”, dice Jesús. Floro lo dice más corto: viene gente que no sabe, le apean la madre a la palma, y se acabó. Lo natural es dejarle sus ramos para que siga viviendo. Ese saber, cuentan, lo aprendieron de quienes ellos llaman los Astros, los fundadores de la palma.
 
-A la escasez se suman los incendios. Mientras enmoñábamos, Carmen me contó que un bulto de palma que antes valía setenta mil pesos ya vale entre ochenta y noventa mil, y Elena explicó por qué, las palmas están quemadas por tanto incendio en el Tolima. La revista de la Alcaldía menciona otra amenaza, la tala de palma para sembrar arroz (Cabrera Guzmán, s. f.).
+A la escasez se suman los incendios. Mientras enmoñábamos, Carmen me contó que un bulto de palma que antes valía setenta mil pesos ya vale entre ochenta y noventa mil, y Elena explicó por qué: las palmas están quemadas por tanto incendio en el Tolima. La revista de la Alcaldía menciona otra amenaza, la tala de palma para sembrar arroz (Cabrera Guzmán, s. f.).
 
 ## Las cuentas que no cuentan
 
-Arcelia me hizo las cuentas una tarde, sentada frente a la máquina. Un corte, es decir, diez brazas de trenza, vale cinco mil pesos, cada braza sale a quinientos. Para un sombrero tradicional se va un corte y dos o tres brazas más. Solo en trenza, el sombrero ya le cuesta unos seis mil pesos. A eso hay que sumarle el hilo, la cinta, el ribete, la vuelta de tejido en coco, que se compra aparte, y su trabajo. Ese sombrero se lo pagan los intermediarios a unos noventa mil pesos la docena, unos siete mil quinientos por sombrero. “No queda nada”, me dijo riendo. “Es como uno ahí trabajando pa’ acabarse las nalgas”.
+Arcelia me hizo las cuentas una tarde, sentada frente a la máquina. Un corte, es decir, diez brazas de trenza, vale cinco mil pesos; cada braza sale a quinientos. Para un sombrero tradicional se va un corte y dos o tres brazas más. Solo en trenza, el sombrero ya le cuesta unos seis mil pesos. A eso hay que sumarle el hilo, la cinta, el ribete, la vuelta de tejido en coco, que se compra aparte, y su trabajo. Ese sombrero se lo pagan los intermediarios a unos noventa mil pesos la docena, unos siete mil quinientos por sombrero. “No queda nada”, me dijo riendo. “Es como uno ahí trabajando pa’ acabarse las nalgas”.
 
 Del otro lado de la cadena, las cuentas son iguales. Carmen se levanta a las cuatro de la mañana y teje hasta las tres de la tarde, cinco cortes ella, entre tres y cuatro Alfonso. A cinco mil pesos el corte, lo máximo que puede ganar Carmen en una jornada son veinticinco mil pesos, sin descontar la palma que compra, unos 2.270 pesos por hora. Y si el tejido es más difícil, la diferencia no alcanza: el corroncho, el de “cuatro patas”, se demora más y se paga apenas un poco mejor. “Yo me muero de hambre con un corroncho”, dice Carmen.
 
-Arcelia lo sabe y lo nombra, los tejedores tienen mucho trabajo, “porque es muy barato”. Y lo cierra con una pregunta que atraviesa *Braza*: “¿Eso no sé por qué la artesanía es así, cierto? Porque la pagan tan barata… Eso no le ponen valor”.
+Arcelia lo sabe y lo nombra: los tejedores tienen mucho trabajo, “porque es muy barato”. Y lo cierra con una pregunta que atraviesa *Braza*: “¿Eso no sé por qué la artesanía es así, cierto? Porque la pagan tan barata… Eso no le ponen valor”.
 
-Le respondí que esa era la palabra: no le dan valor. Ella insistió: “No valoran el trabajo de lo artesano. De que eso tiene harto trabajo”. Hoy le diría algo parecido, y quizá le agregaría que muchas personas no conocen lo que implica un sombrero, que no es rápido ni fácil. En esa distancia entre quien hace y quien compra se pierde el valor.
+Le respondí que esa era la palabra: no le dan valor. Ella insistió: “No valoran el trabajo de lo artesano. De que eso tiene harto trabajo”. Hoy le diría algo parecido, y quizá le agregaría que muchas personas no conocen lo que implica un sombrero, que no es rápido ni fácil. En esa distancia entre quien hace y quien compra se pierde el valor. Vuelvo a esa palabra en el capítulo 6.
 
 ## Dos sombreros
 
@@ -45,7 +45,7 @@ El segundo es el sombrero de feria, el de las danzas y las fiestas folclóricas,
 
 Los intermediarios son serios y reservados en su trato, cordiales hasta que se les hacen demasiadas preguntas. La relación con ellos es injusta: ponen el precio y los tiempos de pago, y las cosedoras, que necesitan vender, no tienen cómo negociar. Saben el poder que tienen y lo usan.
 
-Dentro de mi ingenuidad, le propuse a Arcelia que los llamara, que les dijera que no les iba a fiar más y que fuera más dura con ellos. Su respuesta me frustró, y también me enseñó algo, “Mamita, ¿y qué hago si después ya no vuelven?”. Arcelia, como muchas otras cosedoras, depende de ellos aunque lo que pagan no alcance, no solo por los precios, sino por los tiempos en que pagan. En sus palabras, “viven con la plata de uno”.
+Dentro de mi ingenuidad, le propuse a Arcelia que los llamara, que les dijera que no les iba a fiar más y que fuera más dura con ellos. Su respuesta me frustró, y también me enseñó algo: “Mamita, ¿y qué hago si después ya no vuelven?”. Arcelia, como muchas otras cosedoras, depende de ellos aunque lo que pagan no alcance, no solo por los precios, sino por los tiempos en que pagan. En sus palabras, “viven con la plata de uno”.
 
 Hay otro intermediario, menos visible y con mejores intenciones: Artesanías de Colombia. A través de Asopalguamo, la entidad hace pedidos de productos (individuales, cestos y abanicos, pero nunca sombreros) con especificaciones de calidad muy altas y a precios más favorables para las artesanas que los que pagan los intermediarios del pueblo. Aun así, lo que reciben sigue estando muy por debajo del precio al que esos mismos productos se venden en tienda.
 
@@ -53,7 +53,7 @@ Las cifras de la entidad cuentan una historia. En 2021, su gerente, Ana María F
 
 Los datos del propio sector cuentan otra parte de la historia. Según el informe de economía naranja del DANE, con datos de septiembre de 2020, en plena pandemia, el 82,5 % de las personas que se dedican a la artesanía en Colombia recibían ingresos inferiores a un salario mínimo; según la misma nota, solo el 28,2 % había participado alguna vez en ferias (Palacios Ballén, 2020). Es decir, la mayoría de quienes hacen artesanía nunca llega a los espacios donde se generan las cifras que la entidad destaca.
 
-En el Guamo, las cuentas de Carmen y de Arcelia que conté antes lo muestran, las dos cosas pueden ser ciertas al mismo tiempo: que la entidad pague mejor que otros compradores y que, aun así, para quienes sostienen el oficio las cuentas no cierren.
+En el Guamo, las cuentas de Carmen y de Arcelia que conté antes lo muestran: las dos cosas pueden ser ciertas al mismo tiempo: que la entidad pague mejor que otros compradores y que, aun así, para quienes viven del oficio las cuentas no cierren.
 
 Eso me deja preguntas que no pretendo resolver aquí, pero que creo necesario dejar dichas, y a las que vuelvo en el capítulo 6. ¿Pagar el mayor valor del mercado es lo mismo que pagar lo justo, cuando es ese mismo mercado el que fija precios tan bajos? ¿Se pagan las exigencias de calidad, el tiempo, el cuidado y el cuerpo que hay detrás de cada pieza? ¿Llega ese precio a toda la cadena, a la tejedora y al palmero, o solo a quien cose?
 
@@ -67,9 +67,9 @@ Como mencioné en el capítulo 1, Silvia Federici (2012/2013) habla del trabajo 
 
 En la casa de Carmen y Alfonso los moños de palma blanqueada cuelgan del techo, amarrados con cuerdas en un sistema de poleas, para que no estorben y para protegerlos del calor. Cuando necesitan uno, sueltan el lazo y el moño baja. “Es que es con ascensor”, dice Carmen, y se ríe.
 
-Ese tipo de saber no aparece en los documentos técnicos. Artesanías de Colombia indica que los moños se hierven entre cinco y diez minutos (Roa Monroy y Durán, 2022); Elena lo explica de otra manera, se deja cinco minutos por un lado, cinco por el otro, se le da la vuelta en la misma olla, y no se saca hasta que la hoja esté transparente. “Si la hoja no está vidriosa, no se puede sacar”. Arcelia me enseñó que la palma debe estar húmeda todo el tiempo, para sacar las tiras, para tejer y para coser, y que la trenza tiene un derecho y un revés. En el Guamo también distinguen el desvenado, que se hace antes de enmoñar, del desorillado, que se hace con la palma seca, mientras que el documento técnico los nombra como si fueran lo mismo. Y nada se pierde: hasta los orillos se vuelven escoba.
+Ese tipo de saber no aparece en los documentos técnicos. Artesanías de Colombia indica que los moños se hierven entre cinco y diez minutos (Roa Monroy y Durán, 2022); Elena lo explica de otra manera: se deja cinco minutos por un lado, cinco por el otro, se le da la vuelta en la misma olla, y no se saca hasta que la hoja esté transparente. “Si la hoja no está vidriosa, no se puede sacar”. Arcelia me enseñó que la palma debe estar húmeda todo el tiempo, para sacar las tiras, para tejer y para coser, y que la trenza tiene un derecho y un revés. En el Guamo también distinguen el desvenado, que se hace antes de enmoñar, del desorillado, que se hace con la palma seca, mientras que el documento técnico los nombra como si fueran lo mismo. Y nada se pierde: hasta los orillos se vuelven escoba.
 
-Hay saberes que nadie menciona porque están tan aprendidos que ya son de las manos y no de la boca. Ahí la fotografía y el sonido alcanzan lo que una conversación no: guardan el gesto, el ritmo, el momento exacto en que la hoja se vuelve vidriosa. Por eso también son parte de la memoria que *Braza* quiere dejar en el Guamo.
+Hay saberes que nadie menciona porque están tan aprendidos que ya son de las manos y no de la boca. Ahí la fotografía y el sonido alcanzan lo que una conversación no: guardan el gesto, el ritmo, el momento exacto en que la hoja se vuelve vidriosa. Son parte de la memoria que *Braza* quiere dejar en el Guamo.
 
 ## Quién aprende
 
@@ -81,16 +81,16 @@ Que los hijos no tejan también tiene otra cara. En muchos casos, como el de las
 
 Hoy esa transmisión también pasa por la escuela. Sandra Guzmán, la dueña de *Cattaleya*, lleva cinco años enseñando el oficio en un colegio del Guamo: “yo estoy entregando conocimiento y motivando” (S. L. Guzmán, comunicación personal, 31 de agosto de 2026). Uno de sus estudiantes le contó que estaba estrenando uniforme, porque lo había comprado tejiendo en vacaciones. En esa frase cabe todo, el oficio como herencia, como orgullo y como sustento, desde niño.
 
-Lo que hace Sandra va más allá de enseñar una técnica. Con sus dinámicas busca que las nuevas generaciones encuentren el valor no solo de la artesanía, sino del trabajo mismo, de la independencia y de la remuneración justa. Es una forma de romper un ciclo, que los niños no tejan por obligación o para subsistir, sino por interés propio, y que aprendan a valorar lo que hacen sus madres y sus familias. En las condiciones actuales nadie va a proteger el oficio si no lo ama y lo entiende como un acto de memoria, y hasta de resistencia. Por eso lo que pasa en ese salón de clase es, para Sandra y para mí, una luz de esperanza.
+Lo que hace Sandra va más allá de enseñar una técnica. Con sus dinámicas busca que las nuevas generaciones encuentren el valor no solo de la artesanía, sino del trabajo mismo, de la independencia y de la remuneración justa. Es una forma de romper un ciclo: que los niños no tejan por obligación o para subsistir, sino por interés propio, y que aprendan a valorar lo que hacen sus madres y sus familias. En las condiciones actuales nadie va a proteger el oficio si no lo ama y lo entiende como memoria, y hasta como resistencia. Por eso lo que pasa en ese salón de clase es, para Sandra y para mí, una luz de esperanza.
 
 ## Lo que se disfruta
 
-Sería injusto contar solo lo difícil. Las artesanas reclaman porque tienen pocas oportunidades, pero eso no significa que dejen de amar lo que hacen. Hay inconvenientes y límites, como en todo, y el disfrute está en las cosas pequeñas, una tarde compartida con café dulce, tejiendo, cosiendo o arreglando palma.
+Sería injusto contar solo lo difícil. Las artesanas reclaman porque tienen pocas oportunidades, pero eso no significa que dejen de amar lo que hacen. Hay inconvenientes y límites, como en todo, y el disfrute está en las cosas pequeñas: una tarde compartida con café dulce, tejiendo, cosiendo o arreglando palma.
 
 En el Guamo la vida es el oficio y el oficio es la vida. No son dos planos que se puedan separar, ni en la geografía de la casa ni en las dinámicas del hogar. Pasar tiempo juntas es parte del gusto, y también lo es la posibilidad de compartir y de ser escuchadas, algo que no ocurre con frecuencia. A veces, decir las cosas en voz alta abre reflexiones muy valiosas. Creo que, de alguna forma, eso fue lo que le resonó a Arcelia durante el tiempo que pasamos juntas.
 
 ## Lo obvio, dicho en voz alta
 
-Si tuviera que resumir lo que encontré, lo diría así. El oficio de la palma real es un trabajo colectivo, sostenido por familias enteras, en el que cada capa se paga tan barato que las cuentas no cierran para nadie en la cadena. Ese trabajo se hace en medio del cuidado, en un tiempo que nunca se cuenta y en cuerpos que se cansan. Y el saber que lo hace posible, con sus palabras, sus trucos y sus maneras de enseñar, vive en las personas, no en los documentos, por eso solo se puede conocer de verdad estando con ellas. Y, aun con todo, es un oficio que se ama, cuidarlo es también un acto de memoria y de resistencia sin dejar de lado la supervivencia.
+Si tuviera que resumir lo que encontré, lo diría así. El oficio de la palma real es un trabajo colectivo, sostenido por familias enteras, en el que cada capa se paga tan barato que las cuentas no cierran para nadie en la cadena. Ese trabajo se hace en medio del cuidado, en un tiempo que nunca se cuenta y en cuerpos que se cansan. Y el saber que lo hace posible, con sus palabras, sus trucos y sus maneras de enseñar, vive en las personas, no en los documentos; solo se puede conocer de verdad estando con ellas. Y, aun con todo, es un oficio que se ama, y cuidarlo es también una forma de memoria y de resistencia, sin dejar de lado la supervivencia.
 
 [[Capítulo 3 - Vivir, no solo existir|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 5 - De la trenza a la pieza|siguiente →]]

@@ -2,7 +2,7 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 11
-actualizado: 2026-11-24
+actualizado: 2026-11-25
 tags: [escritura, capitulo]
 ---
 [[Capítulo 8 - Lo que me llevo|← anterior]] · [[Documento de grado|índice]] · [[Raíces|siguiente →]]
@@ -41,6 +41,6 @@ Agustín Bourre · Alexandra Martínez · Antonia Casagrande · Axel Puentes · 
 
 ## Nota sobre el consentimiento
 
-Todas las personas que aparecen en las grabaciones firmaron un consentimiento informado, en el que cada una decidió si autorizaba fotografías y videos, grabaciones de su voz y el uso de su nombre. A quienes no saben leer o escribir se les leyó el documento y se les preguntó si estaban de acuerdo, y esa respuesta quedó grabada. En el caso de Santiago, que es menor de edad, la autorización la dio su mamá. Estas formalidades son ajenas a la vida diaria del pueblo y no siempre se entendían del todo, así que hice un esfuerzo activo por explicar qué estaba pasando, qué significaba y para qué servía. Las respuestas casi siempre fueron las mismas: que entendían y aceptaban. De ese material, imágenes, grabaciones de audio y videos, nacen *Al sereno* y las imágenes de *Braza*. Ninguno de estos materiales se vende ni se usa con fines comerciales.
+Todas las personas que aparecen en las grabaciones consintieron por medio de un consentimiento informado, en el que cada una decidió si autorizaba fotografías y videos, grabaciones de su voz y el uso de su nombre. A quienes no podían leerlo se les leyó el documento y se les preguntó si estaban de acuerdo, y esa respuesta quedó grabada. En el caso de Santiago, que es menor de edad, la autorización la dio su mamá. Estas formalidades son ajenas a la vida diaria del pueblo y no siempre se entendían del todo, así que hice un esfuerzo activo por explicar qué estaba pasando, qué significaba y para qué servía. Las respuestas casi siempre fueron las mismas: que entendían y aceptaban. De ese material, imágenes, grabaciones de audio y videos, nacen *Al sereno* y las imágenes de *Braza*. Ninguno de estos materiales se vende ni se usa con fines comerciales.
 
 [[Capítulo 8 - Lo que me llevo|← anterior]] · [[Documento de grado|índice]] · [[Raíces|siguiente →]]

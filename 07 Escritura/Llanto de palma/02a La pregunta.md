@@ -2,7 +2,7 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 02a
-actualizado: 2026-11-24
+actualizado: 2026-11-25
 tags: [escritura, capitulo]
 ---
 [[02 Índice|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 1 - Antes de la trenza|siguiente →]]
@@ -21,6 +21,6 @@ Pienso este proyecto como un cono de luz. La luz sale de un mismo punto, el encu
 
 ![[cono-de-luz.svg]]
 
-Decir que este proyecto no tiene final es también, para mí, un pequeño acto de resistencia. Un proyecto de grado suele entenderse como algo que empieza y termina, un requisito para acabar la carrera, hecho en un tiempo muy corto y del que se esperan resultados trascendentales. Yo creo que los proyectos valen en la medida en que pueden seguir creciendo. Lo que sigue es la entrega de *Braza* en el Guamo, pero el proyecto puede crecer, me permitió reconocer espacios donde la cocreación y la colectividad podrían ayudar a enfrentar problemas estructurales, como las relaciones de poder con los intermediarios.
+Decir que este proyecto no tiene final es también, para mí, un pequeño acto de resistencia. Un proyecto de grado suele entenderse como algo que empieza y termina, un requisito para acabar la carrera, hecho en un tiempo muy corto y del que se esperan resultados trascendentales. Yo creo que los proyectos valen en la medida en que pueden seguir creciendo. Lo que sigue es la entrega de *Braza* en el Guamo, pero el proyecto puede crecer: me permitió reconocer espacios donde la cocreación y la colectividad podrían ayudar a enfrentar problemas estructurales, como las relaciones de poder con los intermediarios.
 
 [[02 Índice|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 1 - Antes de la trenza|siguiente →]]

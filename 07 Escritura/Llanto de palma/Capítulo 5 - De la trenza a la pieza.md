@@ -2,7 +2,7 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 07
-actualizado: 2026-11-24
+actualizado: 2026-11-25
 tags: [escritura, capitulo]
 ---
 [[Capítulo 4 - Capas y capas de trabajo|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 6 - Lo que queda en la mano|siguiente →]]
@@ -13,7 +13,7 @@ tags: [escritura, capitulo]
 
 Lo que encontré en el Guamo no se quedó en la escritura; cada hallazgo se volvió una decisión.
 
-**El oficio es colectivo, pero el sombrero llega sin nombre.** Por eso la autoría de *Debajo del ala* es compartida con Arcelia y los nombres de quienes tejieron los cortes aparecen junto a la pieza, y también está el trabajo de quienes desconocemos, cuya participación reconocemos.
+**El oficio es colectivo, pero el sombrero llega sin nombre.** Por eso la autoría de *Debajo del ala* es compartida con Arcelia y los nombres de quienes tejieron los cortes aparecen junto a la pieza, y también está el trabajo de personas cuyos nombres desconocemos, pero cuya participación reconocemos.
 
 **Cada capa se paga tan barato que el valor se pierde.** Por eso, por fuera, *Debajo del ala* es el sombrero de combate, el que más se vende y menos se paga, y su ala cubre el rostro de quien lo lleva. Lo valioso está debajo.
 

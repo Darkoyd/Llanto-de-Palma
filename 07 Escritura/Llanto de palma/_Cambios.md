@@ -1,7 +1,7 @@
 ---
 tipo: registro
 documento: Llanto de palma, un grito tejido
-actualizado: 2026-11-24
+actualizado: 2026-11-25
 tags: [escritura]
 ---
 [[Documento de grado|índice]]
@@ -9,6 +9,16 @@ tags: [escritura]
 # Registro de cambios — Llanto de palma
 
 Fuente base: *Llanto de palma – borrador 1.docx* (17 de noviembre de 2026), entregado el 21 de noviembre de 2026. Los documentos de esta carpeta reflejan ese borrador más los cambios de abajo.
+
+## 25 de noviembre de 2026 (22) — revisión de cohesión, primera tanda
+- Ortografía y gramática en el prefacio, el abstract, «La pregunta» y los caps. 1 a 9 (asesor, país, está, qué, «lo sensible», percibirlas, «relaciones reales», «no es fijo», Cauca, comas que unían oraciones).
+- Cap. 1: «a su nieto Santiago», para que no se confunda con el asesor. Remisión al cap. 4 sobre los dos sombreros.
+- Cap. 2: el párrafo «Verla me ayudó…» pasa a ir justo después de la descripción de *Anudando*.
+- Cap. 4: remisión al cap. 6 después de «se pierde el valor».
+- Cap. 6: «Valuar y valorar» retoma la frase de Arcelia «no le ponen valor». «La oportunidad» cierra el tema de los intermediarios que se abre en «La pregunta».
+- Cap. 8: nueva sección «Volver a la pregunta», que responde la pregunta de investigación. Texto propuesto por Claude, pendiente de revisión de Catalina.
+- Cap. 9: «firmaron» → «consintieron»; «a quienes no podían leerlo se les leyó el documento».
+- Muletillas: «inevitablemente» 6 → 1, «acto de» 5 → 1, «sostiene/sostienen» 19 → 12, «por eso» 23 → 12.
 
 ## 24 de noviembre de 2026 (21) — versión afinada por Catalina y sincronización con Obsidian
 - Se toma como base *Llanto de palma - revision final (1).docx*, editado por Catalina: cambios de redacción en el prefacio, «La pregunta» y los caps. 1, 2 y 3, y «IV. El sombrero (Conclusiones)» en el índice. Se aplican tal cual, por decisión de Catalina.

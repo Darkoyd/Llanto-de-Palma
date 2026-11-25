@@ -2,7 +2,7 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 08
-actualizado: 2026-11-24
+actualizado: 2026-11-25
 tags: [escritura, capitulo]
 ---
 [[Capítulo 5 - De la trenza a la pieza|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 7 - Levantar el ala|siguiente →]]
@@ -15,9 +15,9 @@ Un proyecto de grado suele terminar en un producto, algo que se entrega, se eval
 
 ## Valuar y valorar
 
-En español hay dos palabras que se parecen mucho y dicen cosas distintas. *Valuar* es ponerle precio a algo; *valorar* es reconocer su importancia. El mercado valuó el oficio de la palma real, y lo valuó barato: cinco mil pesos el corte, siete mil quinientos un sombrero. Este proyecto no busca corregir ese precio. Sería muy ambicioso de mi parte.
+En español hay dos palabras que se parecen mucho y dicen cosas distintas. *Valuar* es ponerle precio a algo; *valorar* es reconocer su importancia. Cuando Arcelia dijo, en el capítulo 4, que a la artesanía «no le ponen valor», hablaba de las dos cosas a la vez: le ponen un precio bajo y no le reconocen su importancia. El mercado valuó el oficio de la palma real, y lo valuó barato: cinco mil pesos el corte, siete mil quinientos un sombrero. Este proyecto no busca corregir ese precio. Sería muy ambicioso de mi parte.
 
-Lo que hago es invitar a valorar. No defiendo el valor del trabajo de Arcelia ni lo justifico, el valor ya existe, y yo solo lo reconozco. Si con el tiempo ese reconocimiento se traduce también en un precio más justo, sería una consecuencia positiva.
+Lo que hago es invitar a valorar. No defiendo el valor del trabajo de Arcelia ni lo justifico: el valor ya existe, y yo solo lo reconozco. Si con el tiempo ese reconocimiento se traduce también en un precio más justo, sería una consecuencia positiva.
 
 Por eso no ofrezco respuestas, sino preguntas. Las pongo sobre la mesa, y cada persona que se acerque tiene la libertad de hacer con ellas lo que quiera.
 
@@ -27,7 +27,7 @@ A pequeña escala, intenté que mi manera de trabajar respondiera a la pregunta 
 
 *Braza*, *Debajo del ala* y *Al sereno* son para quien quiera acercarse. Son para Arcelia y para mí, que los construimos juntas. Y, con mucha esperanza, son para quienes ya habitan el oficio y para las generaciones que vengan, por si algún día quieren saber cómo se vivía la palma en el Guamo y quiénes la sostienen hoy.
 
-Si una persona del Guamo abre *Braza* o escucha *Al sereno*, me gustaría que lo viviera como un acto de enaltecer lo que ve a diario, los sonidos de su casa, las imágenes de su barrio. Verlo plasmado puede darle otro foco, quizá más apreciativo, y mostrarle cómo una serie de imágenes sueltas construye, juntas, algo más grande. Pienso también en los estudiantes de Sandra. Ella busca que los niños continúen la tradición y la enaltezcan, y *Braza*, con imágenes de las manos, las casas y los procesos de su propio pueblo, está a su alcance si lo solicita en la casa de la cultura, y puede llegar a ser una herramienta más en su salón.
+Si una persona del Guamo abre *Braza* o escucha *Al sereno*, me gustaría que lo viviera como una manera de enaltecer lo que ve a diario, los sonidos de su casa, las imágenes de su barrio. Verlo plasmado puede darle otro foco, quizá más apreciativo, y mostrarle cómo una serie de imágenes sueltas construye, juntas, algo más grande. Pienso también en los estudiantes de Sandra. Ella busca que los niños continúen la tradición y la enaltezcan, y *Braza*, con imágenes de las manos, las casas y los procesos de su propio pueblo, está a su alcance si lo solicita en la casa de la cultura, y puede llegar a ser una herramienta más en su salón.
 
 ## Lo que queda
 
@@ -35,6 +35,8 @@ Me gustaría pensar que Arcelia se lleva, además de un pago justo y de la autor
 
 ## La oportunidad
 
-La oportunidad que veo es la misma que creo que se abrió para Arcelia, entender el oficio como un vehículo de manifestación y de resistencia frente a los cambios inevitables de la industria. Lo que hacen las artesanas del Guamo puede ocupar nuevos espacios, una exposición, un archivo, una conversación, sin abandonar la esencia del oficio. Y, mientras en el pueblo no exista un registro de esa memoria, *Braza* quiere ser un tramo más.
+La oportunidad que veo es la misma que creo que se abrió para Arcelia: entender el oficio como un vehículo de manifestación y de resistencia frente a los cambios inevitables de la industria. Lo que hacen las artesanas del Guamo puede ocupar nuevos espacios (una exposición, un archivo, una conversación) sin abandonar la esencia del oficio. Y, mientras en el pueblo no exista un registro de esa memoria, *Braza* quiere ser un tramo más.
+
+Hay también una oportunidad más concreta, que mencioné en «La pregunta»: la cocreación y la colectividad podrían ayudar a enfrentar las relaciones de poder con los intermediarios. Hoy cada cosedora negocia sola, y por eso depende de quien le compra, como lo dijo Arcelia: «¿Y qué hago si después ya no vuelven?». Los pedidos que llegan a través de Asopalguamo muestran que, cuando las artesanas se organizan, el trato puede ser otro. Este proyecto no hizo ese trabajo, pero es un corte del cono que podría venir después.
 
 [[Capítulo 5 - De la trenza a la pieza|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 7 - Levantar el ala|siguiente →]]
