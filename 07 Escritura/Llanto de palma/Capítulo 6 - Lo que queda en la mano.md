@@ -11,7 +11,7 @@ tags: [escritura, capitulo]
 
 En el capítulo 4 dejé algunas preguntas abiertas: si pagar el mayor valor del mercado es lo mismo que pagar lo justo, si se pagan el tiempo, el cuidado y el cuerpo que hay detrás de cada pieza, si ese precio llega a toda la cadena. Este proyecto no las responde. Lo que hace frente a ellas es otra cosa.
 
-Un proyecto de grado suele terminar en un producto, algo que se entrega, se evalúa y, a veces, se vende. Lo que hicimos con Arcelia no fue pensado para eso. Es una propuesta contemplativa y de construcción de memoria, y valorar el oficio, en mi caso, empezó por mi manera de estar ahí: escuché activamente, presté atención a los detalles, pedí permiso antes de grabar, nombré a cada persona y me aseguré de hacer bien una trenza antes de decir que sabía hacerla. La propuesta no busca resolver el oficio ni venderlo mejor, sino abrir un espacio para mirarlo despacio, escucharlo y sentirlo, lo cual puede llevar a valorarlo.
+Lo que hicimos con Arcelia es una propuesta contemplativa y de construcción de memoria, y valorar el oficio, en mi caso, empezó por mi manera de estar ahí: escuché activamente, presté atención a los detalles, pedí permiso antes de grabar, nombré a cada persona y me aseguré de hacer bien una trenza antes de decir que sabía hacerla. La propuesta no busca resolver el oficio ni venderlo mejor, sino abrir un espacio para mirarlo despacio, escucharlo y sentirlo, lo cual puede llevar a valorarlo.
 
 ## Valuar y valorar
 
@@ -19,7 +19,7 @@ En español hay dos palabras que se parecen mucho y dicen cosas distintas. *Valu
 
 Lo que hago es invitar a valorar. No defiendo el valor del trabajo de Arcelia ni lo justifico: el valor ya existe, y yo solo lo reconozco. Si con el tiempo ese reconocimiento se traduce también en un precio más justo, sería una consecuencia positiva.
 
-Por eso no ofrezco respuestas, sino preguntas. Las pongo sobre la mesa, y cada persona que se acerque tiene la libertad de hacer con ellas lo que quiera.
+Más que respuestas, lo que ofrezco es una invitación al goce. Quiero que quien se acerque disfrute el oficio como lo disfrutan las artesanas: el gusto de una tarde tejiendo con café dulce, el color que aparece al levantar el ala, la risa de Arcelia frente a la máquina. Valorar empieza por ahí, por el gusto de mirar algo despacio. Las preguntas vienen después, y cada persona tiene la libertad de hacer con ellas lo que quiera.
 
 A pequeña escala, intenté que mi manera de trabajar respondiera a la pregunta de qué es justo. Con Arcelia acordamos un pago por su tiempo, su trabajo y su hospitalidad, la autoría de *Debajo del ala* es de las dos y nada del material registrado se vende. Un día Arcelia me contó que quería conocer el Amazonas y las artesanías de Leticia, y le dije entre risas que de pronto vendíamos el sombrero y con eso nos íbamos de viaje. Lo dije en broma, pero me hizo pensar que, si algún día se vende, el sombrero nos pertenece a las dos, aunque le haya pagado su trabajo y el material.
 

@@ -10,6 +10,17 @@ tags: [escritura]
 
 Fuente base: *Llanto de palma – borrador 1.docx* (17 de noviembre de 2026), entregado el 21 de noviembre de 2026. Los documentos de esta carpeta reflejan ese borrador más los cambios de abajo.
 
+## 25 de noviembre de 2026 (23) — redundancias, segunda tanda
+- R1, cap. 5: la lista de saberes se reemplaza por una remisión al cap. 4; queda el contraste con el referencial de Artesanías.
+- R2, cap. 3: sin el párrafo del pago y la autoría (queda en el cap. 6).
+- R3, caps. 1 y 3: el cap. 1 cuenta el sentipensar con Arcelia como algo sentido; el cap. 3 lo recuerda.
+- R4, cap. 6: «no ofrezco respuestas, sino preguntas» → invitación al goce y al gusto.
+- R6, cap. 7: sin la explicación del nombre de *Braza* (queda en el cap. 1).
+- R7, cap. 6: sin «Un proyecto de grado suele terminar en un producto».
+- R9, caps. 3 y 4: la rutina se desarrolla por momentos del día en el cap. 3; el cap. 4 remite a ella.
+- R10, cap. 4: Federici solo por remisión al cap. 1.
+- Repeticiones menores: pregunta a PAI (cap. 2), «no se trata de explicar» (cap. 1), duración de *Al sereno* y Arcelia en la sesión de fotos (cap. 7), posición desde afuera (cap. 4). La repetición del prefacio en el cap. 3 se deja.
+
 ## 25 de noviembre de 2026 (22) — revisión de cohesión, primera tanda
 - Ortografía y gramática en el prefacio, el abstract, «La pregunta» y los caps. 1 a 9 (asesor, país, está, qué, «lo sensible», percibirlas, «relaciones reales», «no es fijo», Cauca, comas que unían oraciones).
 - Cap. 1: «a su nieto Santiago», para que no se confunda con el asesor. Remisión al cap. 4 sobre los dos sombreros.

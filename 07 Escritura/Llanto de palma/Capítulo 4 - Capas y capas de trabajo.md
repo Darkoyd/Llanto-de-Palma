@@ -9,7 +9,7 @@ tags: [escritura, capitulo]
 
 # Capítulo 4. Capas y capas de trabajo
 
-Para llegar a una pieza hecha de palma real, como en muchos procesos artesanales, hay capas, capas y capas de trabajo, y en el Guamo generalmente circulan dentro de una misma familia. Este capítulo intenta contarlas, porque quien compra un sombrero casi nunca las ve, y vale la pena decirlo en voz alta. Las cuento desde afuera: soy ajena a la realidad económica de estas personas. Pero escucharlas hacer las cuentas, convivir con ellas y vivir en el Guamo, hasta comprar arepas en la esquina, me permitió llegar a dimensionarlas. No dejo de ser alguien de ciudad que mira desde una realidad y privilegios distintos. Muchas de estas páginas son sus propias palabras, tomadas de las grabaciones. Las citas de Arcelia, Carmen, Elena, Alfonso, Floro y Jesús provienen de conversaciones que grabé en el Guamo entre el 28 de agosto y el 6 de noviembre de 2026; se citan con el nombre de quien habla.
+Para llegar a una pieza hecha de palma real, como en muchos procesos artesanales, hay capas, capas y capas de trabajo, y en el Guamo generalmente circulan dentro de una misma familia. Este capítulo intenta contarlas, porque quien compra un sombrero casi nunca las ve, y vale la pena decirlo en voz alta. Las cuento desde afuera: soy alguien de ciudad, ajena a la realidad económica de estas personas y con privilegios distintos. Pero escucharlas hacer las cuentas, convivir con ellas y vivir en el Guamo, hasta comprar arepas en la esquina, me permitió llegar a dimensionarlas. Muchas de estas páginas son sus propias palabras, tomadas de las grabaciones. Las citas de Arcelia, Carmen, Elena, Alfonso, Floro y Jesús provienen de conversaciones que grabé en el Guamo entre el 28 de agosto y el 6 de noviembre de 2026; se citan con el nombre de quien habla.
 
 ## Una cadena hecha de familia
 
@@ -59,9 +59,7 @@ Eso me deja preguntas que no pretendo resolver aquí, pero que creo necesario de
 
 ## El tiempo de cuidado no suma
 
-Ninguna de estas cuentas incluye el tiempo que no se ve. Arcelia cose en las ventanas que le deja el día, mientras Santiago duerme, entre el desayuno y el almuerzo, después de llevar a Tanio al comedor comunitario, cuando no llegan señoras a vender cortes o intermediarios a recoger sombreros.
-
-Como mencioné en el capítulo 1, Silvia Federici (2012/2013) habla del trabajo que reproduce la vida: cocinar, criar, cuidar a los mayores, sostener una casa. Es el trabajo que históricamente han hecho las mujeres, invisible y sin pago, aunque todo lo demás se apoye en él. En la casa de Arcelia ese trabajo invisible y el trabajo artesanal mal pagado se superponen hasta confundirse. Ese tiempo de cuidado no aparece en el precio de ningún sombrero. Tampoco el cuerpo, las horas sentada frente a la máquina, que a Arcelia ya le pasan factura, y que a los tejedores, dice ella, les pasan igual.
+Ninguna de estas cuentas incluye el tiempo que no se ve: el de la rutina que conté en el capítulo 3, en la que Arcelia cose en los retazos que le deja el cuidado de su casa. Es el trabajo que reproduce la vida, del que habla Silvia Federici (2012/2013) y que presenté en el capítulo 1. En la casa de Arcelia ese trabajo invisible y el trabajo artesanal mal pagado se superponen hasta confundirse. Ese tiempo de cuidado no aparece en el precio de ningún sombrero. Tampoco el cuerpo: las horas sentada frente a la máquina, que a Arcelia ya le pasan factura, y que a los tejedores, dice ella, les pasan igual.
 
 ## Saberes que no están en los manuales
 

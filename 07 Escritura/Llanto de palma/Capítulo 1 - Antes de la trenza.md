@@ -47,7 +47,7 @@ Orlando Fals Borda (1979/2009a), con la investigación-acción participativa, de
 
 Arturo Escobar (2017) retoma esa palabra para imaginar diseños hechos desde los territorios, en los que las comunidades deciden su propio camino. Lo vi en Sandra Guzmán, una artesana que formuló un programa para enseñar el oficio a los niños de un colegio del Guamo, un semillero que ya empieza a cambiar cómo las nuevas generaciones perciben la palma y el oficio. Alfredo Gutiérrez Borrero (2015) recuerda que las comunidades siempre han diseñado, aunque la disciplina no lo nombre así. Arcelia tiene su propia metodología para los sombreros de combate: primero todas las copas, luego las hormas y por último las alas con el ribete, porque así le rinde más. En palabras de la disciplina, estandariza y optimiza el proceso. Y Sasha Costanza-Chock (2020), desde la justicia en el diseño, insiste en que quienes viven las consecuencias de un diseño deben estar en el centro de las decisiones. En *Debajo del ala*, Arcelia decidió qué cortes usar y cuáles no, qué hilo, cómo ajustar la máquina y cuánto color era suficiente color.
 
-Con Arcelia, todo eso dejó de ser teoría. La comunicación fluyó más al sentarnos a trabajar, pararnos frente a los retazos, escogerlos y conversar mientras las manos trabajaban. Las decisiones se tomaron así, sentipensando.
+Con Arcelia, todo eso dejó de ser teoría y se volvió algo que sentí. Cuando nos sentábamos a trabajar, nos parábamos frente a los retazos, los escogíamos y conversábamos mientras las manos trabajaban, aparecía una calma y una complicidad que las palabras no lograban. Ahí entendí, con el cuerpo, lo que significa sentipensar.
 
 ## Lo sensible
 
@@ -61,7 +61,7 @@ Sé que ver o tocar lo invisibilizado no hace que deje de serlo para quien no qu
 
 Al cruzar estas ideas y contarlas desde lo sensible, mi rol como diseñadora cambia. Ya no se trata de explicar el oficio ni de demostrar su valor ante la academia, la industria del arte y el diseño o el mercado de consumo. Se trata de construir con Arcelia, honrando lo que me permitió conocer y aprender.
 
-Si tuviera que trenzar estas tres ideas en una sola, el oficio, el cuidado y la cocreación, contadas desde lo sensible, la llamaría *levantar el ala*. Es el gesto que hay que hacer para ver lo que el sombrero esconde, el rostro de quien lo carga, las manos que lo hicieron, el tiempo que nadie cuenta. No se trata de explicar el oficio desde afuera, sino de tejerlo junto a quienes lo sostienen, y de traducirlo a algo que se pueda ver, tocar y escuchar. Esa es la postura desde la que nace todo lo que sigue.
+Si tuviera que trenzar estas tres ideas en una sola, el oficio, el cuidado y la cocreación, contadas desde lo sensible, la llamaría *levantar el ala*. Es el gesto que hay que hacer para ver lo que el sombrero esconde, el rostro de quien lo carga, las manos que lo hicieron, el tiempo que nadie cuenta. Implica tejer el oficio junto a quienes lo sostienen y traducirlo a algo que se pueda ver, tocar y escuchar. Esa es la postura desde la que nace todo lo que sigue.
 
 Levantar el ala es el gesto que le pido a quien no conoce el oficio y dejar *Braza* en el Guamo es el que le debo al pueblo.
 

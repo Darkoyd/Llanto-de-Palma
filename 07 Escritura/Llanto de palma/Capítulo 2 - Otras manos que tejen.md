@@ -37,7 +37,7 @@ Verla me ayudó a entender que un tejido puede ser un archivo. Cada nudo y cada 
 
 Asistí al conversatorio «Reflexiones en torno a los procesos creativos y comunitarios» con su grupo de trabajo (Grupo de trabajo de PAI, comunicación personal, 3 de octubre de 2026), esperando encontrar una respuesta a cuáles eran las herramientas o prácticas que me permitirían construir relaciones reales con las comunidades, en un mismo lenguaje. La respuesta fue concreta: el diálogo es el recurso elemental y principal. Me ayudaron a entender que no hay una fórmula secreta: cada proyecto trae sus propias formas y métodos, que van apareciendo con la prueba, el error y la conversación.
 
-Lo que dejo como pregunta es qué entendemos por diálogo. En el conversatorio la respuesta fue clara: no hay fórmula, el diálogo es el recurso. Pero en el Guamo descubrí que conversar no siempre es hablar. Mis palabras y mis bocetos no lograban encontrarse del todo con los de Arcelia; nos encontramos cuando nos sentamos a coser. Si el diálogo es el método, también hay que preguntarse en qué lenguaje ocurre, y aceptar que a veces el lenguaje común no es fijo y puede variar en forma.
+Lo que dejo como pregunta es qué entendemos por diálogo. En el Guamo descubrí que conversar no siempre es hablar. Mis palabras y mis bocetos no lograban encontrarse del todo con los de Arcelia; nos encontramos cuando nos sentamos a coser. Si el diálogo es el método, también hay que preguntarse en qué lenguaje ocurre, y aceptar que a veces el lenguaje común no es fijo y puede variar en forma.
 
 ## Tania Candiani: escuchar desde el tejido
 
