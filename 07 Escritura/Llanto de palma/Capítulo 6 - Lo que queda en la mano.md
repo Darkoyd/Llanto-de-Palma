@@ -17,7 +17,7 @@ Lo que hicimos con Arcelia es una propuesta contemplativa y de construcción de 
 
 En español hay dos palabras que se parecen mucho y dicen cosas distintas. *Valuar* es ponerle precio a algo; *valorar* es reconocer su importancia. Cuando Arcelia dijo, en el capítulo 4, que a la artesanía «no le ponen valor», hablaba de las dos cosas a la vez: le ponen un precio bajo y no le reconocen su importancia. El mercado valuó el oficio de la palma real, y lo valuó barato: cinco mil pesos el corte, siete mil quinientos un sombrero. Este proyecto no busca corregir ese precio. Sería muy ambicioso de mi parte.
 
-Lo que hago es invitar a valorar. No defiendo el valor del trabajo de Arcelia ni lo justifico: el valor ya existe, y yo solo lo reconozco. Si con el tiempo ese reconocimiento se traduce también en un precio más justo, sería una consecuencia positiva.
+Lo que hago es invitar a valorar. No defiendo el valor del trabajo de Arcelia ni lo justifico. El valor ya existe, y yo solo lo reconozco. Si con el tiempo ese reconocimiento se traduce también en un precio más justo, sería una consecuencia positiva.
 
 Más que respuestas, lo que ofrezco es una invitación al goce. Quiero que quien se acerque disfrute el oficio como lo disfrutan las artesanas: el gusto de una tarde tejiendo con café dulce, el color que aparece al levantar el ala, la risa de Arcelia frente a la máquina. Valorar empieza por ahí, por el gusto de mirar algo despacio. Las preguntas vienen después, y cada persona tiene la libertad de hacer con ellas lo que quiera.
 
@@ -31,12 +31,12 @@ Si una persona del Guamo abre *Braza* o escucha *Al sereno*, me gustaría que lo
 
 ## Lo que queda
 
-Me gustaría pensar que Arcelia se lleva, además de un pago justo y de la autoría compartida, la experiencia de haber sido escuchada, recordada y valorada, algo que me agradeció antes de irme. También creo que se quedó con otra manera de mirar su trabajo, menos utilitaria y más apreciativa. Ahí reaparece la tensión entre artesanía y arte de la que hablo en el capítulo 1: el mismo saber que el mercado paga como un producto puede mirarse como una creación.
+Me gustaría pensar que Arcelia se lleva, además de un pago justo y de la autoría compartida, la experiencia de haber sido escuchada, recordada y valorada, algo que me agradeció antes de irme. También creo que se quedó con otra manera de mirar su trabajo, menos utilitaria y más apreciativa. Ahí reaparece la tensión entre artesanía y arte de la que hablo en el capítulo 1. El mismo saber que el mercado paga como un producto puede mirarse como una creación.
 
 ## La oportunidad
 
-La oportunidad que veo es la misma que creo que se abrió para Arcelia: entender el oficio como un vehículo de manifestación y de resistencia frente a los cambios inevitables de la industria. Lo que hacen las artesanas del Guamo puede ocupar nuevos espacios (una exposición, un archivo, una conversación) sin abandonar la esencia del oficio. Y, mientras en el pueblo no exista un registro de esa memoria, *Braza* quiere ser un tramo más.
+La oportunidad que veo es la misma que creo que se abrió para Arcelia. Es entender el oficio como un vehículo de manifestación y de resistencia frente a los cambios inevitables de la industria. Lo que hacen las artesanas del Guamo puede ocupar nuevos espacios (una exposición, un archivo, una conversación) sin abandonar la esencia del oficio. Y, mientras en el pueblo no exista un registro de esa memoria, *Braza* quiere ser un tramo más.
 
-Hay también una oportunidad más concreta, que mencioné en «La pregunta»: la cocreación y la colectividad podrían ayudar a enfrentar las relaciones de poder con los intermediarios. Hoy cada cosedora negocia sola, y por eso depende de quien le compra, como lo dijo Arcelia: «¿Y qué hago si después ya no vuelven?». Los pedidos que llegan a través de Asopalguamo muestran que, cuando las artesanas se organizan, el trato puede ser otro. Este proyecto no hizo ese trabajo, pero es un corte del cono que podría venir después.
+Hay también una oportunidad más concreta, que mencioné en «La pregunta». La cocreación y la colectividad podrían ayudar a enfrentar las relaciones de poder con los intermediarios. Hoy cada cosedora negocia sola, y por eso depende de quien le compra, como lo dijo Arcelia: «¿Y qué hago si después ya no vuelven?». Los pedidos que llegan a través de Asopalguamo muestran que, cuando las artesanas se organizan, el trato puede ser otro. Este proyecto no hizo ese trabajo, pero es un corte del cono que podría venir después.
 
 [[Capítulo 5 - De la trenza a la pieza|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 7 - Levantar el ala|siguiente →]]

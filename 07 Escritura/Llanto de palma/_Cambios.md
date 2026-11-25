@@ -10,6 +10,13 @@ tags: [escritura]
 
 Fuente base: *Llanto de palma – borrador 1.docx* (17 de noviembre de 2026), entregado el 21 de noviembre de 2026. Los documentos de esta carpeta reflejan ese borrador más los cambios de abajo.
 
+## 25 de noviembre de 2026 (25) — R5
+- Cap. 5: la imagen de los teteros de Santiago pasa a la frase en negrita sobre el cuidado; se quita el último párrafo, que repetía la misma idea.
+
+## 25 de noviembre de 2026 (24) — dos puntos por punto final
+- En todos los capítulos, los dos puntos se cambian por punto final, salvo cuando introducen una lista. Donde el punto dejaba una frase sin verbo, se agrega el verbo mínimo («Es…», «Decía…», «Quería…»).
+- Se mantienen los dos puntos de los títulos, las etiquetas (palabras clave, ficha técnica), las listas y las citas en estilo directo («me dijo: “…”»).
+
 ## 25 de noviembre de 2026 (23) — redundancias, segunda tanda
 - R1, cap. 5: la lista de saberes se reemplaza por una remisión al cap. 4; queda el contraste con el referencial de Artesanías.
 - R2, cap. 3: sin el párrafo del pago y la autoría (queda en el cap. 6).
