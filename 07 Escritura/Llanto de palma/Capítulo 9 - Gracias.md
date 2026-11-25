@@ -29,6 +29,8 @@ A mi asesor, Santiago Reyes Villaveces, por confiar en mis capacidades y darme l
 
 A Eliana Sánchez-Aldana y al grupo de trabajo de PAI, por recordarme que detrás de cada oficio hay personas, y que el diálogo no tiene fórmula.
 
+A Lele, por explicarme los principios de la argumentación mil veces y saber siempre donde van las comas.
+
 A Santiago Andrés López Hernández, por darle forma y cuerpo a *Al sereno*.
 
 A Valentina Cuellar Rodríguez, por modelar el sombrero y darle un rostro a la mujer tolimense.
@@ -37,7 +39,7 @@ A mi familia, por criarme tolimense y orgullosa de nuestras raíces.
 
 Y a quienes, de alguna manera, estuvieron ahí para tejer esto conmigo:
 
-Agustín Bourre · Alexandra Martínez · Antonia Casagrande · Axel Puentes · Carlos Mario García · Gabriela Sánchez · Hercilia Díaz · Jorge Londoño · Lele · Mariana Correa Vásquez · Mariana Mora · Salomón Apraez · Sebastián Adames · Valeria Bernal Walteros
+Agustín Bourre · Alexandra Martínez · Antonia Casagrande · Axel Puentes · Carlos Mario García · Gabriela Sánchez · Hercilia Díaz · Jorge Londoño · Mariana Correa Vásquez · Mariana Mora · Salomón Lenis · Sebastián Adames · Valeria Bernal Walteros
 
 ## Nota sobre el consentimiento
 
