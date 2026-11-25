@@ -2,22 +2,24 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 07
-actualizado: 2026-11-23
+actualizado: 2026-11-24
 tags: [escritura, capitulo]
 ---
 [[Capítulo 4 - Capas y capas de trabajo|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 6 - Lo que queda en la mano|siguiente →]]
+
+**II. El ala (Proyecto)**
 
 # Capítulo 5. De la trenza a la pieza
 
 Lo que encontré en el Guamo no se quedó en la escritura; cada hallazgo se volvió una decisión.
 
-**El oficio es colectivo, pero el sombrero llega sin nombre.** Por eso la autoría de *Debajo del ala* es compartida con Arcelia y los nombres de quienes tejieron los cortes aparecen junto a la pieza, también los de quienes ya no se pueden nombrar.
+**El oficio es colectivo, pero el sombrero llega sin nombre.** Por eso la autoría de *Debajo del ala* es compartida con Arcelia y los nombres de quienes tejieron los cortes aparecen junto a la pieza, y también está el trabajo de quienes desconocemos, cuya participación reconocemos.
 
 **Cada capa se paga tan barato que el valor se pierde.** Por eso, por fuera, *Debajo del ala* es el sombrero de combate, el que más se vende y menos se paga, y su ala cubre el rostro de quien lo lleva. Lo valioso está debajo.
 
-**El cuidado sostiene el oficio, pero no aparece en ningún precio ni en ningún tejido.** Por eso *Braza* lo guarda en la fotografía: la cocina, los teteros de Santiago, la vida que transcurre mientras se cose.
+**El cuidado sostiene el oficio, pero no aparece en ningún precio ni en ningún tejido.** Por eso *Braza* lo guarda en la fotografía: la cocina, el cuidado de Santiago, la vida que transcurre mientras se cose.
 
-**El saber vive en las personas, no en los documentos.** Por eso *Al sereno* está hecho de sus voces y de los sonidos del oficio, y *Braza* muestra quiénes lo hacen y por qué, no solo cómo se hace.
+**El saber vive en las personas, no en los documentos.** Por eso *Al sereno* está hecho de sus voces y de los sonidos del oficio, y *Braza* muestra a las personas detrás del oficio, no solo la técnica.
 
 **La memoria del oficio no está en el lugar donde se oficia.** Por eso *Braza* se queda en el Guamo.
 

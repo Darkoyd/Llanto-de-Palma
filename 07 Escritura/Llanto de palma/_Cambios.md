@@ -1,7 +1,7 @@
 ---
 tipo: registro
 documento: Llanto de palma, un grito tejido
-actualizado: 2026-11-23
+actualizado: 2026-11-24
 tags: [escritura]
 ---
 [[Documento de grado|índice]]
@@ -9,6 +9,99 @@ tags: [escritura]
 # Registro de cambios — Llanto de palma
 
 Fuente base: *Llanto de palma – borrador 1.docx* (17 de noviembre de 2026), entregado el 21 de noviembre de 2026. Los documentos de esta carpeta reflejan ese borrador más los cambios de abajo.
+
+## 24 de noviembre de 2026 (21) — versión afinada por Catalina y sincronización con Obsidian
+- Se toma como base *Llanto de palma - revision final (1).docx*, editado por Catalina: cambios de redacción en el prefacio, «La pregunta» y los caps. 1, 2 y 3, y «IV. El sombrero (Conclusiones)» en el índice. Se aplican tal cual, por decisión de Catalina.
+- Cap. 4, «Intermediarios»: sin «pagan cuando quieren y nunca dicen a dónde va el sombrero» (ya está en «Dos sombreros»).
+- Obsidian: todas las notas de «Llanto de palma» actualizadas con esta versión, con los cambios (19) y (20); se conservan encabezados, enlaces de navegación y nombres de archivo.
+- Se entregó una versión en lorem ipsum con los títulos reales, para diagramar.
+
+## 24 de noviembre de 2026 (20) — correcciones indispensables (revisión de jurado)
+- Cap. 4, «Intermediarios», primer párrafo: ya no dice que son personas conocidas en el pueblo; dice que la relación es injusta y sin «al final, todos necesitan comer».
+- Cap. 4, mismo apartado: «depende de ellos aunque lo que pagan no alcance, no solo por los precios, sino por los tiempos en que pagan».
+- Cap. 1, «El oficio»: «Según las cosedoras, los intermediarios se llevan cada vez más sombreros y piden más rebaja y más cantidad, y ellas no saben dónde terminan.»
+- Cap. 9, nota sobre el consentimiento: «En el caso de Santiago, que es menor de edad, la autorización la dio su mamá.» En *Braza* no salen otros niños.
+- «La pregunta», objetivo: «construir, junto a Arcelia y su familia, piezas (una de ellas en coautoría con Arcelia) que guarden…».
+- Cap. 6: «…lo cual puede llevar a valorarlo» (antes «inevitablemente resulta en valorarlo»).
+- Recomendado, fuera del texto: hablar con Arcelia antes de imprimir sobre lo que *Braza* dice de los intermediarios.
+
+## 24 de noviembre de 2026 (19) — formato APA (revisión de jurado)
+- Comunicaciones personales en formato APA: «E. Sánchez-Aldana (…)» (cap. 3) y Sandra en el cap. 4 «(S. L. Guzmán, comunicación personal, 31 de agosto de 2026)». Raíces ya no lleva la nota de comunicaciones personales.
+- Cap. 4, inicio: las citas de Arcelia, Carmen, Elena, Alfonso, Floro y Jesús provienen de conversaciones grabadas entre el 28 de agosto y el 6 de noviembre de 2026.
+- Localizadores en citas textuales del cap. 2 (Galería La Cometa, Vásquez s. f. y 2020, Vera 2026), verificados en las páginas.
+- Traducciones con dos años: Haraway (1991/1995), Federici (2012/2013), Debord (1958/1999, traducción de Literatura Gris).
+- Revista de la Alcaldía: Cabrera Guzmán, J. S. (s. f.) [Documento no publicado]; el puente queda como «Alcaldía del Guamo, s. f.».
+- Pódcast: González Osorio (2021), *Megatendencias*, Semana.
+- DOI de Bernal et al., Palma Cardoso et al. y Gutiérrez Borrero; Cocomá Reyes con título completo y enlace al repositorio.
+- Cap. 1: «según me enseñaron» en la braza. Cap. 8: Mariana Correa «repite siempre un dicho que se me quedó».
+- No se cambia: el dato del DANE ni el orden del abstract.
+
+## 24 de noviembre de 2026 (18) — cronología como línea de tiempo
+- Cap. 3: la tabla de la cronología se reemplaza por una línea de tiempo trenzada: cinco pajas (deriva, convivencia, aprender haciendo, registro, y diálogo y cocreación) que se engrosan y toman color cuando se usan; colores de los parches de *Debajo del ala*; distancias proporcionales al tiempo. En el texto queda el marcador; en Obsidian, `![[linea-de-tiempo.svg]]`. Versión de referencia en SVG y PDF vectorial; la final la hace Catalina en Illustrator.
+- La revisión documental, la curaduría sonora y la diagramación quedan dentro de la paja «Registro».
+- La primera visita al Guamo (30 de junio) también lleva la paja «Registro».
+
+## 24 de noviembre de 2026 (17) — orden del inicio
+- Nuevo orden: portada → prefacio «Siempre estuvo ahí» → abstract → índice → «La pregunta»… El prefacio abre el libro, por efecto dramático; el abstract queda justo después.
+- Las líneas de portada (título, Proyecto de grado, Universidad de los Andes) pasan del archivo del abstract al del prefacio. En el Project los archivos conservan su nombre (00-abstract, 01-volver-del-guamo); el orden real es el de esta entrada. Docs y Obsidian ya estaban en este orden.
+
+## 24 de noviembre de 2026 (16) — título del prefacio
+- El prefacio se llama «Siempre estuvo ahí» (antes «Volver del Guamo»), en el texto y en el índice (SC3). En Obsidian la nota conserva el nombre de archivo «00 Volver del Guamo» para no romper los enlaces.
+- Prefacio: «…y así una vez más seguía sosteniendo en mis manos, sin saberlo, piezas que habían pasado por las de Arcelia» (texto de Catalina).
+
+## 24 de noviembre de 2026 (15) — abstract y Candiani
+- Abstract (ES y EN): *Braza* «es un tramo de memoria» (antes «se queda en el pueblo como…»), para no repetir «se queda»; la frase de los ejemplares queda igual.
+- Cap. 2: *Debajo del ala* es «una forma tejida a gran escala que suena y espera ser escuchada» (antes «guarda sonido adentro y pide acercarse»).
+
+## 24 de noviembre de 2026 (14) — la instalación
+- Cap. 7: nueva sección final «La instalación» (solo para presentar el proyecto ante la academia): *Debajo del ala* flota, con moños de palma blanqueada como en el «ascensor» de Carmen, de los que sale *Al sereno* («la palma, literalmente, grita»); *Braza* en una mesa.
+- Índice, «Sobre los nombres»: «Cada pieza se puede ver por separado; para presentar el proyecto ante la academia, se reúnen en una instalación sensorial.»
+
+## 24 de noviembre de 2026 (13) — la braza y los nombres que desconocemos
+- Cap. 1: la braza se mide de la punta de la mano al centro del pecho y se le da la vuelta (dos veces ese largo), o de una mano a la otra con los brazos extendidos; así cuadran los 17 metros del corte.
+- Nombres: son nombres que desconocemos, pero cuya participación reconocemos. Cap. 5: «y también está el trabajo de quienes desconocemos, cuya participación reconocemos»; cap. 2: «el nombre de cada artesana que conocemos… la participación de las que no, también se reconoce»; cap. 7: «hay manos cuyo nombre desconocemos», «Desconocer sus nombres no las hace menos valiosas»; ficha: «y artesanas cuyo nombre desconocemos, pero cuyo trabajo reconocemos».
+- SRV5 (frase con filo en el prefacio): ya no aplica, el prefacio cambió.
+
+## 24 de noviembre de 2026 (12) — Tanio y cómo se consigue *Braza*
+- Cap. 8: «Lavar la loza, cuidar a Santiago o hacer vueltas con Arcelia…» (Sara nunca llevó a Tanio al comedor).
+- Cap. 7: *Al sereno* viene en un CD que acompaña cada ejemplar de *Braza*, con QR para escucharlo desde cualquier dispositivo; *Braza* se solicita en la casa de la cultura.
+- Cap. 6: Sandra puede solicitar *Braza* en la casa de la cultura para su salón.
+
+## 24 de noviembre de 2026 (11) — prefacio reescrito
+- Prefacio «Volver del Guamo» reescrito por Catalina: ahora abre con la Navidad de 2023 (el sombrero con su nombre, regalo del tío César), los 24 sombreros cosidos por Arcelia y nombrados por Karen, el abanico de la tía Nidia (2024), el cheque ficticio de Santiago Reyes, La Chamba y el primer abrazo con Arcelia en junio de 2026.
+- Salen del prefacio: los regalos para los amigos, el corte de carne en Ibagué, la instalación en Bogotá y el párrafo en cursiva del segundo viaje. Cierre: «El resto de la historia se teje en las páginas de *Braza*».
+- Correcciones: César, lápiz, San Juan, Reinado Nacional del Folclor, «sombrero de palma real».
+- Por revisar: Nidia aparece como «tía» aquí y entre «mis madres» en los agradecimientos.
+
+## 23 de noviembre de 2026 (10) — propuestas aprobadas
+- Cap. 4: «se quejan» → «reclaman».
+- Cap. 5: sin repeticiones: «el cuidado de Santiago» (los teteros quedan solo al final) y «*Braza* muestra a las personas detrás del oficio, no solo la técnica».
+- Cap. 1: se quita «: el dinero circula lejos de sus manos» (repetía a Canclini).
+- Cap. 3: «Les estaré siempre agradecida» (las «puertas» quedan solo en «Quedarse»); Carmen se presenta como hermana de Arcelia.
+- Cap. 8: «es imposible trabajar con alguien sin reconocer…» (sin «o sobre alguien»).
+- Cap. 2 (SC26): «En casa de Arcelia aprendí así: sentada a su lado, con la palma en las manos.»
+- SC35: el párrafo del consentimiento sale del cap. 3 y pasa a una «Nota sobre el consentimiento» al final del cap. 9, antes de Raíces.
+- Abstract (SRV2 y SRV12), ES y EN: *Braza* «toma su nombre de la medida con la que se cuenta la trenza»; nueva frase: «*Braza* se queda en el Guamo, en la casa de la cultura, con Arcelia y en la Alcaldía, y el proyecto queda abierto para seguir creciendo corte a corte.»
+- Pendiente: título del prefacio (SC3), Catalina lo reescribe.
+
+## 23 de noviembre de 2026 (9) — respuestas al diagnóstico general
+- Abstract: sin la línea «Borrador para revisión · 17 de noviembre» (la portada va sin fecha); se quita «desde tiempos precoloniales» (ES y EN); «Las piezas de palma se elaboran»; «con Arcelia, cosedora…, y su familia».
+- Cap. 3: se quita que la Alcaldía estuviera recogiendo las historias (no hay constancia); «Javier, esposo de Arcelia».
+- Cap. 7: «el proyecto hasta ahora»; la modelo es «una persona común» y no se nombra (puede ser cualquier mujer tolimense); «las entidades culturales del Estado, no solo las comerciales»; crédito de producción reordenado.
+- Caps. 4 y 6: «detrás de cada pieza» (no «de cada sombrero»).
+- Cap. 1: «braza a braza».
+- Se mantienen por decisión de Catalina: «magia… el sol y la luna guamunos», «sueño pueblerino», «expone», «la calle del diablo», el catre y la grabadora, «la escucha, la comprensión y el diálogo», «Arce».
+- Nombres sin tilde: Sara Maria Londoño Cuellar.
+- Erratas y puntuación en el prefacio y en los caps. 1, 3, 4, 6, 7, 8, 9 y en Raíces.
+
+## 23 de noviembre de 2026 (8) — rótulos
+- Rótulos de las partes, dentro del texto y en el índice: I. La copa (Investigación), que abre con "La pregunta" y sigue con los caps. 1 a 4; II. El ala (Proyecto), caps. 5 y 6; III. El ribete (Propuesta), cap. 7; IV. El sombrero, caps. 8 y 9; V. Raíces (Bibliografía).
+- Revisión con dos agentes: 48 de 52 comentarios resueltos. Pendientes: SC26 (la frase "aprendí el oficio porque me senté a hacerlo", en el cap. 2), SC35 (el consentimiento no se movió; la entrada (5) estaba equivocada), SRV2 y SRV12 (abstract), SC3 (título del prefacio) y SRV5. El diagnóstico general queda pendiente de decisiones de Catalina.
+
+## 23 de noviembre de 2026 (7) — caps. 6 y 7
+- Cap. 6, "Lo que queda": se quitó "Yo me llevo la oportunidad…" (repetía el cap. 8); la sección empieza en "Me gustaría pensar que Arcelia se lleva…".
+- Cap. 7: una línea bajo cada título que dice qué es cada pieza; ficha técnica de *Debajo del ala* (autoras Arcelia Hernández y Sara Maria Londoño Cuellar, 150 cm de diámetro, cortes tejidos por… y otras artesanas del barrio El Carmen); créditos de *Al sereno* (paisaje sonoro, 10 min, formato CD; producción musical de Santiago Andrés López Hernández).
+- *Al sereno* viene en un CD que además lleva un código QR.
 
 ## 23 de noviembre de 2026 (6) — decisiones de cierre
 - SRV22: el diagrama del cono de luz (versión de referencia, cono-de-luz.svg, en la bóveda de Obsidian) va después del párrafo del cono en "La pregunta"; Catalina hace la versión final en Illustrator.
@@ -88,7 +181,7 @@ Respuestas a los comentarios de Santiago Reyes Villaveces (SRV) y SC sobre la ex
 - Raíces: referencias depuradas y completadas (Palma Cardoso et al., Gutiérrez Borrero, Vera, Díaz 2018, MinCIT, Alcaldía s. f.-a y s. f.-b, Ticio Escobar 1986).
 
 ## Pendientes
-- Cap. 6, "Lo que queda": la frase "Yo me llevo…" repite el cap. 8 (propuesta en curso).
-- Cap. 7: una línea por pieza que diga qué es; ficha técnica de *Debajo del ala*; crédito de *Al sereno* junto al QR.
-- Diagramación: título de portada y rótulos de las partes; diagrama del cono en Illustrator; fotos.
+- Hablar con Arcelia, antes de imprimir, sobre lo que *Braza* dice de los intermediarios.
+- Diagramación: título de portada y rótulos de las partes; diagrama del cono en Illustrator; fotos; quitar la página en blanco antes de «II. El ala».
+- Claude Docs: aplicar los cambios del 24 de noviembre (19), (20) y (21).
 - Obsidian: borrar las notas viejas "Capítulo 5 - La pregunta" y "Capítulo 7 - Debajo del ala".

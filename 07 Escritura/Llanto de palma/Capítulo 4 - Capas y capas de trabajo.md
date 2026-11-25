@@ -2,18 +2,18 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 06
-actualizado: 2026-11-23
+actualizado: 2026-11-24
 tags: [escritura, capitulo]
 ---
 [[Capítulo 3 - Vivir, no solo existir|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 5 - De la trenza a la pieza|siguiente →]]
 
 # Capítulo 4. Capas y capas de trabajo
 
-Para llegar a una pieza hecha de palma real, como en muchos procesos artesanales, hay capas, capas y capas de trabajo, y en el Guamo generalmente circulan dentro de una misma familia. Este capítulo intenta contarlas, porque quien compra un sombrero casi nunca las ve, y por eso vale la pena decirlo en voz alta. Las cuento desde afuera: inevitablemente soy ajena a la realidad económica de estas personas. Pero escucharlas hacer las cuentas, convivir con ellas y vivir en el Guamo, hasta comprar arepas en la esquina, me permitió llegar a dimensionarlas. No dejo de ser alguien de ciudad que mira desde una realidad y privilegios distintos. Muchas de estas páginas son sus propias palabras, tomadas de las grabaciones.
+Para llegar a una pieza hecha de palma real, como en muchos procesos artesanales, hay capas, capas y capas de trabajo, y en el Guamo generalmente circulan dentro de una misma familia. Este capítulo intenta contarlas, porque quien compra un sombrero casi nunca las ve, y por eso vale la pena decirlo en voz alta. Las cuento desde afuera: inevitablemente soy ajena a la realidad económica de estas personas. Pero escucharlas hacer las cuentas, convivir con ellas y vivir en el Guamo, hasta comprar arepas en la esquina, me permitió llegar a dimensionarlas. No dejo de ser alguien de ciudad que mira desde una realidad y privilegios distintos. Muchas de estas páginas son sus propias palabras, tomadas de las grabaciones. Las citas de Arcelia, Carmen, Elena, Alfonso, Floro y Jesús provienen de conversaciones que grabé en el Guamo entre el 28 de agosto y el 6 de noviembre de 2026; se citan con el nombre de quien habla.
 
 ## Una cadena hecha de familia
 
-El sombrero no lo hace una sola persona. Como lo menciono antes en la familia de Arcelia muchos ocupan un lugar en la cadena de creación de un sombrero. Cada ocho días, Arcelia les compra los cortes a Carmen y a Alfonso a cinco mil pesos cada uno, el precio estándar en todo el pueblo, que no decide ninguna de las dos: lo que Arcelia puede pagar por un corte depende de lo poco que le pagan a ella por cada sombrero. Carmen lo cuenta así: “Uno cuenta y ya a uno se le dificulta, porque nosotros los dos (Alfonso y ella), por ejemplo, ahorita pagamos agua, luz, gas, de lo mismo que hacemos nosotros. Mi hermana nos los compra, y cada ocho días ella me los compra para pagar agua, luz, gas y para medio comer”. Las dos hermanas están del mismo lado de la cuenta.
+El sombrero no lo hace una sola persona. Como mencioné antes, en la familia de Arcelia muchos ocupan un lugar en la cadena de creación de un sombrero. Cada ocho días, Arcelia les compra los cortes a Carmen y a Alfonso a cinco mil pesos cada uno, el precio estándar en todo el pueblo, que no decide ninguna de las dos: lo que Arcelia puede pagar por un corte depende de lo poco que le pagan a ella por cada sombrero. Carmen lo cuenta así: “Uno cuenta y ya a uno se le dificulta, porque nosotros los dos (Alfonso y ella), por ejemplo, ahorita pagamos agua, luz, gas, de lo mismo que hacemos nosotros. Mi hermana nos los compra, y cada ocho días ella me los compra para pagar agua, luz, gas y para medio comer”. Las dos hermanas están del mismo lado de la cuenta.
 
 Elena lo explica sin rodeos mientras mira las cosas que Arcelia ha cosido: todo eso se hace con la trenza que ellos tejen. “Nosotros no sabemos coser, pero ella sí cose; nosotros solo tejemos”. Ellos hacen el primer proceso y Arcelia lo convierte en algo más especial, en un producto final. Es un trabajo colectivo, aunque al final el sombrero llegue a otras manos sin ningún nombre.
 
@@ -23,7 +23,7 @@ Antes de todo esto están los palmeros. Floro Devía Díaz y Jesús Antonio Día
 
 En un día pueden ganarse unos sesenta mil pesos, menos la gasolina. Y cada vez es más difícil. Cuando empezaron, en una o dos horas sacaban lo del día; ahora, dicen, ya no hay tanta palma. Parte del problema son los palmeros que no saben manejarla: “se suben y le apean todo, todo, pero la están es dañando”, dice Jesús. Floro lo dice más corto, viene gente que no sabe, le apean la madre a la palma, y se acabó. Lo natural es dejarle sus ramos para que siga viviendo. Ese saber, cuentan, lo aprendieron de quienes ellos llaman los Astros, los fundadores de la palma.
 
-A la escasez se suman los incendios. Mientras enmoñábamos, Carmen me contó que un bulto de palma que antes valía setenta mil pesos ya vale entre ochenta y noventa mil, y Elena explicó por qué, las palmas están quemadas por tanto incendio en el Tolima. La revista de la Alcaldía menciona otra amenaza, la tala de palma para sembrar arroz (Alcaldía del Guamo, s. f.-b).
+A la escasez se suman los incendios. Mientras enmoñábamos, Carmen me contó que un bulto de palma que antes valía setenta mil pesos ya vale entre ochenta y noventa mil, y Elena explicó por qué, las palmas están quemadas por tanto incendio en el Tolima. La revista de la Alcaldía menciona otra amenaza, la tala de palma para sembrar arroz (Cabrera Guzmán, s. f.).
 
 ## Las cuentas que no cuentan
 
@@ -31,7 +31,7 @@ Arcelia me hizo las cuentas una tarde, sentada frente a la máquina. Un corte, e
 
 Del otro lado de la cadena, las cuentas son iguales. Carmen se levanta a las cuatro de la mañana y teje hasta las tres de la tarde, cinco cortes ella, entre tres y cuatro Alfonso. A cinco mil pesos el corte, lo máximo que puede ganar Carmen en una jornada son veinticinco mil pesos, sin descontar la palma que compra, unos 2.270 pesos por hora. Y si el tejido es más difícil, la diferencia no alcanza: el corroncho, el de “cuatro patas”, se demora más y se paga apenas un poco mejor. “Yo me muero de hambre con un corroncho”, dice Carmen.
 
-Arcelia lo sabe y lo nombra, los tejedores tienen mucho trabajo, “porque es muy barato”. Y lo cierra con la pregunta que atraviesa *Braza*: “¿Eso no sé por qué la artesanía es así, cierto? Porque la pagan tan barata… Eso no le ponen valor”.
+Arcelia lo sabe y lo nombra, los tejedores tienen mucho trabajo, “porque es muy barato”. Y lo cierra con una pregunta que atraviesa *Braza*: “¿Eso no sé por qué la artesanía es así, cierto? Porque la pagan tan barata… Eso no le ponen valor”.
 
 Le respondí que esa era la palabra: no le dan valor. Ella insistió: “No valoran el trabajo de lo artesano. De que eso tiene harto trabajo”. Hoy le diría algo parecido, y quizá le agregaría que muchas personas no conocen lo que implica un sombrero, que no es rápido ni fácil. En esa distancia entre quien hace y quien compra se pierde el valor.
 
@@ -43,25 +43,25 @@ El segundo es el sombrero de feria, el de las danzas y las fiestas folclóricas,
 
 ## Intermediarios
 
-Los intermediarios no son desconocidos, son personas más o menos conocidas en el pueblo, pero muy serias y celosas en su trato. Son cordiales hasta que se les hacen demasiadas preguntas. Saben el poder que tienen sobre las cosedoras y lo aprovechan; al final, todos necesitan comer.
+Los intermediarios son serios y reservados en su trato, cordiales hasta que se les hacen demasiadas preguntas. La relación con ellos es injusta: ponen el precio y los tiempos de pago, y las cosedoras, que necesitan vender, no tienen cómo negociar. Saben el poder que tienen y lo usan.
 
-Dentro de mi ingenuidad, le propuse a Arcelia que los llamara, que les dijera que no les iba a fiar más y que fuera más dura con ellos. Su respuesta me frustró, y también me enseñó algo, “Mamita, ¿y qué hago si después ya no vuelven?”. Arcelia, como muchas otras cosedoras, depende de ellos aunque no sean justos, no solo por los precios que pagan, sino por los tiempos en que pagan. En sus palabras, “viven con la plata de uno”.
+Dentro de mi ingenuidad, le propuse a Arcelia que los llamara, que les dijera que no les iba a fiar más y que fuera más dura con ellos. Su respuesta me frustró, y también me enseñó algo, “Mamita, ¿y qué hago si después ya no vuelven?”. Arcelia, como muchas otras cosedoras, depende de ellos aunque lo que pagan no alcance, no solo por los precios, sino por los tiempos en que pagan. En sus palabras, “viven con la plata de uno”.
 
-Hay otro intermediario, menos visible y con mejores intenciones: Artesanías de Colombia. A través de Asopalguamo, la entidad hace pedidos de productos (individuales, cestos y abanicos pero nunca sombreros) con especificaciones de calidad muy altas y a precios más favorables para las artesanas que los que pagan los intermediarios del pueblo. Aun así, lo que reciben sigue estando muy por debajo del precio al que esos mismos productos se venden en tienda.
+Hay otro intermediario, menos visible y con mejores intenciones: Artesanías de Colombia. A través de Asopalguamo, la entidad hace pedidos de productos (individuales, cestos y abanicos, pero nunca sombreros) con especificaciones de calidad muy altas y a precios más favorables para las artesanas que los que pagan los intermediarios del pueblo. Aun así, lo que reciben sigue estando muy por debajo del precio al que esos mismos productos se venden en tienda.
 
-Las cifras de la entidad cuentan una historia. En 2021, su gerente, Ana María Fríes, afirmó que Artesanías de Colombia es la entidad que paga el mayor valor del mercado al artesano (Semana, 2021). En otra entrevista, de 2018, señaló que mucha gente cree que lo artesanal debe ser barato y que la entidad vende caro, y destacó que solo con sus ferias se generan cada año 26.000 millones de pesos en ingresos para el sector (Díaz, 2018). En 2021 la entidad presentó su tienda virtual, cuyos ingresos, según anunció, llegan directamente a los artesanos y a sus familias (Ministerio de Comercio, Industria y Turismo, 2021).
+Las cifras de la entidad cuentan una historia. En 2021, su gerente, Ana María Fríes, afirmó que Artesanías de Colombia es la entidad que paga el mayor valor del mercado al artesano (González Osorio, 2021). En otra entrevista, de 2018, señaló que mucha gente cree que lo artesanal debe ser barato y que la entidad vende caro, y destacó que solo con sus ferias se generan cada año 26.000 millones de pesos en ingresos para el sector (Díaz, 2018). En 2021 la entidad presentó su tienda virtual, cuyos ingresos, según anunció, llegan directamente a los artesanos y a sus familias (Ministerio de Comercio, Industria y Turismo, 2021).
 
 Los datos del propio sector cuentan otra parte de la historia. Según el informe de economía naranja del DANE, con datos de septiembre de 2020, en plena pandemia, el 82,5 % de las personas que se dedican a la artesanía en Colombia recibían ingresos inferiores a un salario mínimo; según la misma nota, solo el 28,2 % había participado alguna vez en ferias (Palacios Ballén, 2020). Es decir, la mayoría de quienes hacen artesanía nunca llega a los espacios donde se generan las cifras que la entidad destaca.
 
 En el Guamo, las cuentas de Carmen y de Arcelia que conté antes lo muestran, las dos cosas pueden ser ciertas al mismo tiempo: que la entidad pague mejor que otros compradores y que, aun así, para quienes sostienen el oficio las cuentas no cierren.
 
-Eso me deja preguntas que no pretendo resolver aquí, pero que creo necesario dejar dichas, y a las que vuelvo en el capítulo 6. ¿Pagar el mayor valor del mercado es lo mismo que pagar lo justo, cuando es ese mismo mercado el que fija precios tan bajos? ¿Se pagan las exigencias de calidad, el tiempo, el cuidado y el cuerpo que hay detrás de cada sombrero? ¿Llega ese precio a toda la cadena, a la tejedora y al palmero, o solo a quien cose?
+Eso me deja preguntas que no pretendo resolver aquí, pero que creo necesario dejar dichas, y a las que vuelvo en el capítulo 6. ¿Pagar el mayor valor del mercado es lo mismo que pagar lo justo, cuando es ese mismo mercado el que fija precios tan bajos? ¿Se pagan las exigencias de calidad, el tiempo, el cuidado y el cuerpo que hay detrás de cada pieza? ¿Llega ese precio a toda la cadena, a la tejedora y al palmero, o solo a quien cose?
 
 ## El tiempo de cuidado no suma
 
 Ninguna de estas cuentas incluye el tiempo que no se ve. Arcelia cose en las ventanas que le deja el día, mientras Santiago duerme, entre el desayuno y el almuerzo, después de llevar a Tanio al comedor comunitario, cuando no llegan señoras a vender cortes o intermediarios a recoger sombreros.
 
-Como mencioné en el capítulo 1, Silvia Federici (2013) habla del trabajo que reproduce la vida: cocinar, criar, cuidar a los mayores, sostener una casa. Es el trabajo que históricamente han hecho las mujeres, invisible y sin pago, aunque todo lo demás se apoye en él. En la casa de Arcelia ese trabajo invisible y el trabajo artesanal mal pagado se superponen hasta confundirse. Ese tiempo de cuidado no aparece en el precio de ningún sombrero. Tampoco el cuerpo, las horas sentada frente a la máquina, que a Arcelia ya le pasan factura, y que a los tejedores, dice ella, les pasan igual.
+Como mencioné en el capítulo 1, Silvia Federici (2012/2013) habla del trabajo que reproduce la vida: cocinar, criar, cuidar a los mayores, sostener una casa. Es el trabajo que históricamente han hecho las mujeres, invisible y sin pago, aunque todo lo demás se apoye en él. En la casa de Arcelia ese trabajo invisible y el trabajo artesanal mal pagado se superponen hasta confundirse. Ese tiempo de cuidado no aparece en el precio de ningún sombrero. Tampoco el cuerpo, las horas sentada frente a la máquina, que a Arcelia ya le pasan factura, y que a los tejedores, dice ella, les pasan igual.
 
 ## Saberes que no están en los manuales
 
@@ -79,13 +79,13 @@ Esa cadena de aprendizaje, sin embargo, se está rompiendo. En casa de Arcelia t
 
 Que los hijos no tejan también tiene otra cara. En muchos casos, como el de las hijas de Arcelia, las madres y los padres han trabajado precisamente para que la realidad y las oportunidades de sus hijos sean distintas. Emily es policía y Karen es psicóloga. Estudiar fuera del pueblo es una oportunidad a la que muchas mujeres como Arcelia no pudieron acceder, y que ella ayudó a hacer posible para sus hijas cosiendo sombreros.
 
-Hoy esa transmisión también pasa por la escuela. Sandra Guzmán, la dueña de *Cattaleya*, lleva cinco años enseñando el oficio en un colegio del Guamo: “yo estoy entregando conocimiento y motivando”. Uno de sus estudiantes le contó que estaba estrenando uniforme, porque lo había comprado tejiendo en vacaciones. En esa frase cabe todo, el oficio como herencia, como orgullo y como sustento, desde niño.
+Hoy esa transmisión también pasa por la escuela. Sandra Guzmán, la dueña de *Cattaleya*, lleva cinco años enseñando el oficio en un colegio del Guamo: “yo estoy entregando conocimiento y motivando” (S. L. Guzmán, comunicación personal, 31 de agosto de 2026). Uno de sus estudiantes le contó que estaba estrenando uniforme, porque lo había comprado tejiendo en vacaciones. En esa frase cabe todo, el oficio como herencia, como orgullo y como sustento, desde niño.
 
-Lo que hace Sandra va más allá de enseñar una técnica. Con sus dinámicas busca que las nuevas generaciones encuentren el valor no solo de la artesanía, sino del trabajo mismo, de la independencia y de la remuneración justa. Es una forma de romper un ciclo, que los niños no tejan por obligación o para subsistir, sino por interés propio, y que aprendan a valorar lo que hacen sus madres y sus familias. En las condiciones actuales nadie va a proteger el oficio si no lo ama y lo entiende como un acto de memoria, y hasta de resistencia. Por eso lo que pasa en ese salón de clase es, para mí y Sandra, una luz de esperanza.
+Lo que hace Sandra va más allá de enseñar una técnica. Con sus dinámicas busca que las nuevas generaciones encuentren el valor no solo de la artesanía, sino del trabajo mismo, de la independencia y de la remuneración justa. Es una forma de romper un ciclo, que los niños no tejan por obligación o para subsistir, sino por interés propio, y que aprendan a valorar lo que hacen sus madres y sus familias. En las condiciones actuales nadie va a proteger el oficio si no lo ama y lo entiende como un acto de memoria, y hasta de resistencia. Por eso lo que pasa en ese salón de clase es, para Sandra y para mí, una luz de esperanza.
 
 ## Lo que se disfruta
 
-Sería injusto contar solo lo difícil. Las artesanas se quejan porque tienen pocas oportunidades, pero eso no significa que dejen de amar lo que hacen. Hay inconvenientes y límites, como en todo, y el disfrute está en las cosas pequeñas, una tarde compartida con café dulce, tejiendo, cosiendo o arreglando palma.
+Sería injusto contar solo lo difícil. Las artesanas reclaman porque tienen pocas oportunidades, pero eso no significa que dejen de amar lo que hacen. Hay inconvenientes y límites, como en todo, y el disfrute está en las cosas pequeñas, una tarde compartida con café dulce, tejiendo, cosiendo o arreglando palma.
 
 En el Guamo la vida es el oficio y el oficio es la vida. No son dos planos que se puedan separar, ni en la geografía de la casa ni en las dinámicas del hogar. Pasar tiempo juntas es parte del gusto, y también lo es la posibilidad de compartir y de ser escuchadas, algo que no ocurre con frecuencia. A veces, decir las cosas en voz alta abre reflexiones muy valiosas. Creo que, de alguna forma, eso fue lo que le resonó a Arcelia durante el tiempo que pasamos juntas.
 

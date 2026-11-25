@@ -2,10 +2,12 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 12
-actualizado: 2026-11-23
+actualizado: 2026-11-24
 tags: [escritura, capitulo]
 ---
 [[Capítulo 9 - Gracias|← anterior]] · [[Documento de grado|índice]]
+
+**V. Raíces (Bibliografía)**
 
 # Raíces
 
@@ -13,15 +15,15 @@ Bibliografía en normas APA, 7.ª edición.
 
 ## Sobre la palma real y el Guamo
 
-Alcaldía del Guamo. (s. f.-a). *Puente Colgante de Tablas Calicanto: patrimonio vivo*. Turismo Guamo Tolima. https://turismo.elguamo-tolima.gov.co/destino/puente-colgante-de-tablas-calicanto-patrimonio-vivo/
+Alcaldía del Guamo. (s. f.). *Puente Colgante de Tablas Calicanto: patrimonio vivo*. Turismo Guamo Tolima. https://turismo.elguamo-tolima.gov.co/destino/puente-colgante-de-tablas-calicanto-patrimonio-vivo/
 
-Alcaldía del Guamo. (s. f.-b). *Revista educativa: La palma real y sus derivados artesanales* [Investigación de Jhon Samid Cabrera Guzmán]. Secretaría de Bienestar, Desarrollo Económico y Social.
+Bernal, R., Galeano, G., García, N., Olivares, I. L., & Cocomá, C. (2010). Uses and commercial prospects for the wine palm, *Attalea butyracea*, in Colombia. *Ethnobotany Research and Applications, 8*, 255–268. https://doi.org/10.17348/era.8.0.255-268
 
-Bernal, R., Galeano, G., García, N., Olivares, I. L., & Cocomá, C. (2010). Uses and commercial prospects for the wine palm, *Attalea butyracea*, in Colombia. *Ethnobotany Research and Applications, 8*, 255–268.
+Cabrera Guzmán, J. S. (s. f.). *Revista educativa: La palma real y sus derivados artesanales* [Documento no publicado]. Secretaría de Bienestar, Desarrollo Económico y Social, Alcaldía del Guamo.
 
-Cocomá Reyes, C. (2010). *Uso y manejo de la palma real (Attalea butyracea)* [Trabajo de grado]. Pontificia Universidad Javeriana.
+Cocomá Reyes, C. (2010). *Uso y manejo de la palma real (Attalea butyracea) para la elaboración de artesanías en el departamento del Tolima* [Trabajo de grado, Pontificia Universidad Javeriana]. Repositorio Institucional Pontificia Universidad Javeriana. https://hdl.handle.net/10554/8506
 
-Palma Cardoso, E., Morales Lugo, R. E., Sánchez Ramírez, Y., Yara Cuellar, Y. A., & Guzmán, R. A. (2021). Diagnóstico de la actividad artesanal de la palma como desarrollo económico en el barrio El Carmen del Guamo – Tolima, Colombia. *Revista Eniac Pesquisa, 10*(2), 282–311.
+Palma Cardoso, E., Morales Lugo, R. E., Sánchez Ramírez, Y., Yara Cuellar, Y. A., & Guzmán, R. A. (2021). Diagnóstico de la actividad artesanal de la palma como desarrollo económico en el barrio El Carmen del Guamo – Tolima, Colombia. *Revista Eniac Pesquisa, 10*(2), 282–311. https://doi.org/10.22567/rep.v10i2.818
 
 Roa Monroy, A. F., & Durán, R. (2022). *Referencial nacional de tejeduría: Capítulo tejeduría en palma real, Guamo – Tolima*. Artesanías de Colombia; Icontec.
 
@@ -29,23 +31,23 @@ Roa Monroy, A. F., & Durán, R. (2022). *Referencial nacional de tejeduría: Cap
 
 Costanza-Chock, S. (2020). *Design justice: Community-led practices to build the worlds we need*. MIT Press.
 
-Debord, G. (1958). Teoría de la deriva. *Internationale Situationniste, 2*.
+Debord, G. (1999). Teoría de la deriva. En *Internacional situacionista: Vol. 1. La realización del arte*. Literatura Gris. (Trabajo original publicado en 1958)
 
-Escobar, A. (2017). *Autonomía y diseño: La realización de lo comunal* (C. Gnecco, Trad.). Tinta Limón. (Primera edición en castellano: Universidad del Cauca, 2016).
+Escobar, A. (2017). *Autonomía y diseño: La realización de lo comunal* (C. Gnecco, Trad.). Tinta Limón. (Primera edición en castellano: Universidad del Cauca, 2016)
 
 Escobar, T. (1986). *El mito del arte y el mito del pueblo: Cuestiones sobre arte popular*. RP Ediciones; Museo del Barro.
 
-Fals Borda, O. (2009a). Cómo investigar la realidad para transformarla. En V. M. Moncayo (Comp.), *Una sociología sentipensante para América Latina* (pp. 253–301). CLACSO; Siglo del Hombre. (Trabajo original publicado en 1979).
+Fals Borda, O. (2009a). Cómo investigar la realidad para transformarla. En V. M. Moncayo (Comp.), *Una sociología sentipensante para América Latina* (pp. 253–301). CLACSO; Siglo del Hombre. (Trabajo original publicado en 1979)
 
 Fals Borda, O. (2009b). *Una sociología sentipensante para América Latina* (V. M. Moncayo, Comp.). CLACSO; Siglo del Hombre.
 
-Federici, S. (2013). *Revolución en punto cero: Trabajo doméstico, reproducción y luchas feministas*. Traficantes de Sueños.
+Federici, S. (2013). *Revolución en punto cero: Trabajo doméstico, reproducción y luchas feministas*. Traficantes de Sueños. (Trabajo original publicado en 2012)
 
 García Canclini, N. (1982). *Las culturas populares en el capitalismo*. Nueva Imagen.
 
-Gutiérrez Borrero, A. (2015). Resurgimientos: Sures como diseños y diseños otros. *Nómadas*, (43), 113–129.
+Gutiérrez Borrero, A. (2015). Resurgimientos: Sures como diseños y diseños otros. *Nómadas*, (43), 113–129. https://doi.org/10.30578/nomadas.n43a7
 
-Haraway, D. (1995). *Ciencia, cyborgs y mujeres: La reinvención de la naturaleza*. Cátedra.
+Haraway, D. (1995). *Ciencia, cyborgs y mujeres: La reinvención de la naturaleza*. Cátedra. (Trabajo original publicado en 1991)
 
 Jacques, P. B. (2012). *Elogio aos errantes*. EDUFBA.
 
@@ -63,16 +65,14 @@ Vásquez, L. (2020). *Canto de las Abuelas* [21 grabaciones de piedras de ríos 
 
 Vera, B. (2026, 7 de mayo). Tania Candiani y las formas invisibles de la escucha. *Neo2*. https://www.neo2.com/tania-candiani-y-las-formas-invisibles-de-la-escucha/
 
-El conversatorio «Reflexiones en torno a los procesos creativos y comunitarios» (3 de octubre de 2026) la entrevista con Sandra Liliana Guzmán (31 de agosto de 2026), la conversación con Daniel Sosa (29 de agosto de 2026) y la conversación con Eliana Sánchez-Aldana (20 de octubre de 2026) se citan solo en el texto como comunicación personal, como pide APA.
-
 ## Prensa
 
 Díaz, N. (2018, 14 de diciembre). “Nuestras artesanías nos hablan de identidad y nos llenan de orgullo”. *El Tiempo*. https://www.eltiempo.com/vida/crecimiento-del-mercado-de-artesanias-colombianas-305380
 
+González Osorio, C. L. (Presentadora). (2021, 8 de abril). “Esta tienda virtual es un hecho histórico para que los artesanos del país puedan generar ingresos”: Ana María Fríes, gerente de Artesanías de Colombia [Episodio de pódcast]. En *Megatendencias*. Semana. https://www.semana.com/vida-moderna/articulo/esta-tienda-virtual-es-un-hecho-historico-para-que-los-artesanos-del-pais-puedan-generar-ingresos-ana-maria-fries-gerente-de-artesanias-de-colombia/202113/
+
 Ministerio de Comercio, Industria y Turismo. (2021, 18 de marzo). *En el Día Nacional del Artesano, Artesanías de Colombia presenta su nueva tienda virtual*. https://www.mincit.gov.co/prensa/noticias/industria/artesanias-colombia-presenta-nueva-tienda-virtual
 
 Palacios Ballén, D. K. (2020, 1 de diciembre). Artesanos obtienen el 75 % de sus ingresos en el fin de año. *Portafolio*. https://www.portafolio.co/economia/artesanos-obtienen-el-75-de-sus-ingresos-en-el-fin-de-ano-expoartesanias-2020-547142
-
-Semana. (2021). “Esta tienda virtual es un hecho histórico para que los artesanos del país puedan generar ingresos”: Ana María Fríes, gerente de Artesanías de Colombia [Pódcast]. https://www.semana.com/vida-moderna/articulo/esta-tienda-virtual-es-un-hecho-historico-para-que-los-artesanos-del-pais-puedan-generar-ingresos-ana-maria-fries-gerente-de-artesanias-de-colombia/202113/
 
 [[Capítulo 9 - Gracias|← anterior]] · [[Documento de grado|índice]]

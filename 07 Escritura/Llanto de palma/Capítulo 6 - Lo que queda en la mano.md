@@ -2,16 +2,16 @@
 tipo: capitulo
 documento: Llanto de palma, un grito tejido
 orden: 08
-actualizado: 2026-11-23
+actualizado: 2026-11-24
 tags: [escritura, capitulo]
 ---
 [[Capítulo 5 - De la trenza a la pieza|← anterior]] · [[Documento de grado|índice]] · [[Capítulo 7 - Levantar el ala|siguiente →]]
 
 # Capítulo 6. Lo que queda en la mano
 
-En el capítulo 4 dejé algunas preguntas abiertas: si pagar el mayor valor del mercado es lo mismo que pagar lo justo, si se pagan el tiempo, el cuidado y el cuerpo que hay detrás de cada sombrero, si ese precio llega a toda la cadena. Este proyecto no las responde. Lo que hace frente a ellas es otra cosa.
+En el capítulo 4 dejé algunas preguntas abiertas: si pagar el mayor valor del mercado es lo mismo que pagar lo justo, si se pagan el tiempo, el cuidado y el cuerpo que hay detrás de cada pieza, si ese precio llega a toda la cadena. Este proyecto no las responde. Lo que hace frente a ellas es otra cosa.
 
-Un proyecto de grado suele terminar en un producto, algo que se entrega, se evalúa y, a veces, se vende. Lo que hicimos con Arcelia no fue pensado para eso. Es una propuesta contemplativa y de construcción de memoria, y valorar el oficio, en mi caso, empezó por mi manera de estar ahí: escuché activamente, presté atención a los detalles, pedí permiso antes de grabar, nombré a cada persona y me aseguré de hacer bien una trenza antes de decir que sabía hacerla. No busca resolver el oficio ni venderlo mejor, sino abrir un espacio para mirarlo despacio, escucharlo y sentirlo, lo cual inevitablemente resulta en valorarlo.
+Un proyecto de grado suele terminar en un producto, algo que se entrega, se evalúa y, a veces, se vende. Lo que hicimos con Arcelia no fue pensado para eso. Es una propuesta contemplativa y de construcción de memoria, y valorar el oficio, en mi caso, empezó por mi manera de estar ahí: escuché activamente, presté atención a los detalles, pedí permiso antes de grabar, nombré a cada persona y me aseguré de hacer bien una trenza antes de decir que sabía hacerla. La propuesta no busca resolver el oficio ni venderlo mejor, sino abrir un espacio para mirarlo despacio, escucharlo y sentirlo, lo cual puede llevar a valorarlo.
 
 ## Valuar y valorar
 
@@ -25,13 +25,13 @@ A pequeña escala, intenté que mi manera de trabajar respondiera a la pregunta 
 
 ## Para quién
 
-*Braza*, *Debajo del ala* y *Al sereno* son para quien quiera acercarse. Son para Arcelia y para mí, que los construimos juntas. Y, con mucha esperanza, son para quienes ya habitan el oficio y para las generaciones que vengan, por si algún día quieren saber cómo se vivía la palma en el Guamo y quiénes la sostenían hoy.
+*Braza*, *Debajo del ala* y *Al sereno* son para quien quiera acercarse. Son para Arcelia y para mí, que los construimos juntas. Y, con mucha esperanza, son para quienes ya habitan el oficio y para las generaciones que vengan, por si algún día quieren saber cómo se vivía la palma en el Guamo y quiénes la sostienen hoy.
 
-Si una persona del Guamo abre *Braza* o escucha *Al sereno*, me gustaría que lo viviera como un acto de enaltecer lo que ve a diario, los sonidos de su casa, las imágenes de su barrio. Verlo plasmado puede darle otro foco, quizá más apreciativo, y mostrarle cómo una serie de imágenes sueltas construye, juntas, algo más grande. Pienso también en los estudiantes de Sandra. Ella busca que los niños continúen la tradición y la enaltezcan, y *Braza*, con imágenes de las manos, las casas y los procesos de su propio pueblo, puede llegar a ser una herramienta más en su salón.
+Si una persona del Guamo abre *Braza* o escucha *Al sereno*, me gustaría que lo viviera como un acto de enaltecer lo que ve a diario, los sonidos de su casa, las imágenes de su barrio. Verlo plasmado puede darle otro foco, quizá más apreciativo, y mostrarle cómo una serie de imágenes sueltas construye, juntas, algo más grande. Pienso también en los estudiantes de Sandra. Ella busca que los niños continúen la tradición y la enaltezcan, y *Braza*, con imágenes de las manos, las casas y los procesos de su propio pueblo, está a su alcance si lo solicita en la casa de la cultura, y puede llegar a ser una herramienta más en su salón.
 
 ## Lo que queda
 
-Yo me llevo la oportunidad de haber habitado y aprendido ese espacio, y la memoria de las personas que conocí, un sinfín de experiencias valiosas y que me transformaron como persona y diseñadora. Me gustaría pensar que Arcelia se lleva, además de un pago justo y de la autoría compartida, la experiencia de haber sido escuchada, recordada y valorada, algo que me agradeció antes de irme. También creo que se quedó con otra manera de mirar su trabajo, menos utilitaria y más apreciativa. Ahí reaparece la tensión entre artesanía y arte de la que hablo en el capítulo 1: el mismo saber que el mercado paga como un producto puede mirarse como una creación.
+Me gustaría pensar que Arcelia se lleva, además de un pago justo y de la autoría compartida, la experiencia de haber sido escuchada, recordada y valorada, algo que me agradeció antes de irme. También creo que se quedó con otra manera de mirar su trabajo, menos utilitaria y más apreciativa. Ahí reaparece la tensión entre artesanía y arte de la que hablo en el capítulo 1: el mismo saber que el mercado paga como un producto puede mirarse como una creación.
 
 ## La oportunidad
 
