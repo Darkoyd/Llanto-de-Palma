@@ -10,6 +10,16 @@ tags: [escritura]
 
 Fuente base: *Llanto de palma – borrador 1.docx* (17 de noviembre de 2026), entregado el 21 de noviembre de 2026. Los documentos de esta carpeta reflejan ese borrador más los cambios de abajo.
 
+## 25 de noviembre de 2026 (28) — cierre de R11 y arreglo del cap. 8
+- Cap. 3: «el interés real está en ellas como personas» → «lo que me quedó fueron ellas»; «conocerlos no solo por su trabajo, sino como personas» → «conocer también su vida, no solo su trabajo».
+- Cap. 8, «Volver a la pregunta»: «Dejando que Arcelia decida…» → «Eso significa dejar que Arcelia decida…».
+
+## 25 de noviembre de 2026 (27) — R11
+- Cap. 3, «Las manos que me enseñaron»: «Por eso me importan como personas… Les estaré siempre agradecida» → «Lo que más agradezco no es lo que me enseñaron de la palma, sino cómo me recibieron…».
+
+## 25 de noviembre de 2026 (26) — R8 descartado
+- Decisión: «la vida es el oficio y el oficio es la vida» se mantiene en los caps. 1 y 4. La repetición es una cadencia que ahonda el punto.
+
 ## 25 de noviembre de 2026 (25) — R5
 - Cap. 5: la imagen de los teteros de Santiago pasa a la frase en negrita sobre el cuidado; se quita el último párrafo, que repetía la misma idea.
 
