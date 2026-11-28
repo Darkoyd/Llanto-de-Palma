@@ -27,21 +27,37 @@ El interior se construyó con la idea de que el proceso de la palma real es como
 
 La idea de contar el proceso fue de Arcelia. Yo le proponía que el interior fuera una cartografía del oficio, y ella sugirió ir contando cada parte, de forma más literal. Así como la trenza da vueltas y crece, el proceso avanza paso a paso. Me pareció coherente. Lo decidimos conversando mientras ella cosía y yo dibujaba en mi libreta. Repasábamos cada etapa en orden. Ella me contaba cómo se hace y cómo era antes, cuando traía la leña y los cogollos de una finca cercana, y yo le proponía cómo podía verse. Pensamos incluso en que el tejido de cada franja recordara el gesto de cada paso: de lado a lado al arrancar los ramos, de arriba abajo al desvenar. Su explicación de que primero se arranca la palma amarillita y luego la verde está en el degradado de la apeada; los colores de la olla salieron de lo que yo había dibujado: la madera, el fuego, la olla. Algunas etapas no tienen franja propia. El desvenado y el enmoñado quedaron dentro de la cocinada, y el teñido dentro del color. Cuando no estábamos de acuerdo, casi siempre era por cómo resolver algo técnicamente, como meter y coser los orillos en la franja del rajado. Probamos la forma de cada una y al final quedó una mezcla de las dos.
 
-**La palma.** El proceso nace en el corazón de la copa, porque la palma es el centro de todo. Un tejido corroncho verde oscuro representa los cogollos, rodeado de un anillo de palma blanca. Así es la planta, con los cogollos en el centro y alrededor las hojas secas que van perdiendo su color.
+### La palma
 
-**La apeada.** Bajar la palma parece un proceso violento, pero exige destreza y un cuidado enorme por la planta. Se protege la madre y se dejan otros cogollos para que siga viviendo. Lo representa un degradado de verde a amarillo, porque los ramos son amarillos en la base y verdes en las puntas, y ese cambio de color se ve cuando se deshoja el ramo con movimientos laterales, del centro a la derecha y luego a la izquierda. El degradado es una trenza que empieza con cinco pajas verdes, luego cuatro verdes y una blanca, y así sucesivamente, como los ramos que se van retirando de un solo cogollo. El tejido parece hecho de flechas que apuntan en ambas direcciones.
+El proceso nace en el corazón de la copa, porque la palma es el centro de todo. Un tejido corroncho verde oscuro representa los cogollos, rodeado de un anillo de palma blanca. Así es la planta, con los cogollos en el centro y alrededor las hojas secas que van perdiendo su color.
 
-**El camino.** Entre el palmar y la casa de Carmen hay una distancia que ha ido creciendo con los años, a medida que disminuyen las palmas. Aparece en blanco, en tejido liso.
+### La apeada
 
-**La cocinada.** La palma llega para ser desvenada, enmoñada y puesta en la olla. Las capas de color y textura van de la madera, en tejido corroncho café y negro, al fuego, en amarillo, naranja y rojo; luego la olla, negra de hollín, y al final el amarillo de la palma ya cocinada.
+Bajar la palma parece un proceso violento, pero exige destreza y un cuidado enorme por la planta. Se protege la madre y se dejan otros cogollos para que siga viviendo. Lo representa un degradado de verde a amarillo, porque los ramos son amarillos en la base y verdes en las puntas, y ese cambio de color se ve cuando se deshoja el ramo con movimientos laterales, del centro a la derecha y luego a la izquierda. El degradado es una trenza que empieza con cinco pajas verdes, luego cuatro verdes y una blanca, y así sucesivamente, como los ramos que se van retirando de un solo cogollo. El tejido parece hecho de flechas que apuntan en ambas direcciones.
 
-**La blanqueada.** Parece un proceso sencillo, pero tiene cuidados y condiciones muy específicas. La palma se tiende sobre el techo o la calle para que el sol intenso del Guamo la blanquee. Y así como el sol cumple su papel, también el sereno de la noche. El sol blanquea, y la noche y el agua desentorchan los moños. Las noches en el Guamo son despejadas, con luna y estrellas. No tengo una explicación científica, pero creo que eso es lo que hace que todo funcione como magia. Lo intenté en Bogotá y en Ibagué, y nunca funcionó igual. El sol y la luna guamunos simplemente no se pueden reemplazar.
+### El camino
 
-**El rajado.** Al rajar la palma quedan como residuo las cabezas secas, las que van pegadas al ramo, de color café claro y una textura despeinada asombrosa. Tradicionalmente no se usan para nada, pero para mí fueron muy importantes para entender la anatomía de la planta. Son el rastro de la fibra arrancada una a una. En el sombrero se alinean en una franja, entre un tejido liso de palma y uno café de coco.
+Entre el palmar y la casa de Carmen hay una distancia que ha ido creciendo con los años, a medida que disminuyen las palmas. Aparece en blanco, en tejido liso.
 
-**El color.** Después de rajar llega el color, en cinco pequeños cuadros que, sin darnos cuenta, terminaron representando a cinco integrantes del proyecto. Cuando terminamos, le pregunté a Arcelia cuál de los parches sería ella, y me dijo que el rosado con verde. Luego me dijo que yo sería el multicolor de trenza crespa, “alborotada”. Después vi a Carmen en el azul con morado, seria y organizada, y a Elena, expresiva, en el rosado con morado. Cuando solo quedaba el vinotinto con oro, dijimos las dos al mismo tiempo: “¡Alfonso!”, con un pequeño guiño a la bandera del Tolima. El tinturado es un proceso desordenado, experimental y, sin duda, divertido. Cada vez da resultados distintos, y eso hace que cada corte sea único.
+### La cocinada
 
-**El trenzado y la costura.** Al final, el trenzado y la costura van juntos. Hay una enorme variedad de tipos de corte, y reunirlos en el borde nos pareció justo. El detalle está en la forma: calado, corroncho, crespo y escalera, en un recorrido que va del verde al café. Los cortes que usamos los tejieron Nohora, Ana, Ángela, Carmen, Verónica, Alfonso, Luz Dary, Jairo, Elena, Elvia, Arcelia y yo. Sé que una lista no alcanza. Dice quiénes son, pero no cómo viven ni qué piensan de su trabajo; de algunas personas solo conozco el nombre. Aun así, prefiero que estén aquí, con su nombre, antes que diluidas en la voz de todos. Y hay manos cuyo nombre desconocemos. Algunos cortes llegaron a Arcelia de segunda o tercera mano, se los vendió alguien conocido que a su vez se los había comprado a otra persona. Otros, de color, los tenía guardados desde hace tiempo y ya no recuerda quién los tejió. Así funciona el oficio. La trenza circula de mano en mano y el nombre se va quedando en el camino. Esas personas también están en *Debajo del ala*. Desconocer sus nombres no las hace menos valiosas. Su trabajo está ahí, sosteniendo la pieza junto al de todas las demás.
+La palma llega para ser desvenada, enmoñada y puesta en la olla. Las capas de color y textura van de la madera, en tejido corroncho café y negro, al fuego, en amarillo, naranja y rojo; luego la olla, negra de hollín, y al final el amarillo de la palma ya cocinada.
+
+### La blanqueada
+
+Parece un proceso sencillo, pero tiene cuidados y condiciones muy específicas. La palma se tiende sobre el techo o la calle para que el sol intenso del Guamo la blanquee. Y así como el sol cumple su papel, también el sereno de la noche. El sol blanquea, y la noche y el agua desentorchan los moños. Las noches en el Guamo son despejadas, con luna y estrellas. No tengo una explicación científica, pero creo que eso es lo que hace que todo funcione como magia. Lo intenté en Bogotá y en Ibagué, y nunca funcionó igual. El sol y la luna guamunos simplemente no se pueden reemplazar.
+
+### El rajado
+
+Al rajar la palma quedan como residuo las cabezas secas, las que van pegadas al ramo, de color café claro y una textura despeinada asombrosa. Tradicionalmente no se usan para nada, pero para mí fueron muy importantes para entender la anatomía de la planta. Son el rastro de la fibra arrancada una a una. En el sombrero se alinean en una franja, entre un tejido liso de palma y uno café de coco.
+
+### El color
+
+Después de rajar llega el color, en cinco pequeños cuadros que, sin darnos cuenta, terminaron representando a cinco integrantes del proyecto. Cuando terminamos, le pregunté a Arcelia cuál de los parches sería ella, y me dijo que el rosado con verde. Luego me dijo que yo sería el multicolor de trenza crespa, “alborotada”. Después vi a Carmen en el azul con morado, seria y organizada, y a Elena, expresiva, en el rosado con morado. Cuando solo quedaba el vinotinto con oro, dijimos las dos al mismo tiempo: “¡Alfonso!”, con un pequeño guiño a la bandera del Tolima. El tinturado es un proceso desordenado, experimental y, sin duda, divertido. Cada vez da resultados distintos, y eso hace que cada corte sea único.
+
+### El trenzado y la costura
+
+Al final, el trenzado y la costura van juntos. Hay una enorme variedad de tipos de corte, y reunirlos en el borde nos pareció justo. El detalle está en la forma: calado, corroncho, crespo y escalera, en un recorrido que va del verde al café. Los cortes que usamos los tejieron Nohora, Ana, Ángela, Carmen, Verónica, Alfonso, Luz Dary, Jairo, Elena, Elvia, Arcelia y yo. Sé que una lista no alcanza. Dice quiénes son, pero no cómo viven ni qué piensan de su trabajo; de algunas personas solo conozco el nombre. Aun así, prefiero que estén aquí, con su nombre, antes que diluidas en la voz de todos. Y hay manos cuyo nombre desconocemos. Algunos cortes llegaron a Arcelia de segunda o tercera mano, se los vendió alguien conocido que a su vez se los había comprado a otra persona. Otros, de color, los tenía guardados desde hace tiempo y ya no recuerda quién los tejió. Así funciona el oficio. La trenza circula de mano en mano y el nombre se va quedando en el camino. Esas personas también están en *Debajo del ala*. Desconocer sus nombres no las hace menos valiosas. Su trabajo está ahí, sosteniendo la pieza junto al de todas las demás.
 
 **Debajo del ala**\
 Autoras: Arcelia Hernández y Sara Maria Londoño Cuellar\
@@ -61,7 +77,7 @@ En las fotos en moto, el sombrero lo lleva Arcelia. En las demás no es ella por
 
 ## *Al sereno*
 
-*Paisaje sonoro, diez minutos, en formato de CD.*
+*Paisaje sonoro, doce minutos y medio, en formato de CD.*
 
 Su nombre viene de algo que Arcelia me explicó mientras cosíamos. Después de blanqueada, la palma se deja de noche para que se abra, porque la brisa y el fresco le ayudan, “a la luna, al sereno”.
 
@@ -73,7 +89,7 @@ Lo que debe sentir quien lo escucha no está escrito. Es una serie de provocacio
 
 *Al sereno* viene en un CD que acompaña cada ejemplar de *Braza*, y lleva un código QR para escucharlo desde cualquier dispositivo.
 
-**Al sereno** · Paisaje sonoro, 10 min\
+**Al sereno** · Paisaje sonoro, 12,5 min\
 Grabación, curaduría y concepto: Sara Maria Londoño Cuellar\
 Producción musical: Santiago Andrés López Hernández\
 Grabado en el Guamo, Tolima, 2026

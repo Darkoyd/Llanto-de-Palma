@@ -15,7 +15,7 @@ Lo que hicimos con Arcelia es una propuesta contemplativa y de construcción de 
 
 ## Valuar y valorar
 
-En español hay dos palabras que se parecen mucho y dicen cosas distintas. *Valuar* es ponerle precio a algo; *valorar* es reconocer su importancia. Cuando Arcelia dijo, en el capítulo 4, que a la artesanía «no le ponen valor», hablaba de las dos cosas a la vez: le ponen un precio bajo y no le reconocen su importancia. El mercado valuó el oficio de la palma real, y lo valuó barato: cinco mil pesos el corte, siete mil quinientos un sombrero. Este proyecto no busca corregir ese precio. Sería muy ambicioso de mi parte.
+En español hay dos palabras que se parecen mucho y dicen cosas distintas. *Valuar* es ponerle precio a algo; *valorar* es reconocer su importancia. Cuando Arcelia dijo, en el capítulo 4, que a la artesanía “no le ponen valor”, hablaba de las dos cosas a la vez: le ponen un precio bajo y no le reconocen su importancia. El mercado valuó el oficio de la palma real, y lo valuó barato: cinco mil pesos el corte, siete mil quinientos un sombrero. Este proyecto no busca corregir ese precio. Sería muy ambicioso de mi parte.
 
 Lo que hago es invitar a valorar. No defiendo el valor del trabajo de Arcelia ni lo justifico. El valor ya existe, y yo solo lo reconozco. Si con el tiempo ese reconocimiento se traduce también en un precio más justo, sería una consecuencia positiva.
 

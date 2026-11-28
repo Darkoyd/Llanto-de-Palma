@@ -10,6 +10,25 @@ tags: [escritura]
 
 Fuente base: *Llanto de palma – borrador 1.docx* (17 de noviembre de 2026), entregado el 21 de noviembre de 2026. Los documentos de esta carpeta reflejan ese borrador más los cambios de abajo.
 
+## 28 de noviembre de 2026 (34) — cap. 2 y Raíces: año de Canto de las Abuelas
+- *Canto de las Abuelas* de Leonel Vásquez pasa de 2020 a 2021, el año que da la web del artista (leonelvasquez.com/obra/452). Cambia en las citas del capítulo 2 y en la referencia de Raíces.
+
+## 27 de noviembre de 2026 (33) — duración de *Al sereno*
+- Cap. 7: el paisaje sonoro dura doce minutos y medio, no diez. En el texto: «doce minutos y medio»; en la ficha: «12,5 min».
+
+## 27 de noviembre de 2026 (32) — cap. 7: etapas como subtítulos
+- «Por dentro: una trenza que narra»: las ocho etapas (La palma, La apeada, El camino, La cocinada, La blanqueada, El rajado, El color, El trenzado y la costura) dejan de ser negrillas al inicio del párrafo y pasan a ser subtítulos (###), sin punto final.
+
+## 26 de noviembre de 2026 (31) — cap. 3
+- «Las manos que me enseñaron»: se quita «Sus problemas van a seguir existiendo, igual que los míos.» El párrafo termina en «…pero fue pasajera.»
+
+## 26 de noviembre de 2026 (30) — comillas: academia y oficio
+- Criterio de comillas en todo el libro: « » para lo escrito o académico (autores, títulos, referencias); “ ” para lo oral, las voces del Guamo.
+- Cap. 6: «no le ponen valor» (palabras de Arcelia) pasa a “no le ponen valor”.
+
+## 25 de noviembre de 2026 (29) — título de cierre del cap. 4
+- Cap. 4: el último apartado «Lo obvio, dicho en voz alta» pasa a llamarse «Hilando cuentas».
+
 ## 25 de noviembre de 2026 (28) — cierre de R11 y arreglo del cap. 8
 - Cap. 3: «el interés real está en ellas como personas» → «lo que me quedó fueron ellas»; «conocerlos no solo por su trabajo, sino como personas» → «conocer también su vida, no solo su trabajo».
 - Cap. 8, «Volver a la pregunta»: «Dejando que Arcelia decida…» → «Eso significa dejar que Arcelia decida…».

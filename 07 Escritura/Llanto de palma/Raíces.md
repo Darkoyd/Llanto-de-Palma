@@ -61,7 +61,7 @@ PAI (Procesos Autónomos de Investigación y Creación, Cauca). (2026). *Anudand
 
 Vásquez, L. (s. f.). *Bio* [Página web del artista]. https://www.leonelvasquez.com/bio/
 
-Vásquez, L. (2020). *Canto de las Abuelas* [21 grabaciones de piedras de ríos diversos]. entre—ríos. https://entre-rios.net/canto-de-las-abuelas-2/
+Vásquez, L. (2021). *Canto de las Abuelas* [21 grabaciones de piedras de ríos diversos]. entre—ríos. https://entre-rios.net/canto-de-las-abuelas-2/
 
 Vera, B. (2026, 7 de mayo). Tania Candiani y las formas invisibles de la escucha. *Neo2*. https://www.neo2.com/tania-candiani-y-las-formas-invisibles-de-la-escucha/
 

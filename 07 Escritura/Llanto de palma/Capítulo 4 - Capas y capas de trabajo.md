@@ -87,7 +87,7 @@ Sería injusto contar solo lo difícil. Las artesanas reclaman porque tienen poc
 
 En el Guamo la vida es el oficio y el oficio es la vida. No son dos planos que se puedan separar, ni en la geografía de la casa ni en las dinámicas del hogar. Pasar tiempo juntas es parte del gusto, y también lo es la posibilidad de compartir y de ser escuchadas, algo que no ocurre con frecuencia. A veces, decir las cosas en voz alta abre reflexiones muy valiosas. Creo que, de alguna forma, eso fue lo que le resonó a Arcelia durante el tiempo que pasamos juntas.
 
-## Lo obvio, dicho en voz alta
+## Hilando cuentas
 
 Si tuviera que resumir lo que encontré, lo diría así. El oficio de la palma real es un trabajo colectivo, sostenido por familias enteras, en el que cada capa se paga tan barato que las cuentas no cierran para nadie en la cadena. Ese trabajo se hace en medio del cuidado, en un tiempo que nunca se cuenta y en cuerpos que se cansan. Y el saber que lo hace posible, con sus palabras, sus trucos y sus maneras de enseñar, vive en las personas, no en los documentos; solo se puede conocer de verdad estando con ellas. Y, aun con todo, es un oficio que se ama, y cuidarlo es también una forma de memoria y de resistencia, sin dejar de lado la supervivencia.
 
