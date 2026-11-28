@@ -53,7 +53,7 @@ Jacques, P. B. (2012). *Elogio aos errantes*. EDUFBA.
 
 ## Referentes
 
-Candiani, T. (2025). *Prologue II: Resonant Blossoms* [Instalación: esculturas de bambú tejido, bocinas y reproductores; dimensiones variables]. 15.ª Bienal de Shanghái, Power Station of Art, Shanghái. https://www.taniacandiani.com/proyectos/prologue-ii-resonant-blossoms
+Candiani, T. (2026). *Prologue II: Resonant Blossoms* [Instalación: esculturas de bambú tejido, bocinas y reproductores; dimensiones variables]. 15.ª Bienal de Shanghái, Power Station of Art, Shanghái. https://www.taniacandiani.com/proyectos/prologue-ii-resonant-blossoms
 
 Galería La Cometa. (s. f.). *Vanessa Gómez C.* https://galerialacometa.com/artistas/vanessa-gomez-c-es
 

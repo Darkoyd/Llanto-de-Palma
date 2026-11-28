@@ -1,7 +1,7 @@
 ---
 tipo: registro
 documento: Llanto de palma, un grito tejido
-actualizado: 2026-11-25
+actualizado: 2026-11-28
 tags: [escritura]
 ---
 [[Documento de grado|índice]]
@@ -9,6 +9,10 @@ tags: [escritura]
 # Registro de cambios — Llanto de palma
 
 Fuente base: *Llanto de palma – borrador 1.docx* (17 de noviembre de 2026), entregado el 21 de noviembre de 2026. Los documentos de esta carpeta reflejan ese borrador más los cambios de abajo.
+
+## 28 de noviembre de 2026 (35) — cap. 2 y Raíces: año de Prologue II
+- *Prologue II: Resonant Blossoms* de Tania Candiani pasa de 2025 a 2026, por decisión de Catalina. Cambia en las citas del capítulo 2 y en la referencia de Raíces.
+- Diagramación: la cronología se rehízo para una página de *Braza* (mancha de 200 × 128 mm, trenza a sangre por el lado exterior, Folk y FreightText). Archivos en Braza/Links: linea-de-tiempo-braza-pagina-derecha.svg y linea-de-tiempo-braza-pagina-izquierda.svg.
 
 ## 28 de noviembre de 2026 (34) — cap. 2 y Raíces: año de Canto de las Abuelas
 - *Canto de las Abuelas* de Leonel Vásquez pasa de 2020 a 2021, el año que da la web del artista (leonelvasquez.com/obra/452). Cambia en las citas del capítulo 2 y en la referencia de Raíces.
