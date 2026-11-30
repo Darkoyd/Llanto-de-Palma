@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Braza, pieza editorial de Llanto de palma, un grito tejido: proyecto de grado sobre el oficio de la palma real en el Guamo, Tolima.">
+<meta property="og:title" content="Braza · Llanto de palma, un grito tejido">
+<meta property="og:description" content="Un libro, un sombrero y un paisaje sonoro sobre la palma real del Guamo, Tolima.">
+<meta property="og:image" content="thumb.jpg">
+<link rel="icon" href="cd.webp">
+<title>Braza</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0}img{max-width:100%}[hidden]{display:none!important}
+/* VOICE occasion: Braza handed to asesores y jurados, read at night, al sereno
+   IDEA the printed book on a table under a lamp: closed, then it opens and its leaves turn
+   PICTURE the book itself, built from the InDesign export (102 pages + tapa)
+   COLOUR night ground, warm lamp light, palma blanqueada for controls, oro for the audio
+   TYPE Folk lettering cut from the book's own title page; Newsreader standing in for Freight Text Pro
+   LAYOUT laptop: spread centred between a slim header and a control bar; phone: one page at a time */
+:root{--pw:700px;--ph:495px;color-scheme:dark;--night:#3b2a1e;--palma:#e6d7a8;--light:#efe8d4}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--night);color:var(--light);font:16px/1.5 "Newsreader",Georgia,serif;overflow:hidden;display:flex;flex-direction:column}
+body::before{content:none}
+header,.bar{position:relative;z-index:5;display:flex;align-items:center;gap:12px;padding-left:max(3vw,16px,env(safe-area-inset-left,0px));padding-right:max(3vw,16px,env(safe-area-inset-right,0px))}
+header{padding-top:calc(env(safe-area-inset-top,0px) + 10px);padding-bottom:4px;justify-content:space-between}
+header .t{display:flex;align-items:flex-end;gap:14px;min-height:30px}
+header .t img{display:block;height:auto}
+.ll{width:min(330px,68vw)}
+header .a{font-size:15px;color:#b9b39f;text-align:right}
+#stage{position:relative;flex:1;z-index:2;cursor:pointer;touch-action:pan-y}
+#scaler{position:absolute;left:50%;top:50%;width:calc(var(--pw)*2);height:var(--ph)}
+#book{position:absolute;inset:0;pointer-events:none;transition:transform .9s cubic-bezier(.3,.1,.2,1)}
+.leaf{pointer-events:auto;position:absolute;left:var(--pw);top:0;width:var(--pw);height:var(--ph);transform-origin:0 50%;transform-style:preserve-3d;transform:perspective(3000px) rotateY(0deg);transition:transform .9s cubic-bezier(.3,.1,.2,1)}
+.leaf.flipped{transform:perspective(3000px) rotateY(-180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;background:#fbfaf7;box-shadow:0 24px 54px rgba(0,0,0,.55)}
+.face.back{transform:rotateY(180deg)}
+.face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;user-select:none;-webkit-user-drag:none}
+.face::after{content:"";position:absolute;top:0;bottom:0;width:60px;pointer-events:none}
+.face.front::after{left:0;background:linear-gradient(90deg,rgba(0,0,0,.18),rgba(0,0,0,0))}
+.face.back::after{right:0;background:linear-gradient(270deg,rgba(0,0,0,.18),rgba(0,0,0,0))}
+.face.hard::after{width:22px}
+.leaf:first-child .face.front{border-radius:3px 8px 8px 3px;box-shadow:1px 0.9px 0 #efe9da,2px 1.8px 0 #fdfaf2,3px 2.7px 0 #e4dccb,4px 3.6px 0 #fbf7ee,5px 4.5px 0 #ddd4c1,6px 5.4px 0 #f8f3e8,7px 6.3px 0 #d9cfba,8px 7.2px 0 #f5efe2,9px 8.1px 0 #d3c8b1,10px 9.0px 0 #f2ebdc,11px 9.9px 0 #cdc1a8,12px 10.8px 0 #a99d84,18px 24px 40px rgba(0,0,0,.6)}
+.leaf:first-child .face.front::after{width:40px;background:linear-gradient(90deg,rgba(0,0,0,.5) 0,rgba(0,0,0,.18) 4px,rgba(255,255,255,.28) 7px,rgba(0,0,0,.1) 12px,rgba(0,0,0,0) 20px,rgba(0,0,0,0) 26px,rgba(0,0,0,.22) 29px,rgba(255,255,255,.25) 32px,rgba(0,0,0,0) 38px)}
+.leaf:last-child .face.back{border-radius:8px 3px 3px 8px;box-shadow:-1px 0.9px 0 #efe9da,-2px 1.8px 0 #fdfaf2,-3px 2.7px 0 #e4dccb,-4px 3.6px 0 #fbf7ee,-5px 4.5px 0 #ddd4c1,-6px 5.4px 0 #f8f3e8,-7px 6.3px 0 #d9cfba,-8px 7.2px 0 #f5efe2,-9px 8.1px 0 #d3c8b1,-10px 9.0px 0 #f2ebdc,-11px 9.9px 0 #cdc1a8,-12px 10.8px 0 #a99d84,-18px 24px 40px rgba(0,0,0,.6)}
+.leaf:last-child .face.back::after{width:40px;background:linear-gradient(270deg,rgba(0,0,0,.5) 0,rgba(0,0,0,.18) 4px,rgba(255,255,255,.28) 7px,rgba(0,0,0,.1) 12px,rgba(0,0,0,0) 20px,rgba(0,0,0,0) 26px,rgba(0,0,0,.22) 29px,rgba(255,255,255,.25) 32px,rgba(0,0,0,0) 38px)}
+.ov .bar{z-index:50}
+.ov .bar .nav,.ov .bar .tools{display:none}
+.ov .bar .aud{max-width:none}
+.ov #gal{bottom:calc(env(safe-area-inset-bottom,0px) + 58px)}
+.bar{padding-top:6px;padding-bottom:calc(env(safe-area-inset-bottom,0px) + 10px);flex-wrap:wrap;justify-content:space-between;row-gap:8px}
+.nav,.aud,.tools{display:flex;align-items:center;gap:8px}
+.aud{flex:1;max-width:460px;justify-content:flex-end}
+button,select{font:inherit;font-size:15px;font-weight:700;color:var(--light);background:none;border:0;border-radius:0;min-height:34px;min-width:30px;padding:0 8px;cursor:pointer;text-shadow:0 1px 3px rgba(0,0,0,.7),0 0 1px rgba(0,0,0,.5)}
+select{-webkit-appearance:none;appearance:none}
+#prev,#next,#gp,#gn,#zp,#zn{font-size:24px;line-height:1}
+select{padding:0 12px;max-width:15em}
+select option{background:#1b1e16;color:var(--light)}
+button:hover,select:hover{color:#fff7dc;background:none}
+button:focus-visible,select:focus-visible{outline:2px solid var(--palma);outline-offset:2px}
+button:disabled{opacity:.35;cursor:default}
+#cnt{font-size:14px;color:#c9c2ab;white-space:nowrap;min-width:6.5em;text-align:center;font-variant-numeric:tabular-nums}
+#seek{flex:1;accent-color:#c9a227;min-width:60px}
+#tm{display:none}
+#aname{font-style:italic;font-size:16px;color:var(--palma);white-space:nowrap}
+.disc{position:relative;border-radius:50%;background:conic-gradient(from 20deg,#d6d8dc,#f8f8f6,#bcc6d2,#efe4f2,#c7d8c6,#f4f2ea,#c2c2c2,#e6edf6,#d6d8dc);-webkit-mask:radial-gradient(circle,transparent 0 12.6%,#000 13%);mask:radial-gradient(circle,transparent 0 12.6%,#000 13%)}
+.disc img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.disc::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,transparent 0 33%,rgba(255,255,255,.35) 33.6%,transparent 34.4%)}
+.spin{animation:spin 3.2s linear infinite;animation-play-state:paused}
+.playing .spin,.spinning #bigcd .spin{animation-play-state:running}
+@keyframes spin{to{transform:rotate(360deg)}}
+#bigcd{position:absolute;width:calc(var(--ph)*.6);height:calc(var(--ph)*.6);top:calc(var(--ph)*.2);left:calc(var(--pw)*1.5 - var(--ph)*.3);transition:transform 1.1s cubic-bezier(.3,.1,.2,1),opacity .9s;transform:translateX(0);opacity:0;cursor:pointer}
+#bigcd.out{transform:translateX(calc(var(--ph)*.284));opacity:1}
+.phone #bigcd.out{transform:translate(calc(var(--ph)*-.326),calc(var(--ph)*.72))}
+#bigcd .disc{width:100%;height:100%}
+#bigcd{filter:drop-shadow(0 18px 30px rgba(0,0,0,.5))}
+#play.cdbtn{position:relative;width:38px;height:38px;min-height:38px;padding:0;border:0;background:none;border-radius:50%}
+#play .disc{position:absolute;inset:0}
+#play .ic{position:absolute;left:50%;top:50%;width:17px;height:17px;margin:-8.5px 0 0 -8.5px;border-radius:50%;background:#14170f;color:var(--palma);font-size:8px;line-height:17px;text-align:center}
+#play:disabled .disc{opacity:.6}
+#enter{position:absolute;left:0;right:0;bottom:0;z-index:20;display:flex;flex-direction:column;align-items:center;gap:12px;padding:90px 16px calc(env(safe-area-inset-bottom,0px) + 26px);background:linear-gradient(0deg,rgba(59,42,30,.96) 45%,rgba(59,42,30,0));transition:opacity .8s}
+#enter.gone{opacity:0;pointer-events:none}
+#enter p{margin:0;color:#d9d2bb;font-size:17px;text-align:center;max-width:34em}
+#enter .row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+#go{background:none;color:var(--palma);font-size:20px;font-weight:700;letter-spacing:.02em;padding:0 10px}
+#go:hover{color:#fff7dc;background:none}
+.hint{font-size:14px;color:#9a9684;text-align:center}
+#zoom{position:fixed;inset:0;z-index:40;background:rgba(10,12,8,.97);overflow:auto;padding:calc(env(safe-area-inset-top,0px) + 64px) max(3vw,16px) 40px}
+#zoom .pages{display:flex;flex-direction:column;align-items:center;gap:18px}
+#zoom img{width:auto;max-width:100%;max-height:calc(100vh - 96px);max-height:calc(100dvh - 96px);display:block;box-shadow:0 10px 30px rgba(0,0,0,.5);background:#fff}
+#zoom .zb{position:fixed;top:calc(env(safe-area-inset-top,0px) + 10px);right:max(3vw,16px);display:flex;gap:8px;z-index:2}
+#zoom .zl{position:fixed;top:calc(env(safe-area-inset-top,0px) + 18px);left:max(3vw,16px);color:#c9c2ab;font-size:15px}
+@media(max-width:760px){header .a{display:none}.aud{max-width:none;width:100%;justify-content:flex-start}.nav{flex:1;justify-content:space-between}#aname{display:none}#zoom{padding-left:8px;padding-right:8px}}
+
+#ala{position:absolute;width:calc(var(--ph)*.6);height:calc(var(--ph)*.8);top:calc(var(--ph)*.1);left:calc(var(--pw)*.5 + 12px);background:#efe4c8;padding:12px 12px 40px;box-shadow:0 18px 40px rgba(0,0,0,.45);transition:transform 1.1s cubic-bezier(.3,.1,.2,1),opacity .9s;transform:translateX(0) rotate(0deg);opacity:0;cursor:pointer}
+#ala.out{opacity:1;transform:translateX(calc(var(--ph)*-.608))}
+#ala.out:hover{transform:translateX(calc(var(--ph)*-.63))}
+.phone #ala.out{transform:translate(calc(var(--ph)*.036),calc(var(--ph)*-.72))}
+#ribbon{position:absolute;left:calc(var(--pw)*1.22);top:calc(var(--ph) - 6px);width:16px;height:64px;background:linear-gradient(90deg,#6e1626,#8c1d33 45%,#6e1626);clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%);transition:opacity .5s;opacity:0}
+#ribbon.out{opacity:1}
+#ala .ph{display:block;width:100%;height:100%;object-fit:cover}
+#ala .lbl{position:absolute;left:12px;bottom:13px;height:15px;width:auto}
+#gal{position:fixed;inset:0;z-index:45;background:#3b2a1e;display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top,0px) + 14px) max(3vw,16px) calc(env(safe-area-inset-bottom,0px) + 14px);gap:12px}
+#gal[hidden]{display:none}
+#gal .gt{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#gal .gt img{height:16px;width:auto;display:block}
+.gnav{display:flex;align-items:center;gap:8px;flex:none}
+#gc{font-size:14px;color:#c9c2ab;white-space:nowrap}
+#gal figure{flex:1;margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:0}
+#gal figure img{max-width:100%;max-height:100%;min-height:0;object-fit:contain;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+#gal .im{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;width:100%}
+#gal figcaption{max-width:46em;text-align:center;font-size:15px;line-height:1.45;color:#e2dbc6}
+#gal figcaption em{color:var(--palma)}
+#gal .th{display:flex;gap:8px;overflow-x:auto;justify-content:center;padding-bottom:4px}
+#gal .th img{height:56px;width:auto;opacity:.5;cursor:pointer;border:2px solid transparent}
+#gal .th img.on{opacity:1;border-color:var(--palma)}
+@media(max-width:760px){.nav,.tools,.aud{width:100%;flex:none}.tools select{flex:1;max-width:none}}
+@media(prefers-reduced-motion:reduce){.leaf,#book,#bigcd{transition-duration:.01s}.spin{animation:none}}
+</style>
+
+<header><div class="t"><img class="ll" src="t-llanto-reg.png" alt="Llanto de palma, un grito tejido"></div><button id="zbtn" aria-label="Ampliar página" title="Ampliar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 1px 2px rgba(0,0,0,.7))"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg></button></header>
+<div id="stage" aria-label="Libro Braza"><div id="scaler"><div id="ala" class="out" role="button" tabindex="0" aria-label="Ver fotos de Debajo del ala"><img class="ph" src="ala.jpg" alt="Debajo del ala: levantando el ala frente a la iglesia de Santa Ana"><img class="lbl" src="t-ala.png" alt="Debajo del ala"></div><div id="bigcd" class="out" aria-hidden="true"><div class="disc spin"><img src="cd.webp" alt=""></div></div><div id="ribbon" class="out" aria-hidden="true"></div><div id="book"></div></div>
+  <div id="enter">
+    <p>Escucha antes de leer.</p>
+    <div class="row"><button id="go">Entrar</button><button id="resume" hidden></button></div>
+  </div>
+</div>
+<div class="bar">
+  <div class="nav"><button id="prev" aria-label="Página anterior">‹</button><span id="cnt">Portada</span><button id="next" aria-label="Página siguiente">›</button></div>
+  <div class="tools"><select id="chap" aria-label="Ir a un capítulo"></select></div>
+  <div class="aud"><span id="aname">Al sereno</span><button id="play" class="cdbtn" aria-label="Reproducir"><span class="disc spin"><img src="cd.webp" alt=""></span><span class="ic">▶</span></button><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Avance del audio"><span id="tm">0:00</span></div>
+</div>
+<div id="zoom" hidden><span class="zl" id="zl"></span><div class="zb"><button id="zp" aria-label="Anterior">‹</button><button id="zn" aria-label="Siguiente">›</button><button id="zc">Cerrar</button></div><div class="pages" id="zpages"></div></div>
+<div id="gal" hidden><div class="gt"><img src="t-ala-palma.png" alt="Debajo del ala"><div class="gnav"><button id="gp" aria-label="Foto anterior">‹</button><span id="gc"></span><button id="gn" aria-label="Foto siguiente">›</button><button id="gx">Cerrar</button></div></div><figure><div class="im"><img id="gi" alt=""></div><figcaption id="gcap"></figcaption></figure><div class="th" id="gth"></div></div>
+<audio id="au" src="braza.mp3" preload="auto" loop></audio>
+
+<script>
+window.GAL=[
+{src:"gal/IMG_2726.jpg",alt:"Debajo del ala",cap:"<em>Debajo del ala</em> frente a la casa de Arcelia. El ala se dobla y cubre el rostro de quien lo lleva. El Guamo, noviembre de 2026."},
+{src:"gal/IMG_2792.jpg",alt:"Debajo del ala",cap:"Junto a los muros de ladrillo del Puente Colgante de Tablas Calicanto, el sombrero se ve pequeño frente a la historia del pueblo. El Guamo, noviembre de 2026."},
+{src:"gal/IMG_2818.jpg",alt:"Debajo del ala",cap:"Agachada sobre las tablas, la figura desaparece bajo el ala: solo quedan el sombrero y los pies. El Guamo, noviembre de 2026."},
+{src:"gal/IMG_2822.jpg",alt:"Debajo del ala",cap:"El ala se pliega como una ola junto a los cables del puente. El Guamo, noviembre de 2026."},
+{src:"gal/IMG_2819.jpg",alt:"Debajo del ala",cap:"En cuclillas en el puente, el interior del sombrero envuelve a quien lo lleva. El Guamo, noviembre de 2026."},
+{src:"gal/IMG_2856.jpg",alt:"Debajo del ala",cap:"Bajo el ala levantada, frente a la iglesia, la mirada de quien lleva el sombrero. El Guamo, noviembre de 2026."}
+];
+</script>
+<script>
+{
+// book page list: tapa, guarda, 102 pages of Braza_v01.pdf, guarda, contratapa
+const NP=102;
+const pages=['pages/cover.jpg',null];
+for(let i=1;i<=NP;i++)pages.push(`pages/${String(i).padStart(3,'0')}.jpg`);
+pages.push(null,'pages/back.jpg');
+const pdfIdx=n=>n+1; // book index of PDF page n
+const CH=[['Siempre estuvo ahí',2],['Abstract',4],['Índice',7],['La pregunta',9],['1. Antes de la trenza',13],['2. Otras manos que tejen',25],['3. Vivir, no solo existir',33],['4. Capas y capas de trabajo',45],['5. De la trenza a la pieza',59],['6. Lo que queda en la mano',65],['7. Levantar el ala',71],['8. Lo que me llevo',89],['9. Gracias',97],['Raíces',101]];
+const chap=document.getElementById('chap');
+chap.innerHTML='<option value="">Capítulos ▾</option><option value="0">Portada</option>'+CH.map(([t,p])=>`<option value="${pdfIdx(p)}">${t}</option>`).join('');
+
+const book=document.getElementById('book'),scaler=document.getElementById('scaler'),stage=document.getElementById('stage');
+let PW=700,PH=495,N=pages.length/2,k=0,side='R',single=null,busy=0,leaves=[];
+const face=(src,i,cls)=>`<div class="face ${cls}${i===0||i===pages.length-1?' hard':''}">${src?`<img data-src="${src}" alt="Página ${i-1>0&&i-1<=NP?i-1:''}" draggable="false">`:''}</div>`;
+book.innerHTML=Array.from({length:N},(_,j)=>`<div class="leaf">${face(pages[2*j],2*j,'front')}${face(pages[2*j+1],2*j+1,'back')}</div>`).join('');
+leaves=[...book.children];
+function loadNear(a,b){for(let j=Math.max(0,a);j<=Math.min(N-1,b);j++)leaves[j].querySelectorAll('img[data-src]').forEach(im=>{im.src=im.dataset.src;im.removeAttribute('data-src')})}
+function settle(){leaves.forEach((L,j)=>{const f=j<k;L.classList.toggle('flipped',f);L.style.transitionDelay='0ms';L.style.zIndex=f?j+1:N-j;L.style.visibility=(j>=k-2&&j<=k+1)?'visible':'hidden'});loadNear(k-3,k+3)}
+function setK(nk){
+  nk=Math.max(0,Math.min(N,nk));if(nk===k){layout();return}
+  const fw=nk>k,lo=Math.min(k,nk),hi=Math.max(k,nk),list=[];
+  for(let j=lo;j<hi;j++)list.push(j);if(!fw)list.reverse();
+  loadNear(nk-2,nk+2);
+  leaves.forEach((L,j)=>{if(j>=lo-2&&j<=hi+1)L.style.visibility='visible'});
+  const step=list.length>6?24:80;
+  list.forEach((j,i)=>{const L=leaves[j];L.style.zIndex=500+i;L.style.transitionDelay=(i*step)+'ms';L.classList.toggle('flipped',fw)});
+  k=nk;const t=++busy;setTimeout(()=>{if(t===busy)settle()},900+list.length*step+60);
+  layout();save();
+}
+const curPage=()=>single?(side==='L'?2*k-1:2*k):(k===0?0:2*k-1);
+function next(){if(single){if(side==='L'&&k<N){side='R';layout();save();return}if(k<N){side='L';setK(k+1)}}else setK(k+1)}
+function prev(){if(single){if(side==='R'&&k>0){side='L';layout();save();return}if(k>0){side='R';setK(k-1)}}else setK(k-1)}
+function goPage(p){p=Math.max(0,Math.min(pages.length-1,p));side=p%2?'L':'R';setK(p%2?(p+1)/2:p/2)}
+const label=p=>p===0?'Portada':p===pages.length-1?'Contraportada':(p>=2&&p<=NP+1)?String(p-1):'';
+function layout(){
+  const W=stage.clientWidth,H=stage.clientHeight,g=Math.max(12,W*.03);
+  single=W<760;document.body.classList.toggle('phone',single);
+  if(k===0)side='R';if(k===N)side='L';
+  const s=single?Math.min((W-2*g)/PW,(H-20)/PH):Math.min((W-2*g)/(2*PW),(H-28)/PH);
+  scaler.style.transform=`translate(-50%,-50%) scale(${s})`;
+  let x=0;if(single)x=side==='L'?PW/2:-PW/2;else if(k===0)x=-PW/2;else if(k===N)x=PW/2;
+  book.style.transform=`translateX(${x}px)`;
+  const c=document.getElementById('cnt');
+  if(k===0)c.textContent='Portada';else if(k===N)c.textContent='Contraportada';
+  else if(single)c.textContent=label(curPage())?`${label(curPage())} de ${NP}`:'Guarda';
+  else{const a=label(2*k-1),b=label(2*k);c.textContent=a&&b?`${a}–${b} de ${NP}`:(a||b)?`${a||b} de ${NP}`:'Guarda'}
+  document.getElementById('bigcd').classList.toggle('out',k===0);
+  document.getElementById('ala').classList.toggle('out',k===0);
+  document.getElementById('ribbon').classList.toggle('out',k===0);
+  document.getElementById('prev').disabled=k===0;
+  document.getElementById('next').disabled=k===N;
+  chap.value='';
+  if(!zoom.hidden)fillZoom();
+}
+const save=()=>{try{localStorage.setItem('braza-pdf-p',String(curPage()))}catch(e){}};
+
+// gallery: Debajo del ala, photos not used in the book
+const GAL=window.GAL||[];
+const gal=document.getElementById('gal');let gi=0;
+function showGal(i){gi=(i+GAL.length)%GAL.length;const g=GAL[gi];document.getElementById('gi').src=g.src;document.getElementById('gi').alt=g.alt||'';document.getElementById('gcap').innerHTML=g.cap;document.getElementById('gc').textContent=`${gi+1} de ${GAL.length}`;document.querySelectorAll('#gth img').forEach((t,j)=>t.classList.toggle('on',j===gi))}
+function openGal(i){if(!GAL.length)return;gal.hidden=false;document.body.classList.add('ov');showGal(i)}
+function closeGal(){gal.hidden=true;document.body.classList.remove('ov')}
+document.getElementById('gth').innerHTML=GAL.map((g,j)=>`<img src="${g.src}" alt="" data-j="${j}">`).join('');
+document.getElementById('gth').onclick=e=>{const t=e.target.closest('[data-j]');if(t)showGal(+t.dataset.j)};
+document.getElementById('gp').onclick=()=>showGal(gi-1);document.getElementById('gn').onclick=()=>showGal(gi+1);
+document.getElementById('gx').onclick=closeGal;
+document.getElementById('ala').addEventListener('keydown',e=>{if(e.key==='Enter')openGal(0)});
+
+
+// zoom: the current page(s) at reading size
+const zoom=document.getElementById('zoom'),zpages=document.getElementById('zpages');
+function fillZoom(){
+  const ids=(single?[curPage()]:k===0?[0]:k===N?[pages.length-1]:[2*k-1,2*k]).filter(i=>pages[i]);
+  zpages.innerHTML=ids.map(i=>`<img src="${pages[i]}" alt="Página ${label(i)}">`).join('');
+  document.getElementById('zl').textContent=ids.map(label).filter(Boolean).join('–');
+  zoom.scrollTop=0;
+}
+function openZoom(){zoom.hidden=false;fillZoom()}
+document.getElementById('zbtn').onclick=openZoom;
+document.getElementById('zc').onclick=()=>{zoom.hidden=true};
+document.getElementById('zn').onclick=next;document.getElementById('zp').onclick=prev;
+
+// input
+let clickT=null;
+stage.addEventListener('click',e=>{
+  if(e.target.closest('#enter'))return;
+  if(e.target.closest('#ala')){openGal(0);return}
+  if(e.target.closest('#bigcd')){if(!missing)au.paused?au.play().catch(()=>{}):au.pause();return}
+  const r=stage.getBoundingClientRect(),x=e.clientX-r.left;
+  clearTimeout(clickT);
+  clickT=setTimeout(()=>{if(k===0)next();else if(k===N)prev();else(x<r.width/2)?prev():next()},230);
+});
+stage.addEventListener('dblclick',e=>{if(e.target.closest('#enter'))return;clearTimeout(clickT);openZoom()});
+let tx=null;stage.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
+stage.addEventListener('touchend',e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(dx)>45){clearTimeout(clickT);setTimeout(()=>clearTimeout(clickT),0);dx<0?next():prev()}});
+document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT')return;if(!gal.hidden){if(e.key==='ArrowRight')showGal(gi+1);else if(e.key==='ArrowLeft')showGal(gi-1);else if(e.key==='Escape')closeGal();return}if(e.key==='ArrowRight')next();else if(e.key==='ArrowLeft')prev();else if(e.key==='Escape')zoom.hidden=true});
+document.getElementById('next').onclick=next;document.getElementById('prev').onclick=prev;
+chap.onchange=()=>{if(chap.value!=='')goPage(+chap.value)};
+new ResizeObserver(layout).observe(stage);
+
+// audio
+const au=document.getElementById('au'),play=document.getElementById('play'),seek=document.getElementById('seek'),tm=document.getElementById('tm');
+const fmt=t=>{if(!isFinite(t))return'0:00';t=Math.floor(t);const h=Math.floor(t/3600),m=Math.floor(t%3600/60),s=String(t%60).padStart(2,'0');return h?`${h}:${String(m).padStart(2,'0')}:${s}`:`${m}:${s}`};
+let missing=false;
+au.addEventListener('error',()=>{missing=true;play.disabled=true;seek.disabled=true;tm.textContent='Audio en camino'});
+au.addEventListener('timeupdate',()=>{if(au.duration)seek.value=au.currentTime/au.duration*1000;tm.textContent=`${fmt(au.currentTime)} / ${fmt(au.duration)}`});
+au.addEventListener('loadedmetadata',()=>{tm.textContent=`0:00 / ${fmt(au.duration)}`});
+const ic=play.querySelector('.ic');
+au.addEventListener('play',()=>{ic.textContent='❚❚';play.setAttribute('aria-label','Pausar');document.body.classList.add('playing')});
+au.addEventListener('pause',()=>{ic.textContent='▶';play.setAttribute('aria-label','Reproducir');document.body.classList.remove('playing')});
+play.onclick=()=>{au.paused?au.play().catch(()=>{}):au.pause()};
+seek.oninput=()=>{if(au.duration)au.currentTime=seek.value/1000*au.duration};
+
+// entry: sound first, closed book, then it opens
+const enter=document.getElementById('enter');
+function begin(to){
+  enter.classList.add('gone');
+  try{const d=document.documentElement,f=d.requestFullscreen||d.webkitRequestFullscreen;if(f&&!document.fullscreenElement){const r=f.call(d);if(r&&r.catch)r.catch(()=>{})}}catch(e){}
+  if(!missing)au.play().catch(()=>{});
+  document.body.classList.add('spinning');
+  setTimeout(()=>{document.body.classList.remove('spinning');if(k===0)goPage(to||2)},5000);
+}
+document.getElementById('go').onclick=e=>{e.stopPropagation();begin(2)};
+
+settle();layout();loadNear(0,2);
+let saved=0;try{saved=+localStorage.getItem('braza-pdf-p')||0}catch(e){}
+if(saved>3&&saved<pages.length){const b=document.getElementById('resume');b.hidden=false;b.textContent=`Seguir en la página ${label(saved)||saved}`;b.onclick=e=>{e.stopPropagation();begin(saved)}}
+}
+</script>
+
+</body>
+</html>
